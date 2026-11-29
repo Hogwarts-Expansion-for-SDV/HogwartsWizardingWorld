@@ -116,14 +116,14 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
       }
     },
 
-    {
+    /*{
       "LogName": "Professor Filch Schedule",
       "Action": "EditData",
       "Target": "Characters/schedules/HogwartsFilch",
       "Entries": {
         "spring": "610 {{ModId}}_HogwartsFacultyTower 34 18 1/900 {{ModId}}_HogwartsGrandStaircase 5 64 0/a1200 {{ModId}}_HogwartsFacultyTower 38 19 2/a2100 {{ModId}}_HogwartsLibraryAnnex 21 32 0/2110 {{ModId}}_HogwartsGrandStaircase 60 95 0",
       }
-    },
+    },*/
 
     {
       "LogName": "Flitwick Schedule",
@@ -161,15 +161,7 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
       }
     },
     //Students
-    {
-      "LogName": "Hogwarts Student Schedule HogwartsG1F1",
-      "Action": "EditData",
-      "Target": "Characters/schedules/HogwartsG1F1",
-      "Entries": {
-        "spring": "600 {{ModId}}_HogwartsDormG1F 6 11",
-        "Mon": "{{Random: 600, 610, 620, 630, 640|key=StudentGreatHallBreakfastG1F1}} {{Random:{{Random:{{GreatHallGryffindor}}|key=1F1}}|key=StudentGreatHallBreakfastG}}/{{Random: 750, 800, 810|key=P1TimeG1F1}} {{Random:{{Random:{{HerbologyClassStudent}}|key=P1GF1}}|key=P1Herbology1}}/930 {{Random:{{Random:{{HistoryOfMagicClassStudent}}|key=P2GF1}}|key=P2HistoryOfMagic1}}"
-      }
-    },
+    {"LogName": "Hogwarts Student Schedule HogwartsG1F1","Action": "EditData","Target": "Characters/schedules/HogwartsG1F1","Entries": {"spring": "600 {{ModId}}_HogwartsDormG1F 6 13","Mon": "{{Random: 600, 610, 620|key=StudentGreatHallBreakfastG1F1}} {{ModId}}_HogwartsGreatHall {{Random:{{Random:{{GreatHallGryffindor}}|key=1F1}}|key=StudentGreatHallBreakfastG}}/{{Random: 750, 800, 810|key=P1TimeG1F1}} {{Random:{{Random:{{HerbologyClassStudent}}|key=P1GF1}}|key=P1Herbology1}}/{{Random: 930, 940, 950|key=P2TimeG1F1}} {{Random:{{Random:{{HistoryOfMagicClassStudent}}|key=P2GF1}}|key=P2HistoryOfMagic1}}/{{Random: 1100, 1110, 1120|key=StudentGreatHallLunchTimeG1F1}} {{PrepMapG1F1}}/{{Random: 1150, 1200, 1210|key=P3TimeG1F1}} {{Random:{{Random:{{FlyingClassStudent}}|key=P3GF1}}|key=P3HistoryOfMagic1}}/{{Random: 1320, 1330, 1340|key=P4TimeG1F1}} {{PrepMapG1F1}}/{{Random: 1450, 1500, 1510|key=P5TimeG1F1}} {{Random:{{Random:{{PotionsClassStudent}}|key=P5GF1}}|key=P5Potions1}}/{{Random: 1650, 1700, 1710|key=StudentGreatHallDinnerTimeG1F1}} {{ModId}}_HogwartsGreatHall {{Random:{{Random: {{GreatHallGryffindor}}|key=StudentGreatHallDinner1F1}}|key=StudentGreatHallDinnerG}}/{{Random: 1750, 1800, 1810|key=PEveningTimeG1F1}} {{PrepEveningMapG1F1}}/{{Random: 1950, 2000, 2010|key=EveningCommonRoomTimeG1F1}} {{ModId}}_HogwartsCommonRoomGryffindor {{Random:{{Random:{{CommonRoomGryffindor}}|key=1F1}}|key=CommonRoomG}} {{Random:{{Direction}}|key=EveningCommonRoomDirectionGF1}}/{{Random: 2100, 2110, 2120, 2130, 2140, 2150, 2200|key=DormTime1F1}} {{ModId}}_HogwartsDormG1F 6 11"}},
 
 
 //GRYFFINDOR
