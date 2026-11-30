@@ -204,6 +204,48 @@
           }
         }
       ]
+    },
+    {
+      "LogName": "Hogwarts Ollivander Event Objects",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "{{ModId}}_OllivandersLocket": {
+          "Name": "{{ModId}}_OllivandersLocket",
+          "DisplayName": "Ollivander's Locket",
+          "Description": "This locket contains a painting of Mr. Ollivander's daughter.",
+          "Texture": "{{InternalAssetKey: assets/Objects/LocketOpen.png}}",
+          "SpriteIndex": 0,
+          "Type": "Quest",
+          "ContextTags": [
+            "{{ModId}}_Hogwarts"
+          ],
+          "CanBeGivenAsGift": false,
+          "CanBeTrashed": false
+        }
+      }
+    },
+    {
+      "LogName": "Hogwarts Ollivander Event Quests",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Entries": {
+        "{{ModId}}_OllivandersLocket": "LostItem/Ollivander's Locket/A niffler has taken Mr. Ollivander's locket of his daughter./Find and return his locket. /HogwartsOllivander (O){{ModId}}_OllivandersLocket {{ModId}}_HogsmeadeVillage 103 14/-1/0///My precious! You found my locket! Thank you!"
+      }
+    },
+    {
+      "LogName": "Hogwarts Ollivander's Locket Event Quest Trigger Actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModID}}_OllivandersLocketQuest": {
+          "Id": "{{ModID}}_OllivandersLocketQuest",
+          "Condition": "!PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_OllivandersLocketQuest",
+          "Trigger": "LocationChanged",
+          "Action": "AddQuest {{ModId}}_OllivandersLocket",
+          "MarkActionApplied": true
+        }
+      }
     }
   ]
 }

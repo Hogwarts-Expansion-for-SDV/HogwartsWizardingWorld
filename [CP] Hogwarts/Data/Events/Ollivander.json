@@ -112,7 +112,7 @@
     },
     ///Shady Patrons Spritesheets///
     {
-      "LogName": "Hogwarts Mountain Andrew Load",
+      "LogName": "Hogwarts NPC Load",
       "Action": "Load",
       "Target": "Characters/Monsters/ShadyGuys",
       "FromFile": "assets/Characters/HogwartsShadyPatrons.png"
@@ -165,7 +165,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_Ollivanders",
       "Entries": {
-          "{{ModId}}_Ollivander65" :"none/999 999/farmer 3 14 0 HogwartsOllivander 9 6 1/skippable/animate HogwartsOllivander false true 250 21 22 23 22 21/
+          "{{ModId}}_Ollivander65": "none/999 999/farmer 3 14 0 HogwartsOllivander 9 6 1/skippable/animate HogwartsOllivander false true 250 21 22 23 22 21/
           pause 800/playSound doorClose/pause 800/move farmer 0 -7 1 true/pause 200/viewport 8 7 true/temporarySprite 7 5 4 10 200 false 3/playSound fairy_heal/temporarySprite 11 4 4 10 200 false 3/temporarySprite 9 3 4 10 200 false 3/playSound fairy_heal/
           pause 1000/temporarySprite 7 5 4 10 100 false 3/temporarySprite 10 5 4 10 200 false 3/playSound fairy_heal/temporarySprite 9 4 4 10 200 false 3/pause 1000/temporarySprite 8 5 4 10 200 false 3/temporarySprite 11 5 4 10 100 false 3/temporarySprite 9 4 4 10 100 false 3/
           temporarySprite 8 5 3 10 100 false 3/temporarySprite 10 5 3 10 200 false 3/playSound fairy_heal/temporarySprite 9 4 3 10 100 false 3/temporarySprite 7 5 3 10 200 false 3/temporarySprite 11 4 3 10 100 false 3/temporarySprite 9 3 3 10 200 false 3/playSound fairy_heal/pause 1000/
@@ -183,12 +183,39 @@
           globalFade/viewport -1000 -1000/pause 1000/end"
         }
       },
+      ///Niffler///
+      {
+      "LogName": "Hogwarts Niffler Load",
+      "Action": "Load",
+      "Target": "Characters/Monsters/Niffler",
+      "FromFile": "assets/Creatures/NifflerBlack.png"
+    },
+      {
+      "LogName": "Hogwarts Ollivanders Events",
+      "Action": "EditData",
+      "Target": "Data/Events/{{ModId}}_ScenicViewpointEast",
+      "Entries": {
+          "{{ModId}}_Ollivander70": "none/12 20/farmer 25 21 3 HogwartsOllivander 11 21 0/skippable/
+          addTemporaryActor ShadyGuys 16 32 12 20 2 true Monster Painting/addObject 10 20 {{ModId}}_OllivandersLocket -1/showFrame Painting 11/positionOffset HogwartsOllivander 30 -30/animate HogwartsOllivander false true 400 16 17 18 19 18 17/pause 2000/
+          move farmer -10 0 3 true/pause 4000/emote farmer 8/pause 2500/emote HogwartsOllivander 40/pause 1000/jump farmer/pause 2000/stopAnimation HogwartsOllivander 16/faceDirection HogwartsOllivander 1/pause 500/
+          textAboveHead HogwartsOllivander \"Oh...\"/pause 2500/speak HogwartsOllivander \"I didn't hear you coming, Mr. @.^I didn't hear you coming, Miss @.\"/pause 1000/move farmer -2 0 3/pause 1000/question null \"#Is that a painting of your daughter? #What a beautiful painting! #Woah, nice work.\"/
+          pause 1000/faceDirection HogwartsOllivander 0/pause 500/animate HogwartsOllivander false true 400 16 17 18 19 18 17/emote HogwartsOllivander 32/pause 1000/speak HogwartsOllivander \"After this stroke, my painting of her will be complete.\"/pause 2000/shake HogwartsOllivander 500/
+          addTemporaryActor Niffler 32 32 0 20 1 true Monster/playSound leafrustle/playSound leafrustle/shake HogwartsOllivander 250/move Niffler 5 0 1/pause 500/speed Niffler 3/move Niffler 4 0 1/pause 500/emote Niffler 20/pause 800/positionOffset Niffler 5 3 true/pause 250/positionOffset Niffler 5 3 true/
+          playSound coin/beginSimultaneousCommand/removeObject 10 20/showFrame Niffler 30/endSimultaneousCommand/shake Niffler 500/pause 1000/speak HogwartsOllivandersLocket \"U-Um... Father?$3\"/pause 1000/stopAnimation HogwartsOllivander 20/faceDirection HogwartsOllivander 3/shake HogwartsOllivander 1000 true/
+          jump HogwartsOllivander/Speak HogwartsOllivander \"My locket!?\"/pause 500/shake HogwartsOllivander 1000 true/animate HogwartsOllivander false true 500 26 27/jump farmer/emote farmer 16/pause 1500/textAboveHead HogwartsOllivander \"Give her back, you vermin!\"/pause 500/jump Niffler/speed Niffler 4/move Niffler -9 0 3 true/
+          pause 800/addObject 7 20 {{ModId}}_OllivandersLocket/playSound purchase/pause 2000/warp Niffler 999 999/emote farmer 28/speed HogwartsOllivander 3/positionOffset HogwartsOllivander -30 30/stopAnimation HogwartsOllivander 27/move HogwartsOllivander -4 0 3 true/pause 1500/move farmer -2 0 3 true/pause 1000/
+          speak HogwartsOllivander \"My dear... You're alright... It's gone- The filthy Niffler is-\"/removeObject 7 20/pause 1000/emote farmer 60/pause 1500/question null \"#It's just a niffler, it liked how shiny the locket was... #Calm down, it didn't manage to steal it. #That was a bit of an exaggerated reaction.\"/pause 1000/
+          shake HogwartsOllivander 1000/emote HogwartsOllivander 12/pause 1000/speak HogwartsOllivander \"I won't let anything happen to you again, my dear...\"/pause 1500/emote farmer 40/pause 1000/question null \"#It's the wand, isn't it? #It's affecting you. #You should be more careful with it.\"/pause 1000/
+          question null \"#Maybe you should stop wielding it...\"/shake HogwartsOllivander 1500 true/facedirection HogwartsOllivander 1/pause 500/speak HogwartsOllivander \"Wands are meant to be wielded...\"/pause 800/showFrame HogwartsOllivander 20/pause 1000/speak HogwartsOllivander \"And I intend to wield this one...\"/pause 2000/
+          end"
+      }
+      },
       {
       "LogName": "Hogwarts Ollivanders Events",
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogsmeadeVillage",
       "Entries": {
-          "{{ModId}}_Ollivander85" :"none/32 89/farmer 32 89 0 HogwartsOllivander 33 90 3/skippable/pause 800/
+          "{{ModId}}_Ollivander85": "none/32 89/farmer 32 89 0 HogwartsOllivander 33 90 3/skippable/pause 800/
           action mushymato.MMAP_ScaledOverlay 1000 \"{{ModId}}/z_Ollivander15_Hogwarts\" LetterBox/
           globalFade/viewport -1000 -1000/pause 1000/end"
         },
