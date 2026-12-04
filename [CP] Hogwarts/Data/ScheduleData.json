@@ -1,44 +1,5 @@
-//#region Note
-/*
-Note:
-Classes (planned):
-    1. Alchemy
-    2. Arithmancy
-    3. Astronomy
-    4. Care of Magical Creatures
-    5. Charms
-    6. DADA
-    7. Divination
-    8. Herbology
-    9. History Of Magic
-    10. Magical Theory
-    11. Muggle Studies
-    12. Music
-    13. Potions
-    14. Study of Ancient Runes 
-    15. Transfiguration
-Classes (not planned):
-  14. Flying?
-
-Normal rountines for students (Monday to Friday):  
-  - Class 1: 7am (walk to class) - 10am.
-  - Class 2: 10am - 11h30am.
-  - Lunch Break: 11h30am - 1pm.
-  - Classs 3/Free Time: 1pm - 2h30pm 
-  - Free time/Class 3: 2h30pm - 4pm
-  - Free time after class: 4pm - 5pm
-  - Dinner: 5pm - 6pm
-  - Common room (hanging around): 6pm - 8pm
-  - Dorm rooms: 8pm - 9pm.
-  - Bed: 9pm.
-
-Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTvDYNNQfPpxf9iYMufbu7j06xBjuyA/edit?gid=0#gid=0
-*/
-//#endregion
 {
   "Changes": [
-//OTHER CHARACTERS  
-    //WIP
     {
       "LogName": "Aberforth Schedule",
       "Action": "EditData",
@@ -49,7 +10,6 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
         "Tue": "630 {{ModId}}_HogsHeadInn 3 5 2/730 {{ModId}}_HogsHeadInn 6 5 2"
       }
     },
-    
     {
       "LogName": "Madam Puddifoot Schedule",
       "Action": "EditData",
@@ -60,7 +20,6 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
         "Tue": "630 {{ModId}}_MadamPuddifootsTeaShop 3 5 2/730 {{ModId}}_MadamPuddifootsTeaShop 6 5 2"
       }
     },
-
     {
       "LogName": "Mr Flume Schedule",
       "Action": "EditData",
@@ -69,7 +28,6 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
         "spring": "610 {{ModId}}_Honeydukes 16 11 3",
       }
     },
-
     {
       "LogName": "Mrs Flume Schedule",
       "Action": "EditData",
@@ -78,7 +36,6 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
         "spring": "610 {{ModId}}_Honeydukes 16 13 2/1100 {{ModId}}_Honeydukes 14 6 2/1600 {{ModId}}_Honeydukes 8 11 3",
       }
     },
-
     {
       "LogName": "Ollivander Schedule",
       "Action": "EditData",
@@ -89,7 +46,6 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
         "Tue": "630 {{ModId}}_Ollivanders 5 5 2/730 {{ModId}}_Ollivanders 6 7 2"
       }
     },
-
     //PROFESSORS
     {
       "LogName": "Binns Schedule",
@@ -99,59 +55,53 @@ Detailed schedule (WIP): https://docs.google.com/spreadsheets/d/1-PddB07soZ7LuTv
         "spring": "610 {{ModId}}_HogwartsHistoryOfMagicClassroom 12 19 3/900 {{ModId}}_HogwartsHistoryOfMagicClassroom 11 7 2/1030 {{ModId}}_HogwartsHistoryOfMagicClassroom 6 6 2/1100 {{ModId}}_HogwartsHistoryOfMagicClassroom 15 6 2/1130 {{ModId}}_HogwartsHistoryOfMagicClassroom 11 6 2/1200 {{ModId}}_HogwartsHistoryOfMagicClassroom 12 19 3/1300 {{ModId}}_HogwartsHistoryOfMagicClassroom 11 7 2/1430 {{ModId}}_HogwartsHistoryOfMagicClassroom 6 6 2/1500 {{ModId}}_HogwartsHistoryOfMagicClassroom 15 6 2/1530 {{ModId}}_HogwartsHistoryOfMagicClassroom 11 6 2"
       }
     },
-
     {
       "LogName": "Professor Rowle Schedule",
       "Action": "EditData",
       "Target": "Characters/schedules/HogwartsRowle",
       "Entries": {
-        "spring":"a700 {{ModId}}_HogwartsGreatHall 9 19 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
-        // "Mon": "a700 {{ModId}}_HogwartsGreatHall 6 16 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
-        // "Tue": "a700 {{ModId}}_HogwartsGreatHall 6 16 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
-        // "Wed": "a700 {{ModId}}_HogwartsGreatHall 6 16 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
-        // "Thu": "a700 {{ModId}}_HogwartsGreatHall 6 16 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
-        // "Fri": "a700 {{ModId}}_HogwartsGreatHall 6 16 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
-        // "Sat": "a700 {{ModId}}_HogwartsGreatHall 6 16 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
-        // "Sun": "a700 {{ModId}}_HogwartsGreatHall 6 16 2/a900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2"
+        "spring":"700 {{ModId}}_HogwartsGreatHall 9 19 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
+        // "Mon": "700 {{ModId}}_HogwartsGreatHall 6 16 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
+        // "Tue": "700 {{ModId}}_HogwartsGreatHall 6 16 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
+        // "Wed": "700 {{ModId}}_HogwartsGreatHall 6 16 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
+        // "Thu": "700 {{ModId}}_HogwartsGreatHall 6 16 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
+        // "Fri": "700 {{ModId}}_HogwartsGreatHall 6 16 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
+        // "Sat": "700 {{ModId}}_HogwartsGreatHall 6 16 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2",
+        // "Sun": "700 {{ModId}}_HogwartsGreatHall 6 16 2/900 {{ModId}}_HogwartsMuggleStudiesClassroom 8 6 2"
       }
     },
-
-    /*{
+    {
       "LogName": "Professor Filch Schedule",
       "Action": "EditData",
       "Target": "Characters/schedules/HogwartsFilch",
       "Entries": {
         "spring": "610 {{ModId}}_HogwartsFacultyTower 34 18 1/900 {{ModId}}_HogwartsGrandStaircase 5 64 0/a1200 {{ModId}}_HogwartsFacultyTower 38 19 2/a2100 {{ModId}}_HogwartsLibraryAnnex 21 32 0/2110 {{ModId}}_HogwartsGrandStaircase 60 95 0",
       }
-    },*/
-
+    },
     {
       "LogName": "Flitwick Schedule",
       "Action": "EditData",
       "Target": "Characters/schedules/HogwartsFlitwick",
       "Entries": {
-        "spring": "610 {{ModId}}_HogwartsCharmsClassroom 9 10 2/930 {{ModId}}_HogwartsCharmsClassroom 13 6 2/1030 {{ModId}}_HogwartsCharmsClassroom 2 6 2/1130 {{ModId}}_HogwartsCharmsClassroom 13 17 2/1300 {{ModId}}_HogwartsCharmsClassroom 9 10 2/1400 {{ModId}}_HogwartsCharmsClassroom 6 15 3/1500 {{ModId}}_HogwartsCharmsClassroom 12 11 1/1600 {{ModId}}_HogwartsCharmsClassroom 9 15 2/2000 {{ModId}}_HogwartsFacultyTower 21 35 1",
+        "spring": "610 {{ModId}}_HogwartsCharmsClassroom 20 6 2"
       }
     },
-
     {
       "LogName": "McGonagall Schedule",
       "Action": "EditData",
       "Target": "Characters/schedules/HogwartsMcGonagall",
       "Entries": {
-        "spring": "610 {{ModId}}_HogwartsFacultyTower 2 7 3",
+        "spring": "610 {{ModId}}_HogwartsHeadMistressOffice 37 37 2"
       }
     },
-
     {
       "LogName": "Pomfrey Schedule",
       "Action": "EditData",
       "Target": "Characters/schedules/HogwartsPomfrey",
       "Entries": {
-        "spring": "610 {{ModId}}_HogwartsFacultyTower 51 44 1",
+        "spring": "610 {{ModId}}_HogwartsFacultyTower 91 28 0"
       }
     },
-
     {
       "LogName": "Slughorn Schedule",
       "Action": "EditData",
