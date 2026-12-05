@@ -122,7 +122,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogwartsGreatHall",
       "Entries": {
-        "{{ModId}}_Ollivander25": "sadpiano/15 30/farmer 17 28 0 HogwartsOllivander 15 32 0 HogwartsHermione 15 23 2 HogwartsHarry 13 23 2 HogwartsHagrid 10 29 0 HogwartsSlughorn 20 27 3 HogwartsMcGonagall 17 23 2 HogwartsFilch 22 22 2 HogwartsInti 4 23 2 HogwartsSprout 10 27 2 HogwartsAberforth 20 30 3/skippable/
+        "{{ModId}}_Ollivander25": "sadpiano/15 30/farmer 17 28 0 HogwartsOllivander 15 32 0 HogwartsHermione 15 23 2 HogwartsHarry 13 22 2 HogwartsHagrid 10 29 0 HogwartsSlughorn 20 27 3 HogwartsMcGonagall 17 22 2 HogwartsFilch 22 22 2 HogwartsInti 4 23 2 HogwartsSprout 10 27 2 HogwartsAberforth 20 30 3/skippable/
         animate HogwartsMcGonagall false true 250 16 16 16 17 18 17 16 16 16 16/viewport move 0 -1 3000/animate HogwartsHermione false true 500 16 17/animate HogwartsInti false true 500 20 21/pause 1000/move HogwartsOllivander 0 -4 0/pause 250/stopAnimation HogwartsHermione 0/
         jump HogwartsHermione/faceDirection HogwartsHagrid 1/pause 500/emote HogwartsHagrid 32/faceDirection HogwartsSprout 1/faceDirection farmer 3/emote farmer 32 true/
         speak HogwartsHermione \"Mr. Ollivander? I'm glad you could make it.\"/pause 250/emote HogwartsOllivander 60/pause 250/textAboveHead HogwartsHermione \"Have a seat everyone!\"/move HogwartsOllivander -2 0 3/faceDirection HogwartsOllivander 0/
@@ -131,7 +131,9 @@
         pause 1000/globalFade/viewport -1000 -1000/warp HogwartsInti 7 24/warp HogwartsSlughorn 15 24/warp HogwartsHermione 17 24/stopAnimation HogwartsHermione 0/faceDirection HogwartsHermione 3/faceDirection HogwartsSlughorn 2/pause 1500/viewport 15 27 true/emote HogwartsSlughorn 40/pause 1000/emote HogwartsSlughorn 28/globalFade/viewport 999 999/
         warp HogwartsSlughorn 20 27/faceDirection HogwartsSlughorn 3/warp HogwartsFilch 21 24/faceDirection HogwartsFilch 3/warp HogwartsOllivander 15 24/faceDirection HogwartsOllivander 2/warp HogwartsInti 9 25/stopAnimation HogwartsInti 0/faceDirection HogwartsInti 1/pause 1000/viewport 15 27 true/emote HogwartsOllivander 40/shake HogwartsOllivander 250/
         speak HogwartsOllivander \"Well... As you all know, I lost someone dear to me during the war. #$b# There are some memories...\"/shake HogwartsOllivander 500/pause 1000/speak HogwartsOllivander \"I'm sorry. I can't do this... I must go.\"/pause 1000/
-        speed HogwartsOllivander 3/move HogwartsOllivander 0 15 2 true/pause 1000/beginSimultaneousCommand/faceDirection HogwartsFilch 2/faceDirection farmer 2/faceDirection HogwartsHermione 2/faceDirection HogwartsInti 2/faceDirection HogwartsAberforth 2/endSimultaneousCommand/emote farmer 28 true/emote HogwartsHermione 28 true/emote HogwartsHarry 28 true/emote HogwartsHagrid 28 true/emote HogwartsSlughorn 28 true/emote HogwartsSprout 28 true/emote HogwartsAberforth 28 true/emote HogwartsMcGonagall 28 true/pause 1500/end"
+        speed HogwartsOllivander 3/move HogwartsOllivander 0 15 2 true/pause 1000/beginSimultaneousCommand/faceDirection HogwartsFilch 2/faceDirection farmer 2/faceDirection HogwartsHermione 2/faceDirection HogwartsInti 2/faceDirection HogwartsAberforth 2/endSimultaneousCommand/emote farmer 28 true/emote HogwartsHermione 28 true/emote HogwartsHarry 28 true/
+        emote HogwartsHagrid 28 true/emote HogwartsSlughorn 28 true/emote HogwartsSprout 28 true/emote HogwartsAberforth 28 true/emote HogwartsMcGonagall 28 true/pause 1500/textAboveHead HogwartsHermione \"...\"/
+        pause 2000/move HogwartsHermione -2 0 2 true/pause 1000/speak HogwartsHermione \"Let's take a short break, everyone. Shall we?\"/pause 1000/end"
       }
     },
     {
@@ -143,7 +145,7 @@
           addObject 3 22 {{ModId}}_Butterbeer 3/addObject 15 18 {{ModId}}_Butterbeer 3/addObject 23 22 {{ModId}}_Butterbeer 3/
           addTemporaryActor HogwartsDarkWizard1 16 32 1 19 1 true Character /addTemporaryActor ShadyGuys 16 32 5 23 2 true Monster/animate ShadyGuys false true 150 0 0 0 0 0 3 1 1 1 1 1 3 0 0 0 0 0 3 2 2 2 2 2 3/addTemporaryActor ShadyGuys 16 32 19 17 2 true Monster bird/
           animate bird false true 250 8 8 8 8 9 10 9/addTemporaryActor ShadyGuys 16 32 22 22 2 true Monster wine/animate wine false true 800 4 5/addTemporaryActor ShadyGuys 16 32 23 21 2 true Monster mug/animate mug false true 500 6 7/
-          ambientLight 90 90 50/pause 800/viewport 12 19 true/pause 2000/
+          ambientLight 90 90 20/pause 800/viewport 12 19 true/pause 2000/
           textAboveHead HogwartsAberforth \"Your order’s up.\"/pause 1000/emote HogwartsDarkWizard1 40 true/pause 800/move HogwartsAberforth 4 0 1/ move HogwartsAberforth 0 1 1 / move HogwartsAberforth 2 0 0/move HogwartsAberforth 0 -1 0/move HogwartsAberforth 4 0 1/move HogwartsAberforth 0 1 2/positionOffset HogwartsAberforth 0 -10/
           animate HogwartsAberforth false true 500 16 17/pause 1200/speak HogwartsAberforth \"Sorry to keep you waiting.\"/pause 1000/speak HogwartsAberforth \"How is your son doing?#$b#Have you gone to visit him?\"/pause 800/
           shake HogwartsOllivander 500/pause 1000/
@@ -155,8 +157,8 @@
           speak HogwartsOllivander \"Put it on my tab... I-I must go.\"/speed HogwartsOllivander 3/move HogwartsOllivander 0 2 2/playSound doorClose/warp HogwartsOllivander 100 100/pause 1000/emote HogwartsAberforth 8/pause 1000/
           stopMusic/globalFade/viewport 999 999/pause 1600/
           changeToTemporaryMap {{ModId}}_OllivandersBedroom/ambientLight 150 150 150/warp HogwartsOllivandersLocket 5 5/temporaryAnimatedSprite \"{{ModId}}/LocketOpen\" 0 0 16 16 100000000 1 1 5 4 false true 14 0 1 0 0 0/viewport 4 4 true/viewport move 0 2 2000/warp HogwartsOllivander 3 6/showFrame HogwartsOllivander 25/playSound thunder_small/shake HogwartsOllivander 500/
-          pause 600/speak HogwartsOllivander \"I... I warned you, My Lord. #$b#Your wand shares the same phoenix core as... #$b#Your wand will be useless against him.\"
-          /pause 600/emote HogwartsOllivander 16/speak HogwartsOllivander \"Please, stop!\"/pause 400/speak HogwartsOllivander \"I will tell you anything! Gregorovitch... My Lord!#$b#He has the Elder Wand!\"
+          pause 600/shake HogwartsOllivander 500/speak HogwartsOllivander \"I... I warned you, My Lord. #$b#Your wand shares the same phoenix core as... #$b#Your wand will be useless against him.\"/shake HogwartsOllivander 1000/
+          pause 600/emote HogwartsOllivander 16/speak HogwartsOllivander \"Please, stop!\"/pause 400/speak HogwartsOllivander \"I will tell you anything! Gregorovitch... My Lord!#$b#He has the Elder Wand!\"
           /playSound thunder/shake HogwartsOllivander 1000/pause 1500/emote HogwartsOllivandersLocket 28/pause 1000/speak HogwartsOllivandersLocket \"...$3\"/pause 800/end"
       }
     },
@@ -165,15 +167,15 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_Ollivanders",
       "Entries": {
-          "{{ModId}}_Ollivander65": "none/999 999/farmer 3 14 0 HogwartsOllivander 9 6 1/skippable/animate HogwartsOllivander false true 250 21 22 23 22 21/
+          "{{ModId}}_Ollivander70": "none/999 999/farmer 3 14 0 HogwartsOllivander 9 6 1/skippable/animate HogwartsOllivander false true 250 21 22 23 22 21/
           pause 800/playSound doorClose/pause 800/move farmer 0 -7 1 true/pause 200/viewport 8 7 true/temporarySprite 7 5 4 10 200 false 3/playSound fairy_heal/temporarySprite 11 4 4 10 200 false 3/temporarySprite 9 3 4 10 200 false 3/playSound fairy_heal/
           pause 1000/temporarySprite 7 5 4 10 100 false 3/temporarySprite 10 5 4 10 200 false 3/playSound fairy_heal/temporarySprite 9 4 4 10 200 false 3/pause 1000/temporarySprite 8 5 4 10 200 false 3/temporarySprite 11 5 4 10 100 false 3/temporarySprite 9 4 4 10 100 false 3/
           temporarySprite 8 5 3 10 100 false 3/temporarySprite 10 5 3 10 200 false 3/playSound fairy_heal/temporarySprite 9 4 3 10 100 false 3/temporarySprite 7 5 3 10 200 false 3/temporarySprite 11 4 3 10 100 false 3/temporarySprite 9 3 3 10 200 false 3/playSound fairy_heal/pause 1000/
           emote farmer 16/shake HogwartsOllivander 500/stopAnimation HogwartsOllivander 0/pause 500/emote HogwartsOllivander 28 true/pause 500/faceDirection HogwartsOllivander 3/pause 1000/speak HogwartsOllivander \"Oh, I... Thought I hanged up the closed sign.\"/pause 1000/emote farmer 40/pause 500/
           question null \"#You did. But I'm not here to shop. #I didn't see any signs. #I'm investigating.\"/pause 1000/emote HogwartsOllivander 8/pause 1000/speak HogwartsOllivander \"Ah yes. Of course... #$b# What do you need then?\"/pause 1500/move farmer 0 -1 1/move farmer 2 0 1/pause 1000/
-          question null \"#Those were some powerfull spells. How did you do that? #What's up with that wand?\"/pause 500/emote HogwartsOllivander 40/pause 1000/faceDirection HogwartsOllivander 2/speak HogwartsOllivander \"This? Well...\"/pause 500/
+          question null \"#Those were some powerfull spells. How did you do that? #What's up with that wand?\"/pause 500/emote HogwartsOllivander 40/pause 1000/faceDirection HogwartsOllivander 2/speak HogwartsOllivander \"This? Well...\"/pause 1500/
           changeToTemporaryMap {{ModId}}_HogwartsValley/viewport 92 132 true/playMusic fall_day_ambient/ambientLight 150 150 150/beginSimultaneousCommand/warp HogwartsOllivander 92 136/faceDirection HogwartsOllivander 0/endSimultaneousCommand/speed HogwartsOllivander 1/move HogwartsOllivander 0 -4 0 true/pause 2000/
-          speak HogwartsOllivander \"It's been some time, Albus.\"/pause 1000/emote HogwartsOllivander 8/speak HogwartsOllivander \"Curious... A yew tree? #$b#This tree grew...\"/pause 500/shake HogwartsOllivander 500/jump HogwartsOllivander/textAboveHead HogwartsOllivander \"From the Dark Lord's wand!\"/pause 1500/shake HogwartsOllivander 500/
+          message \"It's been some time, Albus.\"/pause 1000/emote HogwartsOllivander 8/message \"Curious... A yew tree?\"/pause 500/message \"This tree grew...\"/pause 500/shake HogwartsOllivander 500/jump HogwartsOllivander/textAboveHead HogwartsOllivander \"From the Dark Lord's wand!\"/pause 1500/shake HogwartsOllivander 500/
           pause 2000/emote HogwartsOllivander 12/shake HogwartsOllivander 500/pause 800/move HogwartsOllivander 0 -1 0/positionOffset HogwartsOllivander 5 -5 true/showFrame HogwartsOllivander 16/shake HogwartsOllivander 250/
           globalFade/viewport -1000 -1000/pause 500/playSound stumpCrack/warp farmer 5 6/faceDirection farmer 1/warp HogwartsOllivander 9 6/showFrame HogwartsOllivander 20/pause 800/
           changeLocation {{ModId}}_Ollivanders/viewport 8 6 true/stopMusic/pause 1000/
@@ -195,12 +197,12 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_ScenicViewpointEast",
       "Entries": {
-          "{{ModId}}_Ollivander70": "none/12 20/farmer 25 21 3 HogwartsOllivander 11 21 0/skippable/
+          "{{ModId}}_Ollivander65": "harveys_theme_jazz/12 28/farmer 24 21 3 HogwartsOllivander 11 21 0/skippable/
           addTemporaryActor ShadyGuys 16 32 12 20 2 true Monster Painting/addObject 10 20 {{ModId}}_OllivandersLocket -1/showFrame Painting 11/positionOffset HogwartsOllivander 30 -30/animate HogwartsOllivander false true 400 16 17 18 19 18 17/pause 2000/
-          move farmer -10 0 3 true/pause 4000/emote farmer 8/pause 2500/emote HogwartsOllivander 40/pause 1000/jump farmer/pause 2000/stopAnimation HogwartsOllivander 16/faceDirection HogwartsOllivander 1/pause 500/
+          move farmer -9 0 3 true/pause 4000/emote farmer 8/pause 2500/emote HogwartsOllivander 40/pause 1000/jump farmer/pause 2000/stopAnimation HogwartsOllivander 16/faceDirection HogwartsOllivander 1/pause 500/
           textAboveHead HogwartsOllivander \"Oh...\"/pause 2500/speak HogwartsOllivander \"I didn't hear you coming, Mr. @.^I didn't hear you coming, Miss @.\"/pause 1000/move farmer -2 0 3/pause 1000/question null \"#Is that a painting of your daughter? #What a beautiful painting! #Woah, nice work.\"/
           pause 1000/faceDirection HogwartsOllivander 0/pause 500/animate HogwartsOllivander false true 400 16 17 18 19 18 17/emote HogwartsOllivander 32/pause 1000/speak HogwartsOllivander \"After this stroke, my painting of her will be complete.\"/pause 2000/shake HogwartsOllivander 500/
-          addTemporaryActor Niffler 32 32 0 20 1 true Monster/playSound leafrustle/playSound leafrustle/shake HogwartsOllivander 250/move Niffler 5 0 1/pause 500/speed Niffler 3/move Niffler 4 0 1/pause 500/emote Niffler 20/pause 800/positionOffset Niffler 5 3 true/pause 250/positionOffset Niffler 5 3 true/
+          addTemporaryActor Niffler 32 32 0 20 1 true Monster/playSound leafrustle/playSound leafrustle/shake HogwartsOllivander 250/move Niffler 5 0 1/pause 500/speed Niffler 3/move Niffler 4 0 1/pause 500/emote Niffler 20/pause 800/stopMusic/positionOffset Niffler 5 3 true/pause 250/positionOffset Niffler 5 3 true/
           playSound coin/beginSimultaneousCommand/removeObject 10 20/showFrame Niffler 30/endSimultaneousCommand/shake Niffler 500/pause 1000/speak HogwartsOllivandersLocket \"U-Um... Father?$3\"/pause 1000/stopAnimation HogwartsOllivander 20/faceDirection HogwartsOllivander 3/shake HogwartsOllivander 1000 true/
           jump HogwartsOllivander/Speak HogwartsOllivander \"My locket!?\"/pause 500/shake HogwartsOllivander 1000 true/animate HogwartsOllivander false true 500 26 27/jump farmer/emote farmer 16/pause 1500/textAboveHead HogwartsOllivander \"Give her back, you vermin!\"/pause 500/jump Niffler/speed Niffler 4/move Niffler -9 0 3 true/
           pause 800/addObject 7 20 {{ModId}}_OllivandersLocket/playSound purchase/pause 2000/warp Niffler 999 999/emote farmer 28/speed HogwartsOllivander 3/positionOffset HogwartsOllivander -30 30/stopAnimation HogwartsOllivander 27/move HogwartsOllivander -4 0 3 true/pause 1500/move farmer -2 0 3 true/pause 1000/
