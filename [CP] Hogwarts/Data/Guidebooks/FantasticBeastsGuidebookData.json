@@ -9,8 +9,8 @@
     {
       "LogName": "Hogwarts Fantastic Beasts Guidebook Tabs Load",
       "Action": "Load",
-      "Target": "Mods/{{ModId}}/GuidebookTabs",
-      "FromFile": "Assets/Guidebook/{{TargetWithoutPath}}.png"
+      "Target": "{{ModId}}/FantasticBeastsGuidebookTabs",
+      "FromFile": "assets/Guidebook/{{TargetWithoutPath}}.png"
     },
     {
       "LogName": "Hogwarts Fantastic Beasts Guidebook Object Data",
@@ -54,7 +54,7 @@
           "Id": "{{ModID}}_OpenFantasticBeastsGuidebook",
           "Condition": "ITEM_ID Input {{ModId}}_FantasticBeastsGuidebook",
           "Trigger": "spacechase0.SpaceCore_OnItemUsed",
-          "Action": "spacechase0.SpaceCore_OpenGuidebook {{ModId}}_FantasticBeasts",
+          "Action": "spacechase0.SpaceCore_OpenGuidebook {{ModId}}_FantasticBeastsGuidebook",
           "MarkActionApplied": false
         }
       },
@@ -67,16 +67,16 @@
       "Action": "EditData",
       "Target": "spacechase0.SpaceCore/Guidebooks",
       "Entries": {
-        "{{ModID}}_FantasticBeasts": {
+        "{{ModID}}_FantasticBeastsGuidebook": {
           "Title": "Hogwarts Textbook",
-          "DefaultChapter": "Title",/*
+          "DefaultChapter": "Title",
           "PageTexture": "{{InternalAssetKey: assets/Guidebook/GuidebookBase.png}}",
-          "PagePadding": "28, 28",
-          "PageSize": "600, 500",*/
+          "PagePadding": "-10, 20",
+          "PageSize": "720, 640",
           "Chapters": {
             "Title": {
               "Name": "Fantastic Beasts and Where to Find Them",
-              "TabIconTexture": "Mods/{{ModId}}/GuidebookTabs",
+              "TabIconTexture": "{{ModId}}/FantasticBeastsGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -102,7 +102,7 @@
             },
             "ClassXBeasts": {
               "Name": "Class X Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/GuidebookTabs",
+              "TabIconTexture": "{{ModId}}/FantasticBeastsGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,
@@ -145,7 +145,7 @@
             },
             "ClassXXBeasts": {
               "Name": "Class XX Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/GuidebookTabs",
+              "TabIconTexture": "{{ModId}}/FantasticBeastsGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -184,7 +184,7 @@
             },
             "ClassXXXBeasts": {
               "Name": "Class XXX Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/GuidebookTabs",
+              "TabIconTexture": "{{ModId}}/FantasticBeastsGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,
@@ -309,7 +309,7 @@
             },
             "ClassXXXXBeasts": {
               "Name": "Class XXXX Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/GuidebookTabs",
+              "TabIconTexture": "{{ModId}}/FantasticBeastsGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -404,7 +404,7 @@
             },
             "WingedHorse": {
               "Name": "Winged Horse",
-              "TabIconTexture": "Mods/{{ModId}}/GuidebookTabs",
+              "TabIconTexture": "{{ModId}}/FantasticBeastsGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,

@@ -3,8 +3,8 @@
     {
       "LogName": "Hogwarts Monster Book Guidebook Tabs Load",
       "Action": "Load",
-      "Target": "Mods/{{ModId}}/MonsterBookGuidebookTabs",
-      "FromFile": "Assets/Guidebook/GuidebookTabs.png"
+      "Target": "{{ModId}}/MonsterBookGuidebookTabs",
+      "FromFile": "assets/Guidebook/{{TargetWithoutPath}}.png"
     },
     {
       "LogName": "Hogwarts Monster Book Guidebook Object Data",
@@ -64,10 +64,13 @@
         "{{ModID}}_MonsterBook": {
           "Title": "Hogwarts Textbook",
           "DefaultChapter": "Title",
+          "PageTexture": "{{InternalAssetKey: assets/Guidebook/GuidebookBase.png}}",
+          "PagePadding": "-10, 20",
+          "PageSize": "720, 640",
           "Chapters": {
             "Title": {
               "Name": "Monster Book of Monsters",
-              "TabIconTexture": "Mods/{{ModId}}/MonsterBookGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/MonsterBookGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -106,7 +109,7 @@
             },
             "ClassXBeasts": {
               "Name": "Class X Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/MonsterBookGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/MonsterBookGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,
@@ -129,7 +132,7 @@
             },
             "ClassXXBeasts": {
               "Name": "Class XX Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/MonsterBookGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/MonsterBookGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -164,7 +167,7 @@
             },
             "ClassXXXBeasts": {
               "Name": "Class XXX Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/MonsterBookGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/MonsterBookGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,
@@ -236,7 +239,7 @@
             },
             "ClassXXXXXBeasts": {
               "Name": "Class XXXXX Beasts",
-              "TabIconTexture": "Mods/{{ModId}}/MonsterBookGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/MonsterBookGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -281,7 +284,7 @@
             },
             "NHSA": {
               "Name": "Non-Human Spiritous Apparition",
-              "TabIconTexture": "Mods/{{ModId}}/MonsterBookGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/MonsterBookGuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,

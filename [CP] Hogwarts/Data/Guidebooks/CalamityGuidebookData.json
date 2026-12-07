@@ -45,12 +45,12 @@
       "Action": "EditData",
       "Target": "spacechase0.SpaceCore/Guidebooks",
       "Entries": {
-        "{{ModId}}_Calamity": {
+        "{{ModId}}_CalamityGuidebook": {
           "Title": "The Calamity",
           "DefaultChapter": "Title",
-          "PageTexture": "{{InternalAssetKey: assets/Guidebook/CalamityGuidebookBase.png}}",
-          "PagePadding": "28, 28",
-          "PageSize": "600, 500",
+          "PageTexture": "{{InternalAssetKey: assets/Guidebook/GuidebookBase.png}}",
+          "PagePadding": "-10, 20",
+          "PageSize": "720, 640",
           "Chapters": {
             "Title": {
               "Name": "The Calamity",
@@ -327,7 +327,7 @@ Signed and sealed on this day by the delegates of the International Confederatio
           "Id": "{{ModId}}_OpenCalamityGuidebook",
           "Condition": "ITEM_ID Input {{ModId}}_CalamityGuidebook, {{HasMod|contains=spacechase0.SpaceCore}}",
           "Trigger": "spacechase0.SpaceCore_OnItemUsed",
-          "Action": "spacechase0.SpaceCore_OpenGuidebook {{ModId}}_Calamity",
+          "Action": "spacechase0.SpaceCore_OpenGuidebook {{ModId}}_CalamityGuidebook",
           "MarkActionApplied": false
         },
         "{{ModID}}_FlyingBookQuest": {

@@ -1,0 +1,233 @@
+{
+  "Changes": [
+    {
+      "LogName": "Hogwarts Emergent Charms Guidebook Load",
+      "Action": "Load",
+      "Target": "{{ModId}}/CharmsGuidebookTabs",
+      "FromFile": "assets/Guidebook/GuidebookTabs.png"
+    },
+    {
+      "LogName": "Hogwarts Emergent Charms Guidebook Load Stencils",
+      "Action": "Load",
+      "Target": "{{ModId}}/CharmsAlohomora",
+      "FromFile": "assets/Guidebook/{{TargetWithoutPath}}.png"
+    },
+    {
+      "LogName": "Hogwarts Charms Guidebook Object Data",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "{{ModId}}_CharmsGuidebook": {
+          "Name": "Charms Guidebook",
+          "DisplayName": "Charms Guidebook",
+          "Description": "Textbook about Charms.",
+          "Type": "Basic",
+          "Category": 0,
+          "Price": 50,
+          "Texture": "{{InternalAssetKey: assets/Objects/Artifacts.png}}",
+          "SpriteIndex": 14,
+          "ContextTags": [
+            "{{ModId}}_Guidebook"
+          ],
+          "CanBeTrashed": true
+        }
+      }
+    },
+    {
+      "LogName": "Hogwarts Charms Guidebook UseForTriggerAction",
+      "Action": "EditData",
+      "Target": "spacechase0.SpaceCore/ObjectExtensionData",
+      "Entries": {
+        "{{ModId}}_CharmsGuidebook": {
+          "UseForTriggerAction": true
+        }
+      },
+      "When": {
+        "HasMod |contains= spacechase0.SpaceCore": true
+      }
+    },
+    {
+      "LogName": "Hogwarts Charms Guidebook",
+      "Action": "EditData",
+      "Target": "spacechase0.SpaceCore/Guidebooks",
+      "Entries": {
+        "{{ModId}}_CharmsGuidebook": {
+          "Title": "Charms",
+          "DefaultChapter": "Title",
+          "PageTexture": "{{InternalAssetKey: assets/Guidebook/GuidebookBase.png}}",
+          "PagePadding": "-10, 20",
+          "PageSize": "720, 640",
+          "Chapters": {
+            "Title": {
+              "Name": "Steps To Perform A Charm",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 0,
+                "Width": 16,
+                "Height": 16
+              },
+              "Condition": "TRUE",
+              "Pages": [
+                {
+                  "Contents": "[center=550][nextposition=64,32][font=dialogue]Steps To Perform A Charm[/font][/center]
+                  [nextposition=64,96][font=default]1. Turn on spellcasting.[/font]
+                  [nextposition=64,160][font=default]2. Wield your wand. (A wand that did not choose you [nextposition=64,184]may not perform a charm.)[/font]
+                  [nextposition=64,224][font=default]3. Wave your wand according to the charm's [nextposition=64,248]movements.[/font]
+                  [nextposition=64,288][font=default]4. Wait 7 seconds.[/font]
+                  [nextposition=64,352][font=default]5. Wave your wand again.[/font]
+                  [nextposition=64,416][font=default]6. Go to a different map, return, and check if the [nextposition=64,440]charm has succeeded.[/font]
+                  [nextposition=64,480][font=default]7. Once successful, turn off spellcasting.[/font]
+                  [nextposition=64,544][font=default]8. The same charm may not work in the same map per [nextposition=64,568]day.[/font]"
+                }
+              ]
+            },
+            "Alohomora": {
+              "Name": "Alohomora",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 16,
+                "Width": 16,
+                "Height": 16
+              },
+              "Pages": [
+                {
+                  "Id": "Alohomora",
+                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Alohomora[/font][/center]
+                  [nextposition=64,96][font=default]This charm attempts to unlock doors and locks.[/font]
+                  [nextposition=64,128][image={{ModId}}/CharmsAlohomora:0,0,96,96:4]"
+                }
+              ]
+            },
+            "Incendio": {
+              "Name": "Incendio",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 16,
+                "Width": 16,
+                "Height": 16
+              },
+              "Pages": [
+                {
+                  "Id": "Incendio",
+                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Incendio[/font][/center]
+                  [nextposition=64,96][font=default]This charm conjures jets of fire to set things alight.[/font]
+                  [nextposition=64,128][image={{ModId}}/CharmsIncendio:0,0,96,96:4]"
+                }
+              ]
+            },
+            "Lumos": {
+              "Name": "Lumos",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 16,
+                "Width": 16,
+                "Height": 16
+              },
+              "Pages": [
+                {
+                  "Id": "Lumos",
+                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Lumos[/font][/center]
+                  [nextposition=64,96][font=default]This charm illuminates the tip of the wand.[/font]
+                  [nextposition=64,128][image={{ModId}}/CharmsLumos:0,0,96,96:4]"
+                }
+              ]
+            },
+            "Nox": {
+              "Name": "Nox",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 16,
+                "Width": 16,
+                "Height": 16
+              },
+              "Pages": [
+                {
+                  "Id": "Nox",
+                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Nox[/font][/center]
+                  [nextposition=64,96][font=default]This charm extinguishes the light casted by Lumos.[/font]
+                  [nextposition=64,128][image={{ModId}}/CharmsNox:0,0,96,96:4]"
+                }
+              ]
+            },
+            "Reducto": {
+              "Name": "Reducto",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 16,
+                "Width": 16,
+                "Height": 16
+              },
+              "Pages": [
+                {
+                  "Id": "Reducto",
+                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Reducto[/font][/center]
+                  [nextposition=64,96][font=default]This charm blasts solid objects to pieces.[/font]
+                  [nextposition=64,128][image={{ModId}}/CharmsReducto:0,0,96,96:4]"
+                }
+              ]
+            },
+            "Reparo": {
+              "Name": "Reparo",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 16,
+                "Width": 16,
+                "Height": 16
+              },
+              "Pages": [
+                {
+                  "Id": "Reparo",
+                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Reparo[/font][/center]
+                  [nextposition=64,96][font=default]This charm attempts to repair broken objects.[/font]
+                  [nextposition=64,128][image={{ModId}}/CharmsReparo:0,0,96,96:4]"
+                }
+              ]
+            },
+            "Revelio": {
+              "Name": "Revelio",
+              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconRect": {
+                "X": 0,
+                "Y": 16,
+                "Width": 16,
+                "Height": 16
+              },
+              "Pages": [
+                {
+                  "Id": "Revelio",
+                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Revelio[/font][/center]
+                  [nextposition=64,96][font=default]This charm reveals concealed information.[/font]
+                  [nextposition=64,128][image={{ModId}}/CharmsRevelio:0,0,96,96:4]"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "When": {
+        "HasMod |contains= spacechase0.SpaceCore": true
+      }
+    },
+    {
+      "LogName": "Hogwarts Flying Book Trigger Actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModId}}_OpenCharmsGuidebook": {
+          "Id": "{{ModId}}_OpenCharmsGuidebook",
+          "Condition": "ITEM_ID Input {{ModId}}_CharmsGuidebook, {{HasMod|contains=spacechase0.SpaceCore}}",
+          "Trigger": "spacechase0.SpaceCore_OnItemUsed",
+          "Action": "spacechase0.SpaceCore_OpenGuidebook {{ModId}}_CharmsGuidebook",
+          "MarkActionApplied": false
+        }
+      }
+    }
+  ]
+}
