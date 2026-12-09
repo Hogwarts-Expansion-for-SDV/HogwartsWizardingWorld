@@ -53,7 +53,7 @@
             {
               "Id": "Torch",
               "ItemId": "(O)93",
-              "AvailableStock": 2
+              "AvailableStock": 1
             },
             {
               "TradeItemAmount": 1,
@@ -67,21 +67,29 @@
               "TradeItemAmount": 1,
               "Id": "RandomCrop",
               "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
-              "PerItemCondition": "ITEM_CATEGORY Target -80 -79 -75, ITEM_CONTEXT_TAG Target season_{{season}}",
+              "PerItemCondition": "ITEM_CATEGORY Target -25, ITEM_CONTEXT_TAG Target season_{{season}}",
               "AvailableStock": 3,
               "MaxItems": 1
             },
             {
+              "TradeItemAmount": 1,
+              "Id": "RandomCrop",
+              "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
+              "PerItemCondition": "ITEM_CATEGORY Target -5 -6, ITEM_CONTEXT_TAG Target season_{{season}}",
+              "AvailableStock": 3,
+              "MaxItems": 1
+            },
+            /*{
               "TradeItemAmount": 1,
               "Id": "RandomMonsterLootOrAnimalProduct",
               "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
               "PerItemCondition": "ANY \"ITEM_CONTEXT_TAG Target {{ModId}}_AnimalProduct\" \"ITEM_CONTEXT_TAG Target {{ModId}}_MonsterLoot\"",
               "AvailableStock": 3,
               "MaxItems": 1
-            }
+            }*/
           ]
         },
-        "{{ModId}}_Honeydukes": {
+        /*"{{ModId}}_Honeydukes": {
           "Owners": [
             {
               // Add shop hours here
@@ -287,7 +295,7 @@
               "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_MadamPuddifootsTeaShop"
             }
           ]
-        },
+        },*/
         "{{ModId}}_Ollivanders": {
           "Owners": [
             {
@@ -305,208 +313,244 @@
           ],
           "Items": [
             {
-              "Id": "{{ModId}}_AcaciaWand",
-              "ItemId": "(W){{ModId}}_AcaciaWand"
+              "Id": "WandTrade1",
+              "AvailableStock": 1,
+              "TradeItemId": "(O){{Random:{{WandTrade}}|key=1WandTrade}}",
+              "TradeItemAmount": 5,
+              "AvoidRepeat": true,
+              "RandomItemId": [
+                "(W){{ModId}}_AcaciaWand",
+                "(W){{ModId}}_AlderWand",
+                "(W){{ModId}}_AppleWand",
+                "(W){{ModId}}_AshWand",
+                "(W){{ModId}}_AspenWand",
+                "(W){{ModId}}_BeechWand",
+                "(W){{ModId}}_BirchWand",
+                "(W){{ModId}}_BlackthornWand",
+                "(W){{ModId}}_BlackWalnutWand",
+                "(W){{ModId}}_BrazilwoodWand",
+                "(W){{ModId}}_CedarWand",
+                "(W){{ModId}}_CherryWand",
+                "(W){{ModId}}_ChestnutWand",
+                "(W){{ModId}}_CypressWand",
+                "(W){{ModId}}_DogwoodWand",
+                "(W){{ModId}}_EbonyWand",
+                "(W){{ModId}}_ElderWoodWand",
+                "(W){{ModId}}_ElmWand",
+                "(W){{ModId}}_EnglishOakWand",
+                "(W){{ModId}}_FirWand",
+                "(W){{ModId}}_HawthornWand",
+                "(W){{ModId}}_HazelWand",
+                "(W){{ModId}}_HollyWand",
+                "(W){{ModId}}_HornbeamWand",
+                "(W){{ModId}}_IvyWand",
+                "(W){{ModId}}_LarchWand",
+                "(W){{ModId}}_LaurelWand",
+                "(W){{ModId}}_MahoganyWand",
+                "(W){{ModId}}_MapleWand",
+                "(W){{ModId}}_OliveWand",
+                "(W){{ModId}}_PearWand",
+                "(W){{ModId}}_PineWand",
+                "(W){{ModId}}_PoplarWand",
+                "(W){{ModId}}_PricklyAshWand",
+                "(W){{ModId}}_RedOakWand",
+                "(W){{ModId}}_RedwoodWand",
+                "(W){{ModId}}_ReedWand",
+                "(W){{ModId}}_RosewoodWand",
+                "(W){{ModId}}_RowanWand",
+                "(W){{ModId}}_SilverLimeWand",
+                "(W){{ModId}}_SnakewoodWand",
+                "(W){{ModId}}_SpruceWand",
+                "(W){{ModId}}_SugarMapleWand",
+                "(W){{ModId}}_SwampMayhawWand",
+                "(W){{ModId}}_SycamoreWand",
+                "(W){{ModId}}_TamarackWand",
+                "(W){{ModId}}_VineWand",
+                "(W){{ModId}}_WalnutWand",
+                "(W){{ModId}}_WillowWand",
+                "(W){{ModId}}_YewWand"
+              ]
             },
             {
-              "Id": "{{ModId}}_AlderWand",
-              "ItemId": "(W){{ModId}}_AlderWand"
+              "Id": "WandTrade2",
+              "AvailableStock": 1,
+              "TradeItemId": "(O){{Random:{{WandTrade}}|key=2WandTrade}}",
+              "TradeItemAmount": 5,
+              "AvoidRepeat": true,
+              "RandomItemId": [
+                "(W){{ModId}}_AcaciaWand",
+                "(W){{ModId}}_AlderWand",
+                "(W){{ModId}}_AppleWand",
+                "(W){{ModId}}_AshWand",
+                "(W){{ModId}}_AspenWand",
+                "(W){{ModId}}_BeechWand",
+                "(W){{ModId}}_BirchWand",
+                "(W){{ModId}}_BlackthornWand",
+                "(W){{ModId}}_BlackWalnutWand",
+                "(W){{ModId}}_BrazilwoodWand",
+                "(W){{ModId}}_CedarWand",
+                "(W){{ModId}}_CherryWand",
+                "(W){{ModId}}_ChestnutWand",
+                "(W){{ModId}}_CypressWand",
+                "(W){{ModId}}_DogwoodWand",
+                "(W){{ModId}}_EbonyWand",
+                "(W){{ModId}}_ElderWoodWand",
+                "(W){{ModId}}_ElmWand",
+                "(W){{ModId}}_EnglishOakWand",
+                "(W){{ModId}}_FirWand",
+                "(W){{ModId}}_HawthornWand",
+                "(W){{ModId}}_HazelWand",
+                "(W){{ModId}}_HollyWand",
+                "(W){{ModId}}_HornbeamWand",
+                "(W){{ModId}}_IvyWand",
+                "(W){{ModId}}_LarchWand",
+                "(W){{ModId}}_LaurelWand",
+                "(W){{ModId}}_MahoganyWand",
+                "(W){{ModId}}_MapleWand",
+                "(W){{ModId}}_OliveWand",
+                "(W){{ModId}}_PearWand",
+                "(W){{ModId}}_PineWand",
+                "(W){{ModId}}_PoplarWand",
+                "(W){{ModId}}_PricklyAshWand",
+                "(W){{ModId}}_RedOakWand",
+                "(W){{ModId}}_RedwoodWand",
+                "(W){{ModId}}_ReedWand",
+                "(W){{ModId}}_RosewoodWand",
+                "(W){{ModId}}_RowanWand",
+                "(W){{ModId}}_SilverLimeWand",
+                "(W){{ModId}}_SnakewoodWand",
+                "(W){{ModId}}_SpruceWand",
+                "(W){{ModId}}_SugarMapleWand",
+                "(W){{ModId}}_SwampMayhawWand",
+                "(W){{ModId}}_SycamoreWand",
+                "(W){{ModId}}_TamarackWand",
+                "(W){{ModId}}_VineWand",
+                "(W){{ModId}}_WalnutWand",
+                "(W){{ModId}}_WillowWand",
+                "(W){{ModId}}_YewWand"
+              ]
             },
             {
-              "Id": "{{ModId}}_AppleWand",
-              "ItemId": "(W){{ModId}}_AppleWand"
+              "Id": "WandTrade3",
+              "AvailableStock": 1,
+              "TradeItemId": "(O){{Random:{{WandTrade}}|key=3WandTrade}}",
+              "TradeItemAmount": 5,
+              "AvoidRepeat": true,
+              "RandomItemId": [
+                "(W){{ModId}}_AcaciaWand",
+                "(W){{ModId}}_AlderWand",
+                "(W){{ModId}}_AppleWand",
+                "(W){{ModId}}_AshWand",
+                "(W){{ModId}}_AspenWand",
+                "(W){{ModId}}_BeechWand",
+                "(W){{ModId}}_BirchWand",
+                "(W){{ModId}}_BlackthornWand",
+                "(W){{ModId}}_BlackWalnutWand",
+                "(W){{ModId}}_BrazilwoodWand",
+                "(W){{ModId}}_CedarWand",
+                "(W){{ModId}}_CherryWand",
+                "(W){{ModId}}_ChestnutWand",
+                "(W){{ModId}}_CypressWand",
+                "(W){{ModId}}_DogwoodWand",
+                "(W){{ModId}}_EbonyWand",
+                "(W){{ModId}}_ElderWoodWand",
+                "(W){{ModId}}_ElmWand",
+                "(W){{ModId}}_EnglishOakWand",
+                "(W){{ModId}}_FirWand",
+                "(W){{ModId}}_HawthornWand",
+                "(W){{ModId}}_HazelWand",
+                "(W){{ModId}}_HollyWand",
+                "(W){{ModId}}_HornbeamWand",
+                "(W){{ModId}}_IvyWand",
+                "(W){{ModId}}_LarchWand",
+                "(W){{ModId}}_LaurelWand",
+                "(W){{ModId}}_MahoganyWand",
+                "(W){{ModId}}_MapleWand",
+                "(W){{ModId}}_OliveWand",
+                "(W){{ModId}}_PearWand",
+                "(W){{ModId}}_PineWand",
+                "(W){{ModId}}_PoplarWand",
+                "(W){{ModId}}_PricklyAshWand",
+                "(W){{ModId}}_RedOakWand",
+                "(W){{ModId}}_RedwoodWand",
+                "(W){{ModId}}_ReedWand",
+                "(W){{ModId}}_RosewoodWand",
+                "(W){{ModId}}_RowanWand",
+                "(W){{ModId}}_SilverLimeWand",
+                "(W){{ModId}}_SnakewoodWand",
+                "(W){{ModId}}_SpruceWand",
+                "(W){{ModId}}_SugarMapleWand",
+                "(W){{ModId}}_SwampMayhawWand",
+                "(W){{ModId}}_SycamoreWand",
+                "(W){{ModId}}_TamarackWand",
+                "(W){{ModId}}_VineWand",
+                "(W){{ModId}}_WalnutWand",
+                "(W){{ModId}}_WillowWand",
+                "(W){{ModId}}_YewWand"
+              ]
             },
             {
-              "Id": "{{ModId}}_AshWand",
-              "ItemId": "(W){{ModId}}_AshWand"
-            },
-            {
-              "Id": "{{ModId}}_AspenWand",
-              "ItemId": "(W){{ModId}}_AspenWand"
-            },
-            {
-              "Id": "{{ModId}}_BeechWand",
-              "ItemId": "(W){{ModId}}_BeechWand"
-            },
-            {
-              "Id": "{{ModId}}_BirchWand",
-              "ItemId": "(W){{ModId}}_BirchWand"
-            },
-            {
-              "Id": "{{ModId}}_BlackthornWand",
-              "ItemId": "(W){{ModId}}_BlackthornWand"
-            },
-            {
-              "Id": "{{ModId}}_BlackWalnutWand",
-              "ItemId": "(W){{ModId}}_BlackWalnutWand"
-            },
-            {
-              "Id": "{{ModId}}_BrazilwoodWand",
-              "ItemId": "(W){{ModId}}_BrazilwoodWand"
-            },
-            {
-              "Id": "{{ModId}}_CedarWand",
-              "ItemId": "(W){{ModId}}_CedarWand"
-            },
-            {
-              "Id": "{{ModId}}_CherryWand",
-              "ItemId": "(W){{ModId}}_CherryWand"
-            },
-            {
-              "Id": "{{ModId}}_ChestnutWand",
-              "ItemId": "(W){{ModId}}_ChestnutWand"
-            },
-            {
-              "Id": "{{ModId}}_CypressWand",
-              "ItemId": "(W){{ModId}}_CypressWand"
-            },
-            {
-              "Id": "{{ModId}}_DogwoodWand",
-              "ItemId": "(W){{ModId}}_DogwoodWand"
-            },
-            {
-              "Id": "{{ModId}}_EbonyWand",
-              "ItemId": "(W){{ModId}}_EbonyWand"
-            },
-            {
-              "Id": "{{ModId}}_ElderWoodWand",
-              "ItemId": "(W){{ModId}}_ElderWoodWand"
-            },
-            {
-              "Id": "{{ModId}}_ElmWand",
-              "ItemId": "(W){{ModId}}_ElmWand"
-            },
-            {
-              "Id": "{{ModId}}_EnglishOakWand",
-              "ItemId": "(W){{ModId}}_EnglishOakWand"
-            },
-            {
-              "Id": "{{ModId}}_FirWand",
-              "ItemId": "(W){{ModId}}_FirWand"
-            },
-            {
-              "Id": "{{ModId}}_HawthornWand",
-              "ItemId": "(W){{ModId}}_HawthornWand"
-            },
-            {
-              "Id": "{{ModId}}_HazelWand",
-              "ItemId": "(W){{ModId}}_HazelWand"
-            },
-            {
-              "Id": "{{ModId}}_HollyWand",
-              "ItemId": "(W){{ModId}}_HollyWand"
-            },
-            {
-              "Id": "{{ModId}}_HornbeamWand",
-              "ItemId": "(W){{ModId}}_HornbeamWand"
-            },
-            {
-              "Id": "{{ModId}}_IvyWand",
-              "ItemId": "(W){{ModId}}_IvyWand"
-            },
-            {
-              "Id": "{{ModId}}_LarchWand",
-              "ItemId": "(W){{ModId}}_LarchWand"
-            },
-            {
-              "Id": "{{ModId}}_LaurelWand",
-              "ItemId": "(W){{ModId}}_LaurelWand"
-            },
-            {
-              "Id": "{{ModId}}_MahoganyWand",
-              "ItemId": "(W){{ModId}}_MahoganyWand"
-            },
-            {
-              "Id": "{{ModId}}_MapleWand",
-              "ItemId": "(W){{ModId}}_MapleWand"
-            },
-            {
-              "Id": "{{ModId}}_OliveWand",
-              "ItemId": "(W){{ModId}}_OliveWand"
-            },
-            {
-              "Id": "{{ModId}}_PearWand",
-              "ItemId": "(W){{ModId}}_PearWand"
-            },
-            {
-              "Id": "{{ModId}}_PineWand",
-              "ItemId": "(W){{ModId}}_PineWand"
-            },
-            {
-              "Id": "{{ModId}}_PoplarWand",
-              "ItemId": "(W){{ModId}}_PoplarWand"
-            },
-            {
-              "Id": "{{ModId}}_PricklyAshWand",
-              "ItemId": "(W){{ModId}}_PricklyAshWand"
-            },
-            {
-              "Id": "{{ModId}}_RedOakWand",
-              "ItemId": "(W){{ModId}}_RedOakWand"
-            },
-            {
-              "Id": "{{ModId}}_RedwoodWand",
-              "ItemId": "(W){{ModId}}_RedwoodWand"
-            },
-            {
-              "Id": "{{ModId}}_ReedWand",
-              "ItemId": "(W){{ModId}}_ReedWand"
-            },
-            {
-              "Id": "{{ModId}}_RosewoodWand",
-              "ItemId": "(W){{ModId}}_RosewoodWand"
-            },
-            {
-              "Id": "{{ModId}}_RowanWand",
-              "ItemId": "(W){{ModId}}_RowanWand"
-            },
-            {
-              "Id": "{{ModId}}_SilverLimeWand",
-              "ItemId": "(W){{ModId}}_SilverLimeWand"
-            },
-            {
-              "Id": "{{ModId}}_SnakewoodWand",
-              "ItemId": "(W){{ModId}}_SnakewoodWand"
-            },
-            {
-              "Id": "{{ModId}}_SpruceWand",
-              "ItemId": "(W){{ModId}}_SpruceWand"
-            },
-            {
-              "Id": "{{ModId}}_SugarMapleWand",
-              "ItemId": "(W){{ModId}}_SugarMapleWand"
-            },
-            {
-              "Id": "{{ModId}}_SwampMayhawWand",
-              "ItemId": "(W){{ModId}}_SwampMayhawWand"
-            },
-            {
-              "Id": "{{ModId}}_SycamoreWand",
-              "ItemId": "(W){{ModId}}_SycamoreWand"
-            },
-            {
-              "Id": "{{ModId}}_TamarackWand",
-              "ItemId": "(W){{ModId}}_TamarackWand"
-            },
-            {
-              "Id": "{{ModId}}_VineWand",
-              "ItemId": "(W){{ModId}}_VineWand"
-            },
-            {
-              "Id": "{{ModId}}_WalnutWand",
-              "ItemId": "(W){{ModId}}_WalnutWand"
-            },
-            {
-              "Id": "{{ModId}}_WillowWand",
-              "ItemId": "(W){{ModId}}_WillowWand"
-            },
-            {
-              "Id": "{{ModId}}_YewWand",
-              "ItemId": "(W){{ModId}}_YewWand"
+              "Id": "WandTrade4",
+              "AvailableStock": 1,
+              "TradeItemId": "(O){{Random:{{WandTrade}}|key=4WandTrade}}",
+              "TradeItemAmount": 5,
+              "AvoidRepeat": true,
+              "RandomItemId": [
+                "(W){{ModId}}_AcaciaWand",
+                "(W){{ModId}}_AlderWand",
+                "(W){{ModId}}_AppleWand",
+                "(W){{ModId}}_AshWand",
+                "(W){{ModId}}_AspenWand",
+                "(W){{ModId}}_BeechWand",
+                "(W){{ModId}}_BirchWand",
+                "(W){{ModId}}_BlackthornWand",
+                "(W){{ModId}}_BlackWalnutWand",
+                "(W){{ModId}}_BrazilwoodWand",
+                "(W){{ModId}}_CedarWand",
+                "(W){{ModId}}_CherryWand",
+                "(W){{ModId}}_ChestnutWand",
+                "(W){{ModId}}_CypressWand",
+                "(W){{ModId}}_DogwoodWand",
+                "(W){{ModId}}_EbonyWand",
+                "(W){{ModId}}_ElderWoodWand",
+                "(W){{ModId}}_ElmWand",
+                "(W){{ModId}}_EnglishOakWand",
+                "(W){{ModId}}_FirWand",
+                "(W){{ModId}}_HawthornWand",
+                "(W){{ModId}}_HazelWand",
+                "(W){{ModId}}_HollyWand",
+                "(W){{ModId}}_HornbeamWand",
+                "(W){{ModId}}_IvyWand",
+                "(W){{ModId}}_LarchWand",
+                "(W){{ModId}}_LaurelWand",
+                "(W){{ModId}}_MahoganyWand",
+                "(W){{ModId}}_MapleWand",
+                "(W){{ModId}}_OliveWand",
+                "(W){{ModId}}_PearWand",
+                "(W){{ModId}}_PineWand",
+                "(W){{ModId}}_PoplarWand",
+                "(W){{ModId}}_PricklyAshWand",
+                "(W){{ModId}}_RedOakWand",
+                "(W){{ModId}}_RedwoodWand",
+                "(W){{ModId}}_ReedWand",
+                "(W){{ModId}}_RosewoodWand",
+                "(W){{ModId}}_RowanWand",
+                "(W){{ModId}}_SilverLimeWand",
+                "(W){{ModId}}_SnakewoodWand",
+                "(W){{ModId}}_SpruceWand",
+                "(W){{ModId}}_SugarMapleWand",
+                "(W){{ModId}}_SwampMayhawWand",
+                "(W){{ModId}}_SycamoreWand",
+                "(W){{ModId}}_TamarackWand",
+                "(W){{ModId}}_VineWand",
+                "(W){{ModId}}_WalnutWand",
+                "(W){{ModId}}_WillowWand",
+                "(W){{ModId}}_YewWand"
+              ]
             }
           ]
         },
-        "{{ModId}}_SpintwitchesSportingNeeds": {
+        /*"{{ModId}}_SpintwitchesSportingNeeds": {
           "Owners": [
             {
               // Add shop hours here
@@ -620,7 +664,7 @@
               "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_ZonkosJokeShop"
             }
           ]
-        }
+        }*/
       }
     }
   ]
