@@ -1,6 +1,150 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts Valley Magical Well Seasonal Summer",
+      "Action": "EditImage",
+      "Target": "Maps/z_MagicalWell_CT_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_MagicalWell_CT_Hogwarts.png",
+      "FromArea": {
+        "X": 48,
+        "Y": 0,
+        "Width": 48,
+        "Height": 80
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 48,
+        "Height": 80
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsValley": true,
+        "Season |contains= Summer": true
+      },
+      "Update": "OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Valley Magical Well Seasonal Fall",
+      "Action": "EditImage",
+      "Target": "Maps/z_MagicalWell_CT_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_MagicalWell_CT_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 80,
+        "Width": 48,
+        "Height": 80
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 48,
+        "Height": 80
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsValley": true,
+        "Season |contains= Fall": true
+      },
+      "Update": "OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Valley Magical Well Seasonal Winter",
+      "Action": "EditImage",
+      "Target": "Maps/z_MagicalWell_CT_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_MagicalWell_CT_Hogwarts.png",
+      "FromArea": {
+        "X": 48,
+        "Y": 80,
+        "Width": 48,
+        "Height": 80
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 48,
+        "Height": 80
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsValley": true,
+        "Season |contains= Winter": true
+      },
+      "Update": "OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Valley Farmhouse Seasonal Summer",
+      "Action": "EditImage",
+      "Target": "Maps/z_Farmhouse_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_Farmhouse_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 160,
+        "Y": 0,
+        "Width": 144,
+        "Height": 432
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 144,
+        "Height": 432
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsValley": true,
+        "Season |contains= Summer": true
+      },
+      "Update": "OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Valley Farmhouse Seasonal Fall",
+      "Action": "EditImage",
+      "Target": "Maps/z_Farmhouse_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_Farmhouse_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 320,
+        "Y": 0,
+        "Width": 144,
+        "Height": 432
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 144,
+        "Height": 432
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsValley": true,
+        "Season |contains= Fall": true
+      },
+      "Update": "OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Valley Farmhouse Seasonal Winter",
+      "Action": "EditImage",
+      "Target": "Maps/z_Farmhouse_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_Farmhouse_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 480,
+        "Y": 0,
+        "Width": 144,
+        "Height": 432
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 144,
+        "Height": 432
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsValley": true,
+        "Season |contains= Winter": true
+      },
+      "Update": "OnLocationChange"
+    },
+    {
       "LogName": "Hogwarts Valley Hagrid Crop Area Untill",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsValley",
@@ -228,7 +372,7 @@
           }
         },
         /*Farmhouse*/
-        {
+        /*{
           "Position": {
             "X": 156,
             "Y": 56
@@ -237,7 +381,7 @@
           "SetProperties": {
             "Action": "Warp 25 30 {{ModId}}_HogwartsValleyFarmhouse"
           }
-        },
+        },*/
 /*Hogsmeade Station*/
         {
           "Position": {

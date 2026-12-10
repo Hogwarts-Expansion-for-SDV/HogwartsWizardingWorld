@@ -97,11 +97,10 @@
       }
     },
     {
-      "LogName": "Hogwarts Grand Staircase Warps",
+      "LogName": "Hogwarts Grand Staircase Common Room Gryffindor",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsGrandStaircase",
       "MapTiles": [
-        /*Common Room Gryffindor*/
         {
           "Position": {
             "X": 14,
@@ -121,8 +120,17 @@
           "SetProperties": {
             "Action": "Warp 24 25 {{ModId}}_HogwartsCommonRoomGryffindor"
           }
-        },
-        /*Common Room Ravenclaw*/
+        }
+      ],
+      "When": {
+        "HasFlag |contains= {{ModId}}_Gryffindor": true
+      }
+    },
+    {
+      "LogName": "Hogwarts Grand Staircase Common Room Ravenclaw",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsGrandStaircase",
+      "MapTiles": [
         {
           "Position": {
             "X": 43,
@@ -132,8 +140,17 @@
           "SetProperties": {
             "Action": "Warp 24 32 {{ModId}}_HogwartsCommonRoomRavenclaw"
           }
-        },
-        /*Common Room Slytherin*/
+        }
+      ],
+      "When": {
+        "HasFlag |contains= {{ModId}}_Ravenclaw": true
+      }
+    },
+    {
+      "LogName": "Hogwarts Grand Staircase Common Room Slytherin",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsGrandStaircase",
+      "MapTiles": [
         {
           "Position": {
             "X": 39,
@@ -143,8 +160,18 @@
           "SetProperties": {
             "Action": "Warp 24 31 {{ModId}}_HogwartsCommonRoomSlytherin"
           }
-        },
-        //Faculty Tower (WIP)
+        }
+      ],
+      "When": {
+        "HasFlag |contains= {{ModId}}_Slytherin": true
+      }
+    },
+    {
+      "LogName": "Hogwarts Grand Staircase Warps",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsGrandStaircase",
+      "MapTiles": [
+        //Faculty Tower
         {
           "Position": {
             "X": 0,

@@ -1,6 +1,58 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts Bell Tower Courtyard NPC Barrier",
+      "Action": "EditData",
+      "Target": "DMT/Tiles",
+      "Entries": {
+        "{{ModId}}_NPCBarrierBellTowerCourtyard": {
+          "Locations": [
+            "{{ModId}}_HogwartsBellTowerCourtyard"
+          ],
+          "Layers": [
+            "Back"
+          ],
+          "Rectangles": [
+            {
+              "X": 145,
+              "Y": 41,
+              "Width": 3,
+              "Height": 1
+            },
+            {
+              "X": 148,
+              "Y": 57,
+              "Width": 1,
+              "Height": 13
+            },
+            {
+              "X": 153,
+              "Y": 46,
+              "Width": 1,
+              "Height": 3
+            },
+            {
+              "X": 156,
+              "Y": 49,
+              "Width": 15,
+              "Height": 1
+            }
+          ],
+          "Actions": [
+            {
+              "LogName": "NPCBarrier",
+              "Key": "DMT/barrier",
+              "Value": "NPC",
+              "Trigger": "Load"
+            }
+          ]
+        }
+      },
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true
+      }
+    },
+    {
       "LogName": "Hogwarts Bell Tower Courtyard Creature Pen 1",
       "Action": "EditMap",
       "Target": "Maps/{{ModID}}_HogwartsBellTowerCourtyard",

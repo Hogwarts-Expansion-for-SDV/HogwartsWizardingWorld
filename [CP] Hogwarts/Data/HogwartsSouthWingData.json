@@ -89,11 +89,10 @@
       }
     },
     {
-      "LogName": "Hogwarts South Wing Warps",
+      "LogName": "Hogwarts Grand Staircase Common Room Hufflepuff",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsSouthWing",
       "MapTiles": [
-        /*Common Room Hufflepuff*/
         {
           "Position": {
             "X": 14,
@@ -103,7 +102,17 @@
           "SetProperties": {
             "Action": "Warp 25 26 {{ModId}}_HogwartsCommonRoomHufflepuff"
           }
-        },
+        }
+      ],
+      "When": {
+        "HasFlag |contains= {{ModId}}_Hufflepuff": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Warps",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsSouthWing",
+      "MapTiles": [
         // Faculty Tower
         {
           "Position": {

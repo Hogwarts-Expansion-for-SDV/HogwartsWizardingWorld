@@ -21,7 +21,7 @@
         "{{ModId}}_DivinationClassroom{{Day}}{{Season}}{{Year}}LTL": {
           "Location": "{{ModId}}_HogwartsDivinationClassroom",
           "ShopType": "CCBundle",
-          "BundleDescription": "Creature Den Divination",
+          "BundleDescription": "Tessomancy",
           "ShopEvent": "none",
           "ShopPosition": "7, 11",
           "ShopTexture": "Maps/HogwartsBlankBundle",
@@ -75,7 +75,7 @@
       "PatchMode": "Overlay"
     },
     /*Left Top Right - Creature*/
-    {
+    /*{
       "LogName": "Hogwarts Divination Classroom Unlockable Bundle Left Top Right",
       "Action": "EditData",
       "Target": "UnlockableBundles/Bundles",
@@ -122,7 +122,7 @@
       "When": {
         "HasMod |contains= DLX.Bundles": true
       }
-    },
+    },*/
     /*Left Top Left - Creature Den*/
     {
       "LogName": "Hogwarts Divination Classroom Unlockable Bundle Left Bottom Left",
@@ -132,14 +132,14 @@
         "{{ModId}}_DivinationClassroom{{Day}}{{Season}}{{Year}}LBL": {
           "Location": "{{ModId}}_HogwartsDivinationClassroom",
           "ShopType": "CCBundle",
-          "BundleDescription": "Charmed Tent Divination",
+          "BundleDescription": "Xylomancy",
           "ShopEvent": "none",
           "ShopPosition": "4, 14",
           "ShopTexture": "Maps/HogwartsBlankBundle",
           "DrawQuestionMark": true,
           "QuestionMarkOffset": "24, 32",
           "Price": {
-            "815": 1
+            "388": 10
           },
           "BundleCompletedActions": [
             "AddMail Current {{ModId}}_HogwartsDivinationCharmedTent now"
