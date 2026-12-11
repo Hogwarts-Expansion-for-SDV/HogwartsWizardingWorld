@@ -6,28 +6,249 @@
       "Target": "Data/Events/{{ModId}}_ForbiddenForestCentaurCamp, Data/Events/{{ModId}}_HogsmeadeVillage, Data/Events/{{ModId}}_HogsmeadeStation, Data/Events/{{ModId}}_HogwartsBellTowerCourtyard, Data/Events/{{ModId}}_HogwartsGrandStaircase, Data/Events/{{ModId}}_HogwartsPotionsClassroom, Data/Events/{{ModId}}_HogwartsTransfigurationClassroom, Data/Events/{{ModId}}_HogwartsTransfigurationWing, Data/Events/{{ModId}}_Ollivanders, Data/Events/{{ModId}}_HogwartsGreatHall, Data/Events/{{ModId}}_HogwartsHeadmistressOffice, Data/Events/{{ModId}}_HogsHeadInn, Data/Events/{{ModId}}_HogwartsSoARClassroom, Data/Events/{{ModId}}_HogwartsLibraryAnnex, Data/Events/{{ModId}}_HogwartsMagicalTheoryClassroom, Data/Events/{{ModId}}_HogwartsSouthWing, Data/Events/{{ModId}}_ScenicViewpointEast",
       "FromFile": "Data/blank.json"
     },
-    
-    ///////////////TRANSFIGURATION ASSETS///////////////////
-    
-    //////////////////////////////////////////////////////
-    
-    
-    // Bell Tower Courtyard 
-    
-    
-    // Forest - Fix viewport in Wizard35
-    
-    	// Hogsmeade 
-    /*{
-      "LogName": "Hogsmeade - Hog's Head Events",
+    {
+      "LogName": "Hogwarts Quests",
       "Action": "EditData",
-      "Target": "Data/Events/{{ModId}}_HogsmeadeStation",
+      "Target": "Data/Quests",
       "Entries": {
-        "{{ModId}}_Inti05": "none/55 78/farmer 200 200 0 HogwartsOllivander 52 77 2 HogwartsAberforth 50 75 2/skippable/pause 500/playMusic none/pause 300
-		/speak HogwartsAberforth \"You're lurking again. Come in or clear off.\"/pause 500"
+"{{ModId}}_WandAcquire": "Basic/The Wand Chooses The Wizard/Acquire a wand from Ollivanders Wand Shop. /Go to Ollivanders at Hogsmeade Village.///0//",
+"{{ModId}}_ChapterOne.2Quest": "Basic/See Hogwarts Headmistress/Headmistress McGonagall wants to see you./Go to her office at the top of the Grand Staircase.///0//",
+"{{ModId}}_McGonagallExpectations": "Basic/Make Solid Friendships/Headmistress McGonagall expects me to work hard, find what sparks my interests, and make solid friendships./Befriend Andrew, Suryawati, and Mr. Ollivander.///0//",
+"{{ModId}}_MRasmodiusMentorship": "Basic/M. Rasmodius/Learn from M. Rasmodius./Befriend M. Rasmodius.///0//",
+"{{ModId}}_Andrew1HeartEvent": "Basic/Transfiguration Class/Attend Transfiguration Class at the Transfiguration Wing./Transfiguration Class is from 8 AM to 1 PM.///0//",
+"{{ModId}}_Suryawati1HeartEvent": "Basic/Grand Staircase/This part of Hogwarts contains staircases that accesses numerous floors./Go to the Grand Staircase between 12 PM and 5 PM.///0//",
+"{{ModId}}_MRasmodius1HeartEvent": "Basic/Emergent Wizard Mentor/As an Emergent Wizard, the Ministry of Magic has assigned you a mentor. /Go to the Wizard Tower at the Cindersap Forest.///0//",
+"{{ModId}}_ChapterOne.3Quest": "Basic/See Professor of Transfiguration/You have been summoned to speak to Professor Granger./Have 1 free inventory slot and go to Transfiguration Class between 6 AM and 6 PM.///0//",
+"{{ModId}}_Andrew2HeartEvent": "Basic/Magical Theory/Attend Magical Theory Class at the Transfiguration Wing./Go to Magical Theory Class.///0//",
+"{{ModId}}_MRasmodius3HeartEvent": "Basic/Wizard Training/Learn how to protect Stardew Valley./Go to Cindersap Forest.///0//",
+"{{ModId}}_Ollivander2HeartEvent": "Basic/Support Group Meeting/Professor Granger would like your help and presence at the support group meeting./Go to the Great Hall at the Grand Staircase.///0//",
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Trigger Actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModId}}_WandAcquireQuest": {
+          "Id": "{{ModId}}_WandAcquireQuest",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.1, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WandAcquireQuest",
+          "Action": "AddQuest {{ModId}}_WandAcquire",
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_WandAcquireQuestComplete": {
+          "Id": "{{ModId}}_WandAcquireQuestComplete",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_WandRegistered, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WandAcquireQuestComplete",
+          "Actions": [
+            "RemoveQuest {{ModId}}_WandAcquire",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_ChapterOne.2Quest": {
+          "Id": "{{ModId}}_ChapterOne.2Quest",
+          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WandAcquireQuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.2Quest",
+          "Action": "AddQuest {{ModId}}_ChapterOne.2Quest",
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_ChapterOne.2QuestComplete": {
+          "Id": "{{ModId}}_ChapterOne.2QuestComplete",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_WandRegistered, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.2QuestComplete",
+          "Actions": [
+            "RemoveQuest {{ModId}}_ChapterOne.2Quest",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_McGonagallExpectationsQuest": {
+          "Id": "{{ModId}}_McGonagallExpectationsQuest",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.2QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest",
+          "Actions": [
+            "AddQuest {{ModId}}_McGonagallExpectations",
+            "AddQuest {{ModId}}_MRasmodiusMentorship"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_McGonagallExpectationsQuestComplete": {
+          "Id": "{{ModId}}_McGonagallExpectationsQuestComplete",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsAndrew 2000, PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 2000, PLAYER_FRIENDSHIP_POINTS Current HogwartsSuryawati 2000, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuestComplete",
+          "Actions": [
+            "RemoveQuest {{ModId}}_McGonagallExpectations",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_MRasmodiusMentorshipQuestComplete": {
+          "Id": "{{ModId}}_MRasmodiusMentorshipQuestComplete",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current Wizard 1250, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodiusMentorshipQuestComplete",
+          "Actions": [
+            "RemoveQuest {{ModId}}_MRasmodiusMentorship",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew1HeartEventQuest": {
+          "Id": "{{ModID}}_Andrew1HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsAndrew 10, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew1HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Andrew1HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew1HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Andrew1HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Andrew15, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew1HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Andrew1HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_MRasmodius0HeartEventQuest": {
+          "Id": "{{ModID}}_MRasmodius0HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current Wizard 10, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius0HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_MRasmodius1HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_MRasmodius0HeartEventQuestComplete": {
+          "Id": "{{ModID}}_MRasmodius0HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_MRasmodius05, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius0HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_MRasmodius0HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Suryawati1HeartEventQuest": {
+          "Id": "{{ModID}}_Suryawati1HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsSuryawati 10, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Suryawati1HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Suryawati1HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Suryawati1HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Suryawati1HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Suryawati15, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Suryawati1HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Suryawati1HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_ChapterOne.3Quest": {
+          "Id": "{{ModID}}_ChapterOne.3Quest",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Andrew15, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_MRasmodius05, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Suryawati15, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.3Quest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_ChapterOne.3Quest",
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_ChapterOne.3QuestComplete": {
+          "Id": "{{ModId}}_ChapterOne.3QuestComplete",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.3QuestComplete",
+          "Actions": [
+            "RemoveQuest {{ModId}}_ChapterOne.3Quest",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew2HeartEventQuest": {
+          "Id": "{{ModID}}_Andrew2HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsAndrew 500, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.3QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew2HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Andrew2HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew2HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Andrew2HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Andrew25, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew2HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Andrew2HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_MRasmodius3HeartEventQuest": {
+          "Id": "{{ModID}}_MRasmodius3HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current Wizard 750, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius3HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_MRasmodius1HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_MRasmodius3HeartEventQuestComplete": {
+          "Id": "{{ModID}}_MRasmodius3HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_MRasmodius35, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius3HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_MRasmodius3HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander2HeartEventQuest": {
+          "Id": "{{ModID}}_Ollivander2HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 500, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander2HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Ollivander2HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander2HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Ollivander2HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander25, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander2HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Ollivander2HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
       }
-    },/*
-      {
+    },
+    {
+      "LogName": "Hogwarts Transfiguration Wing Events",
+      "Action": "EditData",
+      "Target": "Data/Events/{{ModId}}_HogwartsTransfigurationWing",
+      "Entries": {
+        "{{ModId}}_Peeves": "none/35 48/farmer 30 44 1 HogwartsPeeves 43 44 3/skippable/pause 250/move farmer 4 0 1/move farmer 0 4 2 true/
+        pause 1500/speed HogwartsPeeves 8/move HogwartsPeeves -16 0 3 true/pause 500/beginSimultaneousCommand/showFrame farmer 94/jump farmer/emote farmer 16/
+        playSound wand/endSimultaneousCommand/pause 1000/faceDirection farmer 0/pause 200/emote farmer 8/pause 1000/faceDirection farmer 1/pause 500/warp HogwartsPeeves 40 48/
+        faceDirection farmer 3/pause 250/move HogwartsPeeves -4 0 3/pause 500/animate HogwartsPeeves false true 100 16 17 16 17 16 17 16 17/playSound dustMeep/playSound dustMeep/pause 1000/
+        jump farmer/beginSimultaneousCommand/warp HogwartsPeeves 999 999/faceDirection farmer 1/pause 1000/emote farmer 12/pause 1000/globalFade/viewport 1999 1999/pause 500/end"
+      }
+    },
+    {
+      "LogName": "Hogwarts Transfiguration Wing Peeves Prank Event",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsTransfigurationWing",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 30,
+            "Y": 44
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "DMT/event_Once_On": "Data/Events/{{ModId}}_HogwartsTransfigurationWing|{{ModId}}_Peeves|"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
+        "HasSeenEvent |contains= {{ModId}}_Peeves": false
+      }
+    }
+    /*{
       "LogName": "Hogsmeade - Hog's Head Events",
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogsmeadeVillage",
@@ -63,44 +284,5 @@
 		/globalFade/viewport -1000 -1000/pause 1000/end"
       }
     },*/
-    // Grand Staircase 
-    
-    // Ollivanders (notes: Priority new locations; *flashbacks*? rewrite dialogue and fix mistakes: check Cutscenes.dockx)
-    // Wizard Tower
-    
-    ////Transfiguration Wing////
-    {
-      "LogName": "Hogwarts Transfiguration Wing Events",
-      "Action": "EditData",
-      "Target": "Data/Events/{{ModId}}_HogwartsTransfigurationWing",
-      "Entries": {
-        "{{ModId}}_Peeves": "none/35 48/farmer 30 44 1 HogwartsPeeves 43 44 3/skippable/pause 250/move farmer 4 0 1/move farmer 0 4 2 true/
-        pause 1500/speed HogwartsPeeves 8/move HogwartsPeeves -16 0 3 true/pause 500/beginSimultaneousCommand/showFrame farmer 94/jump farmer/emote farmer 16/
-        playSound wand/endSimultaneousCommand/pause 1000/faceDirection farmer 0/pause 200/emote farmer 8/pause 1000/faceDirection farmer 1/pause 500/warp HogwartsPeeves 40 48/
-        faceDirection farmer 3/pause 250/move HogwartsPeeves -4 0 3/pause 500/animate HogwartsPeeves false true 100 16 17 16 17 16 17 16 17/playSound dustMeep/playSound dustMeep/pause 1000/
-        jump farmer/beginSimultaneousCommand/warp HogwartsPeeves 999 999/faceDirection farmer 1/pause 1000/emote farmer 12/pause 1000/globalFade/viewport 1999 1999/pause 500/end"
-      }
-    },
-    {
-      "LogName": "Hogwarts Transfiguration Wing Peeves Prank Event",
-      "Action": "EditMap",
-      "Target": "Maps/{{ModId}}_HogwartsTransfigurationWing",
-      "MapTiles": [
-        {
-          "Position": {
-            "X": 30,
-            "Y": 44
-          },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/event_Once_On": "Data/Events/{{ModId}}_HogwartsTransfigurationWing|{{ModId}}_Peeves|"
-          }
-        }
-      ],
-      "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
-        "HasSeenEvent |contains= {{ModId}}_Peeves": false
-      }
-    }
   ]
 }

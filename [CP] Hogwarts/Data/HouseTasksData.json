@@ -15,7 +15,7 @@
       "Target": "Data/Quests",
       "Entries": {
         "{{ModId}}_HogwartsLetterAcceptance": "Basic/Deliver Hogwarts Emblem/Deliver the Hogwarts Emblem to one of the designated locations:                                                                                           -Guild for brave adventurers          -Shop selling seeds and saplings          -Museum containing books                    -Forest that leads to a dark entrance/Deliver Hogwarts Emblem///0//",
-        "{{ModId}}_HogsmeadeStationFlooFlame": "Basic/Go To Hogsmeade Station/Use a Floo Flame either at the Wizard's Tower or with fireplace furniture to get to Hogsmeade Station. /Go to Hogsmeade Station///0//"
+        "{{ModId}}_HogsmeadeStationFlooFlame": "Basic/Go To Hogsmeade Station/Use a Floo Flame at the Wizard's Tower to get to Hogsmeade Station./Go to Hogsmeade Station///0//"
       }
     },
     {
@@ -47,7 +47,7 @@
         "{{ModId}}_HogwartsFlooFlameHogsmeadeStationQuestComplete": {
           "Id": "{{ModId}}_HogwartsFlameHogsmeadeStationQuestComplete",
           "Trigger": "LocationChanged",
-          "Condition": "LOCATION_NAME Here {{ModId}}_HogsmeadeStation",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.1, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogwartsFlameHogsmeadeStationQuestComplete",
           "Action": "RemoveQuest {{ModId}}_HogsmeadeStationFlooFlame",
           "MarkActionApplied": true
         }
