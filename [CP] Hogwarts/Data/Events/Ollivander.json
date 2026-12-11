@@ -84,7 +84,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_Ollivanders",
       "Entries": {
-          "{{ModId}}_Ollivander05": "50s/8 16/farmer 100 100 0 HogwartsOllivander 3 6 0 HogwartsOllivandersLocket 7 16 0/skippable/
+          "{{ModId}}_Ollivander05/e {{ModId}}_ChapterOne.1/t 600 1600": "50s/8 16/farmer 100 100 0 HogwartsOllivander 3 6 0 HogwartsOllivandersLocket 7 16 0/skippable/
         temporaryAnimatedSprite \"{{ModId}}/LocketOpen\" 0 0 16 16 100000000 1 1 7 15 false true 14 0 1 0 0 0/pause 1000/playSound doorClose/
         pause 200/warp farmer 8 20/pause 1000/emote HogwartsOllivandersLocket 16/pause 500/speak HogwartsOllivandersLocket \"Father, we have a customer!\"/
         facedirection HogwartsOllivander 2/pause 600/textAboveHead HogwartsOllivandersLocket \"Hello, how may I help you today?\"/pause 1000/
@@ -122,7 +122,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogwartsGreatHall",
       "Entries": {
-        "{{ModId}}_Ollivander25": "sadpiano/15 30/farmer 17 28 0 HogwartsOllivander 15 32 0 HogwartsHermione 15 23 2 HogwartsHarry 13 22 2 HogwartsHagrid 10 29 0 HogwartsSlughorn 20 27 3 HogwartsMcGonagall 17 22 2 HogwartsFilch 22 22 2 HogwartsInti 4 23 2 HogwartsSprout 10 27 2 HogwartsAberforth 20 30 3/skippable/
+        "{{ModId}}_Ollivander25/e {{ModId}}_Ollivvander05/e {{ModId}}_ChapterOne.3/f HogwartsOllivander 250/t 1400 1800": "sadpiano/15 30/farmer 17 28 0 HogwartsOllivander 15 32 0 HogwartsHermione 15 23 2 HogwartsHarry 13 22 2 HogwartsHagrid 10 29 0 HogwartsSlughorn 20 27 3 HogwartsMcGonagall 17 22 2 HogwartsFilch 22 22 2 HogwartsInti 4 23 2 HogwartsSprout 10 27 2 HogwartsAberforth 20 30 3/skippable/
         animate HogwartsMcGonagall false true 250 16 16 16 17 18 17 16 16 16 16/viewport move 0 -1 3000/animate HogwartsHermione false true 500 16 17/animate HogwartsInti false true 500 20 21/pause 1000/move HogwartsOllivander 0 -4 0/pause 250/stopAnimation HogwartsHermione 0/
         jump HogwartsHermione/faceDirection HogwartsHagrid 1/pause 500/emote HogwartsHagrid 32/faceDirection HogwartsSprout 1/faceDirection farmer 3/emote farmer 32 true/
         speak HogwartsHermione \"Mr. Ollivander? I'm glad you could make it.\"/pause 250/emote HogwartsOllivander 60/pause 250/textAboveHead HogwartsHermione \"Have a seat everyone!\"/move HogwartsOllivander -2 0 3/faceDirection HogwartsOllivander 0/
@@ -141,7 +141,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogsHeadInn",
       "Entries": {
-          "{{ModId}}_Ollivander45": "spirits_eve/999 999/farmer 220 23 0 HogwartsOllivander 10 20 0 HogwartsAberforth 2 17 2 HogwartsDraco -1000 -1000 0 HogwartsOllivandersLocket 5 6 0/skippable/
+          "{{ModId}}_Ollivander45/e {{ModId}}_Ollivander25/e {{ModId}}_ChapterOne.4/f HogwartsOllivander 750/t 1800 2600": "spirits_eve/999 999/farmer 220 23 0 HogwartsOllivander 10 20 0 HogwartsAberforth 2 17 2 HogwartsDraco -1000 -1000 0 HogwartsOllivandersLocket 5 6 0/skippable/
           addObject 3 22 {{ModId}}_Butterbeer 3/addObject 15 18 {{ModId}}_Butterbeer 3/addObject 23 22 {{ModId}}_Butterbeer 3/
           addTemporaryActor HogwartsDarkWizard1 16 32 1 19 1 true Character /addTemporaryActor ShadyGuys 16 32 5 23 2 true Monster/animate ShadyGuys false true 150 0 0 0 0 0 3 1 1 1 1 1 3 0 0 0 0 0 3 2 2 2 2 2 3/addTemporaryActor ShadyGuys 16 32 19 17 2 true Monster bird/
           animate bird false true 250 8 8 8 8 9 10 9/addTemporaryActor ShadyGuys 16 32 22 22 2 true Monster wine/animate wine false true 800 4 5/addTemporaryActor ShadyGuys 16 32 23 21 2 true Monster mug/animate mug false true 500 6 7/
@@ -167,7 +167,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_Ollivanders",
       "Entries": {
-          "{{ModId}}_Ollivander70": "none/999 999/farmer 3 14 0 HogwartsOllivander 9 6 1/skippable/animate HogwartsOllivander false true 250 21 22 23 22 21/
+          "{{ModId}}_Ollivander70/e {{ModId}}_Ollivander65/f HogwartsOllivander 1750/t 1600 2200": "none/999 999/farmer 3 14 0 HogwartsOllivander 9 6 1/skippable/animate HogwartsOllivander false true 250 21 22 23 22 21/
           pause 800/playSound doorClose/pause 800/move farmer 0 -7 1 true/pause 200/viewport 8 7 true/temporarySprite 7 5 4 10 200 false 3/playSound fairy_heal/temporarySprite 11 4 4 10 200 false 3/temporarySprite 9 3 4 10 200 false 3/playSound fairy_heal/
           pause 1000/temporarySprite 7 5 4 10 100 false 3/temporarySprite 10 5 4 10 200 false 3/playSound fairy_heal/temporarySprite 9 4 4 10 200 false 3/pause 1000/temporarySprite 8 5 4 10 200 false 3/temporarySprite 11 5 4 10 100 false 3/temporarySprite 9 4 4 10 100 false 3/
           temporarySprite 8 5 3 10 100 false 3/temporarySprite 10 5 3 10 200 false 3/playSound fairy_heal/temporarySprite 9 4 3 10 100 false 3/temporarySprite 7 5 3 10 200 false 3/temporarySprite 11 4 3 10 100 false 3/temporarySprite 9 3 3 10 200 false 3/playSound fairy_heal/pause 1000/
@@ -197,7 +197,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_ScenicViewpointEast",
       "Entries": {
-          "{{ModId}}_Ollivander65": "harveys_theme_jazz/12 28/farmer 24 21 3 HogwartsOllivander 11 21 0/skippable/
+          "{{ModId}}_Ollivander65/e {{ModId}}_Ollivander45/e {{ModId}}_ChapterOne.4/f HogwartsOllivander 1250/t 1300 1800": "harveys_theme_jazz/12 28/farmer 24 21 3 HogwartsOllivander 11 21 0/skippable/
           addTemporaryActor ShadyGuys 16 32 12 20 2 true Monster Painting/addObject 10 20 {{ModId}}_OllivandersLocket -1/showFrame Painting 11/positionOffset HogwartsOllivander 30 -30/animate HogwartsOllivander false true 400 16 17 18 19 18 17/pause 2000/
           move farmer -9 0 3 true/pause 4000/emote farmer 8/pause 2500/emote HogwartsOllivander 40/pause 1000/jump farmer/pause 2000/stopAnimation HogwartsOllivander 16/faceDirection HogwartsOllivander 1/pause 500/
           textAboveHead HogwartsOllivander \"Oh...\"/pause 2500/speak HogwartsOllivander \"I didn't hear you coming, Mr. @.^I didn't hear you coming, Miss @.\"/pause 1000/move farmer -2 0 3/pause 1000/question null \"#Is that a painting of your daughter? #What a beautiful painting! #Woah, nice work.\"/
@@ -217,7 +217,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogsmeadeVillage",
       "Entries": {
-          "{{ModId}}_Ollivander85": "none/32 89/farmer 32 89 0 HogwartsOllivander 33 90 3/skippable/pause 800/
+          "{{ModId}}_Ollivander85/e {{ModId}}_Ollivander70/f HogwartsOllivander 1750": "none/32 89/farmer 32 89 0 HogwartsOllivander 33 90 3/skippable/pause 800/
           action mushymato.MMAP_ScaledOverlay 1000 \"{{ModId}}/z_Ollivander15_Hogwarts\" LetterBox/
           globalFade/viewport -1000 -1000/pause 1000/end"
         },
