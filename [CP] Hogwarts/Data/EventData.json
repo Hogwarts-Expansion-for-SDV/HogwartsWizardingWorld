@@ -22,6 +22,14 @@
 "{{ModId}}_Andrew2HeartEvent": "Basic/Magical Theory/Attend Magical Theory Class at the Transfiguration Wing./Go to Magical Theory Class.///0//",
 "{{ModId}}_MRasmodius3HeartEvent": "Basic/Wizard Training/Learn how to protect Stardew Valley./Go to Cindersap Forest.///0//",
 "{{ModId}}_Ollivander2HeartEvent": "Basic/Support Group Meeting/Professor Granger would like your help and presence at the support group meeting./Go to the Great Hall at the Grand Staircase.///0//",
+"{{ModId}}_Suryawati2HeartEvent": "Basic/Whomping Willow/Planted on Hogwarts grounds is a violent sentient tree. Warning: observe from a distance./Go to the Bell Tower Courtyard between 8 AM and 3 PM.///0//",
+"{{ModId}}_ChapterOne.4Quest": "Basic/Flying Class/Assist Madam Hooch with her class./Go to the Bell Tower Courtyard between 9 AM and 3 PM.///0//",
+"{{ModId}}_Andrew3HeartEvent": "Basic/Potions Class/Attend Potions Class located in the Dungeons./Go to the Transfiguration Wing between 10 AM and 4 PM.///0//",
+"{{ModId}}_Ollivander4HeartEvent": "Basic/Hog's Head Inn/Book a room at the Hog's Head Inn./Go to Hog's Head Inn between 6 PM and 2 AM.///0//",
+"{{ModId}}_Ollivander6HeartEvent": "Basic/Scenic Viewpoint East/A stone fence broke at Hogsmeade Station. Cast Reparo to mend it./Go to Scenic Viewpoint East between 1 PM and 6 PM.///0//",
+"{{ModId}}_MRasmodius5HeartEvent": "Basic/History of Wizardkind/Learn about the history of wizardkind from M. Rasmodius./Go to Cindersap Forest.///0//",
+"{{ModId}}_Suryawati3HeartEvent": "Basic/Message From Suryawati/Meet me by the Owlery and we can talk./Go to the Bell Tower Courtyard between 6 PM and 12 AM.///0//",
+"{{ModId}}_Andrew5HeartEvent": "Basic/Study of Ancient Runes Class/Attend Study of Ancient Runes Class located in the Defence Against the Dark Arts Tower./Go to the Transfiguration Wing between 9 AM and 3 PM.///0//",
       },
       "Update": "OnTimeChange, OnLocationChange"
     },
@@ -181,9 +189,9 @@
         },
         "{{ModID}}_MRasmodius3HeartEventQuest": {
           "Id": "{{ModID}}_MRasmodius3HeartEventQuest",
-          "Condition": "PLAYER_FRIENDSHIP_POINTS Current Wizard 750, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius3HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current Wizard 750, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_3QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius3HeartEventQuest",
           "Trigger": "DayStarted",
-          "Action": "AddQuest {{ModId}}_MRasmodius1HeartEvent",
+          "Action": "AddQuest {{ModId}}_MRasmodius3HeartEvent",
           "MarkActionApplied": true
         },
         "{{ModID}}_MRasmodius3HeartEventQuestComplete": {
@@ -198,7 +206,7 @@
         },
         "{{ModID}}_Ollivander2HeartEventQuest": {
           "Id": "{{ModID}}_Ollivander2HeartEventQuest",
-          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 500, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander2HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 500, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_3QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander2HeartEventQuest",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_Ollivander2HeartEvent",
           "MarkActionApplied": true
@@ -213,6 +221,180 @@
           ],
           "MarkActionApplied": true
         },
+        "{{ModID}}_Suryawati2HeartEventQuest": {
+          "Id": "{{ModID}}_Suryawati2HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsSuryawati 250, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_3QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Suryawati2HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Suryawati2HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Suryawati2HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Suryawati2HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Suryawati25, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Suryawati2HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Suryawati2HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_ChapterOne.4Quest": {
+          "Id": "{{ModID}}_ChapterOne.4Quest",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Andrew25, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_MRasmodius35, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander25, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Suryawati25, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.4Quest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_ChapterOne.4Quest",
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_ChapterOne.4QuestComplete": {
+          "Id": "{{ModId}}_ChapterOne.4QuestComplete",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.4, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.4QuestComplete",
+          "Actions": [
+            "RemoveQuest {{ModId}}_ChapterOne.4Quest",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew3HeartEventQuest": {
+          "Id": "{{ModID}}_Andrew3HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsAndrew 750, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.4QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew3HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Andrew3HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew3HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Andrew3HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Andrew35, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew3HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Andrew3HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander4HeartEventQuest": {
+          "Id": "{{ModID}}_Ollivander4HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 750, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.4QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander4HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Ollivander4HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander4HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Ollivander4HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander45, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander4HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Ollivander4HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander6HeartEventQuest": {
+          "Id": "{{ModID}}_Ollivander6HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 1250, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander4HeartEventQuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander6HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Ollivander6HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander6HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Ollivander6HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander65, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander6HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Ollivander6HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_MRasmodius5HeartEventQuest": {
+          "Id": "{{ModID}}_MRasmodius5HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current Wizard 1250, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.4QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius5HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_MRasmodius5HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_MRasmodius5HeartEventQuestComplete": {
+          "Id": "{{ModID}}_MRasmodius5HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_MRasmodius55, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_MRasmodius5HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_MRasmodius5HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Suryawati3HeartEventQuest": {
+          "Id": "{{ModID}}_Suryawati3HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsSuryawati 500, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.4QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Suryawati3HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Suryawati3HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Suryawati3HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Suryawati3HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Suryawati35, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Suryawati3HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Suryawati3HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew5HeartEventQuest": {
+          "Id": "{{ModID}}_Andrew5HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsAndrew 1250, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew3HeartEventQuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew5HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Andrew5HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Andrew5HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Andrew5HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Andrew55, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Andrew5HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Andrew5HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander7HeartEventQuest": {
+          "Id": "{{ModID}}_Ollivander7HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 1750, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander6HeartEventQuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander7HeartEventQuest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Ollivander7HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander7HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Ollivander7HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander75, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_Ollivander7HeartEventQuestComplete",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Ollivander7HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+
+
+
+
+        /*"{{ModID}}_ChapterOne.5Quest": {
+          "Id": "{{ModID}}_ChapterOne.5Quest",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Andrew35, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_MRasmodius55, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander65, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Suryawati35, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.5Quest",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_ChapterOne.5Quest",
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_ChapterOne.5QuestComplete": {
+          "Id": "{{ModId}}_ChapterOne.5QuestComplete",
+          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.5, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.5QuestComplete",
+          "Actions": [
+            "RemoveQuest {{ModId}}_ChapterOne.5Quest",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },*/
       }
     },
     {
