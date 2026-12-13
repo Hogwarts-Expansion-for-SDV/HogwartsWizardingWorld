@@ -256,7 +256,8 @@
         "{{ModId}}_HogsmeadeStationPotionClue": "Basic/Hogsmeade Station Trace/There is a trace from the time of the attack at Hogsmeade Station. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
         "{{ModId}}_HogsmeadeVillageWandClue": "Basic/Hogsmeade Village Trace/There is a trace from the time of the attack at Hogsmeade Village. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
         "{{ModId}}_WizardHouseProveClue": "Basic/Wizard Tower Trace/There is a trace from the time of the attack at M. Rasmodius's residence. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
-        "{{ModId}}_AndrewForbiddenForestClue": "Basic/Forbidden Forest Trace/There is a trace from the time of the attack at the Forbidden Forest. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//"
+        "{{ModId}}_AndrewForbiddenForestClue": "Basic/Forbidden Forest Trace/There is a trace from the time of the attack at the Forbidden Forest. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
+        "{{ModId}}_AccusationSubmission": "Basic/Submit Accusation/You have enough information to solve the case. Use your deductive reasoning and accuse the culprit./In the case files, select exactly one option for each category: who, where, and how.///0//"
       }
     },
     {
@@ -266,31 +267,71 @@
       "Entries": {
         "{{ModId}}_HogsmeadeStationPotionClue": {
           "Id": "{{ModId}}_HogsmeadeStationPotionClue",
-          "Condition": "ANY \"PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, PLAYER_HEARTS Current HogwartsOllivander 1, !PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeStationPotionClue Received\" \"PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, PLAYER_HEARTS Current HogwartsSuryawati 1, !PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeStationPotionClue Received\"",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, !PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeStationPotionClue Received",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_HogsmeadeStationPotionClue",
           "MarkActionApplied": false
         },
-        "{{ModId}}_HogsmeadeVillageWandClue": {
-          "Id": "{{ModId}}_HogsmeadeVillageWandClue",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, PLAYER_HEARTS Current HogwartsAndrew 3, PLAYER_HEARTS Current HogwartsOllivander 5, PLAYER_HEARTS Current Wizard 3, PLAYER_HEARTS Current HogwartsSuryawati 3, !PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageWandClue Received",
-          "Trigger": "DayStarted",
-          "Action": "AddQuest {{ModId}}_HogsmeadeVillageWandClue",
-          "MarkActionApplied": false
+        "{{ModId}}_HogsmeadeStationPotionClueCompleted": {
+          "Id": "{{ModId}}_HogsmeadeStationPotionClueCompleted",
+          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeStationPotionClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeStationPotionClueCompleted",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_HogsmeadeStationPotionClue",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
         },
         "{{ModId}}_WizardHouseProveClue": {
           "Id": "{{ModId}}_WizardHouseProveClue",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, PLAYER_HEARTS Current Wizard 1, !PLAYER_HAS_MAIL Current {{ModId}}_WizardHouseProveClue Received",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, !PLAYER_HAS_MAIL Current {{ModId}}_WizardHouseProveClue Received",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_WizardHouseProveClue",
           "MarkActionApplied": false
         },
+        "{{ModId}}_WizardHouseProveClueCompleted": {
+          "Id": "{{ModId}}_WizardHouseProveClueCompleted",
+          "Condition": "PLAYER_HAS_MAIL Current WizardHouseProveClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WizardHouseProveClueCompleted",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_WizardHouseProveClue",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
         "{{ModId}}_AndrewForbiddenForestClue": {
           "Id": "{{ModId}}_AndrewForbiddenForestClue",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, PLAYER_HEARTS Current HogwartsAndrew 1, !PLAYER_HAS_MAIL Current {{ModId}}_AndrewForbiddenForestClue Received",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, !PLAYER_HAS_MAIL Current {{ModId}}_AndrewForbiddenForestClue Received",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_AndrewForbiddenForestClue",
           "MarkActionApplied": false
+        },
+        "{{ModId}}_AndrewForbiddenForestClueCompleted": {
+          "Id": "{{ModId}}_AndrewForbiddenForestClueCompleted",
+          "Condition": "PLAYER_HAS_MAIL Current AndrewForbiddenForestCluee Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AndrewForbiddenForestClueCompleted",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_AndrewForbiddenForestClue",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_HogsmeadeVillageWandClue": {
+          "Id": "{{ModId}}_HogsmeadeVillageWandClue",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.5, !PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageWandClue Received",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_HogsmeadeVillageWandClue",
+          "MarkActionApplied": false
+        },
+        "{{ModId}}_HogsmeadeVillageWandClueCompleted": {
+          "Id": "{{ModId}}_HogsmeadeVillageWandClueCompleted",
+          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeVillageWandClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeVillageWandClueCompleted",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_HogsmeadeVillageWandClue",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
         },
         "{{ModId}}_AccusationSubmission": {
           "Id": "{{ModId}}_AccusationSubmission",
@@ -303,8 +344,11 @@
           "Id": "{{ModId}}_AccusationSubmissionCompleted",
           "Condition": "!PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AccusationSubmissionCompleted, {{HasFlag |contains= {{ModId}}_WhoAndrew, {{ModId}}_WhoOllivander, {{ModId}}_WhoM.Rasmodius, {{ModId}}_WhoSuryawati}}, {{HasFlag |contains= {{ModId}}_WhereForbiddenForest, {{ModId}}_WhereHogsmeadeStation, {{ModId}}_WhereHogsmeadeVillage, {{ModId}}_WhereHogwartsValley}}, {{HasFlag |contains= {{ModId}}_HowAncientMagicBook, {{ModId}}_HowCreaturePart, {{ModId}}_HowPotion, {{ModId}}_HowWand}}",
           "Trigger": "LocationChanged",
-          "Action": "RemoveQuest {{ModId}}_AccusationSubmission",
-          "MarkActionApplied": false
+          "Actions": [
+            "RemoveQuest {{ModId}}_AccusationSubmission",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
         }
       }
     },
@@ -351,6 +395,29 @@
         "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogsmeadeStationPotionClue": false,
         "HasActiveQuest |contains= {{ModId}}_HogsmeadeStationPotionClue": true
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Emergent Wizard Notification Hogsmeade Station Stone Fence Reparo",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogsmeadeStation",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 59,
+            "Y": 9
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "DMT/animation_Enter": "{{ModId}}.EmergentWizardCaseFiles,NotificationHogsmeadeStationStoneFenceReparo"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
+        "HasFlag |contains= {{ModId}}_HogsmeadeStationStoneFenceRectangle": false,
+        "HasActiveQuest |contains= {{ModId}}_Ollivander7HeartEvent": true
       },
       "Update": "OnTimeChange, OnLocationChange"
     },
@@ -752,6 +819,30 @@
             "Position": {
               "X": 3584,
               "Y": 448
+            },
+            "Scale": 4,
+            "Length": 6,
+            "LayerDepth": 0,
+            "Loops": 10000,
+            "Flipped": false,
+            "Interval": 100,
+            "Motion": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Name": "NotificationHogsmeadeStationStoneFenceReparo",
+            "Texture": "Maps/z_Notification1_Hogwarts",
+            "SourceRect": {
+              "X": 0,
+              "Y": 0,
+              "Width": 16,
+              "Height": 16
+            },
+            "Position": {
+              "X": 3776,
+              "Y": 576
             },
             "Scale": 4,
             "Length": 6,

@@ -1,6 +1,82 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts Hog's Head Inn Room Key Image Load",
+      "Action": "Load",
+      "Target": "{{ModId}}/HogsHeadInnRoomKey",
+      "FromFile": "assets/Objects/{{TargetWithoutPath}}.png"
+    },
+    {
+      "LogName": "Hogwarts Hog's Head Inn Room Key Unlockable Bundle",
+      "Action": "EditData",
+      "Target": "UnlockableBundles/Bundles",
+      "Entries": {
+        "{{ModId}}_HogsHeadInnRoomKey": {
+          "Location": "{{ModId}}_HogsHeadInn",
+          "ShopType": "Dialogue",
+          "BundleDescription": "Would you like to book a room?",
+          "ShopEvent": "none",
+          "ShopPosition": "14, 19",
+          "ShopTexture": "Maps/HogwartsBlankBundle",
+          "DrawQuestionMark": true,
+          "QuestionMarkOffset": "24, 32",
+          "Price": {
+            "{{ModId}}_HousePoint": 1
+          },
+          "BundleCompletedActions": [
+            "AddMail Current {{ModId}}_HogsHeadInnRoomKey received"
+          ],
+          "InteractionShake": false,
+          "InstantShopRemoval": true
+        }
+      },
+      "When": {
+        "HasMod |contains= DLX.Bundles": true,
+        "HasFlag |contains= {{ModId}}_HogsHeadInnRoomKey": false
+      }
+    },
+    {
+      "LogName": "Hog's Head Inn Room Key MapTiles Door",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogsHeadInn",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 22,
+            "Y": 4
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "TouchAction": "Sleep"
+          }
+        }
+      ],
+      "When": {
+        "HasFlag |contains= {{ModId}}_HogsHeadInnRoomKey": true
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Powers Hog's Head Inn Room Key",
+      "Action": "EditData",
+      "Target": "Data/Powers",
+      "Entries": {
+        "{{ModId}}_HogsHeadInnRoomKey": {
+          "DisplayName": "Hog's Head Inn Room Key",
+          "Description": "You have a room at Hog's Head Inn to sleep in.",
+          "TexturePath": "{{ModId}}/HogsHeadInnRoomKey",
+          "TexturePosition": {
+            "X": 0,
+            "Y": 0
+          },
+          "UnlockedCondition": "PLAYER_HAS_MAIL Current {{ModId}}_HogsHeadInnRoomKey"
+        }
+      },
+      "When": {
+        "HasFlag |contains= {{ModId}}_HogsHeadInnRoomKey": true
+      }
+    },
+    {
       "LogName": "Hog's Head Inn Door Texture Left Static",
       "Action": "EditImage",
       "Target": "Maps/townInterior",
