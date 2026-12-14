@@ -7,6 +7,26 @@
       "FromFile": "Data/blank.json"
     },
     {
+      "LogName": "Hogwarts Ollivander Event Objects",
+      "Action": "EditData",
+      "Target": "Data/Objects",
+      "Entries": {
+        "{{ModId}}_OllivandersLocket": {
+          "Name": "{{ModId}}_OllivandersLocket",
+          "DisplayName": "Ollivander's Locket",
+          "Description": "This locket contains a painting of Mr. Ollivander's daughter.",
+          "Texture": "{{InternalAssetKey: assets/Objects/LocketOpen.png}}",
+          "SpriteIndex": 0,
+          "Type": "Quest",
+          "ContextTags": [
+            "{{ModId}}_Hogwarts"
+          ],
+          "CanBeGivenAsGift": false,
+          "CanBeTrashed": false
+        }
+      }
+    },
+    {
       "LogName": "Hogwarts Quests",
       "Action": "EditData",
       "Target": "Data/Quests",
@@ -27,6 +47,7 @@
 "{{ModId}}_Andrew3HeartEvent": "Basic/Potions Class/Attend Potions Class located in the Dungeons./Go to the Transfiguration Wing between 10 AM and 4 PM.///0//",
 "{{ModId}}_Ollivander4HeartEvent": "Basic/Hog's Head Inn/Book a room at the Hog's Head Inn./Go to Hog's Head Inn between 6 PM and 2 AM.///0//",
 "{{ModId}}_Ollivander6HeartEvent": "Basic/Scenic Viewpoint East/A stone fence broke at Hogsmeade Station. Cast Reparo to mend it./Go to Scenic Viewpoint East between 1 PM and 6 PM.///0//",
+        "{{ModId}}_OllivandersLocket": "LostItem/Ollivander's Locket/A niffler has taken Mr. Ollivander's locket of his daughter./Find and return his locket. /HogwartsOllivander (O){{ModId}}_OllivandersLocket {{ModId}}_HogsmeadeVillage 103 14/-1/0///My precious! You found my locket! Thank you!",
 "{{ModId}}_MRasmodius5HeartEvent": "Basic/History of Wizardkind/Learn about the history of wizardkind from M. Rasmodius./Go to Cindersap Forest.///0//",
 "{{ModId}}_Suryawati3HeartEvent": "Basic/Message From Suryawati/Meet me by the Owlery and we can talk./Go to the Bell Tower Courtyard between 6 PM and 12 AM.///0//",
 "{{ModId}}_Andrew5HeartEvent": "Basic/Study of Ancient Runes Class/Attend Study of Ancient Runes Class located in the Defence Against the Dark Arts Tower./Go to the Transfiguration Wing between 9 AM and 3 PM.///0//",
@@ -61,7 +82,7 @@
         "{{ModId}}_ChapterOne.2Quest": {
           "Id": "{{ModId}}_ChapterOne.2Quest",
           "Trigger": "DayStarted",
-          "Condition": "PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WandAcquireQuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.2Quest",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.1, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WandAcquireQuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.2Quest",
           "Action": "AddQuest {{ModId}}_ChapterOne.2Quest",
           "MarkActionApplied": false
         },
@@ -78,7 +99,7 @@
         "{{ModId}}_McGonagallExpectationsQuest": {
           "Id": "{{ModId}}_McGonagallExpectationsQuest",
           "Trigger": "LocationChanged",
-          "Condition": "PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.2QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.2, PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_ChapterOne.2QuestComplete, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_McGonagallExpectationsQuest",
           "Actions": [
             "AddQuest {{ModId}}_McGonagallExpectations",
             "AddQuest {{ModId}}_MRasmodiusMentorship"
@@ -307,6 +328,13 @@
             "RemoveQuest {{ModId}}_Ollivander6HeartEvent",
             "AddItem {{ModId}}_HousePoint"
           ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_OllivandersLocketQuest": {
+          "Id": "{{ModID}}_OllivandersLocketQuest",
+          "Condition": "!PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_OllivandersLocketQuest",
+          "Trigger": "LocationChanged",
+          "Action": "AddQuest {{ModId}}_OllivandersLocket",
           "MarkActionApplied": true
         },
         "{{ModID}}_MRasmodius5HeartEventQuest": {

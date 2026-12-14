@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="6" height="6" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="1">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="6" height="6" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="1">
  <tileset firstgid="1" name="p" tilewidth="16" tileheight="16" tilecount="64" columns="4">
   <image source="paths" width="64" height="256"/>
  </tileset>
@@ -7,34 +7,64 @@
   <image source="townInterior" width="512" height="1088"/>
  </tileset>
  <layer id="1" name="Back" width="6" height="6">
-  <data encoding="base64" compression="zlib">
-   eJxzZMAEjlCMT7yZhYGhhQVVfBGQfxiKgewGmPghJPFDSOIg/JgFwQZhAKVCDLo=
-  </data>
+  <data encoding="csv">
+65,0,0,0,0,65,
+65,0,0,0,0,65,
+65,0,1155,1156,0,65,
+65,1186,1219,1219,2147484834,65,
+65,1218,1219,1219,2147484866,65,
+65,65,1251,65,65,65
+</data>
  </layer>
  <layer id="2" name="Buildings" width="6" height="6">
-  <data encoding="base64" compression="zlib">
-   eJxzZGBgcGJhYHAGYhcgdgViRwYITgKyk4E4BYhTkcSbgGwYaEUSX8aIEF/KiBBHB44MqHLIfADfOAjo
-  </data>
+  <data encoding="csv">
+65,1090,1091,1092,1093,65,
+65,1122,1123,1124,1125,65,
+65,1154,0,0,1157,65,
+65,422,0,0,421,65,
+65,0,0,0,0,65,
+65,65,0,65,65,65
+</data>
  </layer>
  <layer id="4" name="Paths" width="6" height="6">
-  <data encoding="base64" compression="zlib">
-   eJxjYBhcAAAAkAAB
-  </data>
+  <data encoding="csv">
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0
+</data>
  </layer>
  <layer id="3" name="Front" width="6" height="6">
-  <data encoding="base64" compression="zlib">
-   eJxzZMAEjkCcyIIpngYUWwjEbYwIsVYgexlUHB2AxA8CcSNUrg1ILwHiY1D+Iyj9BEkvAFAUChE=
-  </data>
+  <data encoding="csv">
+65,0,0,0,0,65,
+1121,0,0,0,0,1126,
+1185,390,0,0,389,1190,
+1185,0,0,0,0,1190,
+1217,1153,0,1158,1188,1222,
+0,1250,0,1252,0,0
+</data>
  </layer>
  <layer id="9" name="AlwaysFront" width="6" height="6">
-  <data encoding="base64" compression="zlib">
-   eJxjYKAeWMGIYC9HYp9AYh9HYmMDAI28AuM=
-  </data>
+  <data encoding="csv">
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,424,0,0,423,0,
+0,456,0,0,455,0,
+0,0,0,0,0,0
+</data>
  </layer>
  <layer id="11" name="AlwaysFront1" width="6" height="6">
-  <data encoding="base64" compression="zlib">
-   eJxjYKA9aGRBsJew4FYHAgAsZAEu
-  </data>
+  <data encoding="csv">
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,0,0,0,0,0,
+0,1153,0,0,1188,0,
+0,0,0,0,0,0
+</data>
  </layer>
  <objectgroup id="5" name="Back"/>
  <objectgroup id="6" name="Buildings"/>
