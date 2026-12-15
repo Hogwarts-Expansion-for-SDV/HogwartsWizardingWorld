@@ -1,6 +1,23 @@
 {
   "Changes": [
     {
+      "LogName": "Tomes and Scrolls Action OpenShop",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_TomesAndScrolls",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 8,
+            "Y": 12
+          },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "OpenShop {{ModId}}_TomesAndScrolls"
+          }
+        }
+      ]
+    },
+    {
       "LogName": "Tomes and Scrolls Staircase DMTE",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_TomesAndScrolls",
@@ -69,7 +86,7 @@
           }
         }
       ]
-    },/*
+    },
     {
       "LogName": "Tomes and Scrolls Staircase Trigger Actions Remove Mail",
       "Action": "EditData",
@@ -82,6 +99,6 @@
           "MarkActionApplied": false
         }
       }
-    }*/
+    }
   ]
 }

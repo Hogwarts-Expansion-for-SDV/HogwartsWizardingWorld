@@ -111,7 +111,7 @@
               "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Honeydukes"
             }
           ]
-        },
+        },*/
         "{{ModId}}_BroodAndPeck": {
           "Owners": [
             {
@@ -129,13 +129,98 @@
           ],
           "Items": [
             {
-              "Id": "{{ModId}}_BroodAndPeckItems",
+              "Id": "BroodAndPeckItems",
               "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
               "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_BroodAndPeck"
+            },
+            {
+              "Id": "Bowtruckle1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Bowtruckle1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Bowtruckle1"
+            },
+            {
+              "Id": "Crup1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Crup1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Crup1"
+            },
+            {
+              "Id": "DragonToad1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_DragonToad1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_DragonToad1"
+            },
+            {
+              "Id": "Fwooper1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Fwooper1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Fwooper1"
+            },
+            {
+              "Id": "Griffin1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Griffin1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Griffin1"
+            },
+            {
+              "Id": "Hippogriff1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Hippogriff1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Hippogriff1"
+            },
+            {
+              "Id": "Kneazle1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Kneazle1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Kneazle1"
+            },
+            {
+              "Id": "Mooncalf1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Mooncalf1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Mooncalf1"
+            },
+            {
+              "Id": "Niffler1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Niffler1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Niffler1"
+            },
+            {
+              "Id": "Occamy1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Occamy1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Occamy1"
+            },
+            {
+              "Id": "PygmyPuff1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_PygmyPuff1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_PygmyPuff1"
+            },
+            {
+              "Id": "Unicorn1",
+              "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Unicorn1",
+              "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_Unicorn1"
             }
           ]
         },
-        "{{ModId}}_DervishandBanges": {
+        /*"{{ModId}}_DervishandBanges": {
           "Owners": [
             {
               // Add shop hours here
@@ -618,7 +703,7 @@
               "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_ThreeBroomsticksInn"
             }
           ]
-        },
+        },*/
         "{{ModId}}_TomesAndScrolls": {
           "Owners": [
             {
@@ -638,11 +723,12 @@
             {
               "Id": "{{ModId}}_TomesAndScrollsItems",
               "ItemId": "ALL_ITEMS (O)",
+              "TradeItemId": "{{ModId}}_HousePoint",
               "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_TomesAndScrolls"
             }
           ]
         },
-        "{{ModId}}_ZonkosJokeShop": {
+        /*"{{ModId}}_ZonkosJokeShop": {
           "Owners": [
             {
               // Add shop hours here

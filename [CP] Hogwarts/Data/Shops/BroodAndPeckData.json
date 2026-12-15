@@ -1,6 +1,23 @@
 {
   "Changes": [
     {
+      "LogName": "Brood and Peck Action OpenShop",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_BroodAndPeck",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 4,
+            "Y": 5
+          },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "OpenShop {{ModId}}_BroodAndPeck"
+          }
+        }
+      ]
+    },
+    {
       "LogName": "Brood and Peck Hogsmeade Village Warp",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_BroodAndPeck",
