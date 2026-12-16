@@ -1,0 +1,25 @@
+{
+  "Changes": [
+    {
+      "LogName": "Hogwarts Peeves CC Spawn",
+      "Action": "EditMap",
+      "Target": "Maps/{{Random: {{ModId}}_HogwartsCommonRoomGryffindor, {{ModId}}_HogwartsCommonRoomHufflepuff, {{ModId}}_HogwartsCommonRoomRavenclaw, {{ModId}}_HogwartsCommonRoomSlytherin, {{ModId}}_HogwartsFacultyTower, {{ModId}}_HogwartsLibraryAnnex, {{ModId}}_HogwartsGrandStaircase, {{ModId}}_HogwartsSouthWing, {{ModId}}_HogwartsTransfigurationWing, {{ModId}}_HogwartsBellTowerCourtyard|key=Peeves{{LocationName}}}}",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 29,
+            "Y": 22
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "CustomCompanions": "Spawn 1 HogwartsET.CC.Peeves"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= PeacefulEnd.CustomCompanions": true
+      },
+      "Update": "OnLocationChange"
+    }
+  ]
+}

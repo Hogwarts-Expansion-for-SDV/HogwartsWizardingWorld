@@ -1,6 +1,296 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts House Elf CC Spawn Kitchen 1",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsSouthWing",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": "{{Query: {{Random: {{Range: 6, 7}}}}}}",
+            "Y": "{{Query: {{Random: {{Range: 50, 54}}}}}}"
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "CustomCompanions": "Spawn 1 HogwartsET.CC.HouseElf{{Random: {{Range: 1, 5}}|key=1HouseElfKitchen}}"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= PeacefulEnd.CustomCompanions": true
+      }
+    },
+    {
+      "LogName": "Hogwarts House Elf CC Spawn Kitchen 2",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsSouthWing",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": "{{Query: {{Random: {{Range: 10, 11}}}}}}",
+            "Y": "{{Query: {{Random: {{Range: 50, 54}}}}}}"
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "CustomCompanions": "Spawn 1 HogwartsET.CC.HouseElf{{Random: {{Range: 1, 5}}|key=2HouseElfKitchen}}"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= PeacefulEnd.CustomCompanions": true
+      }
+    },
+    {
+      "LogName": "Hogwarts House Elf CC Spawn Kitchen 3",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsSouthWing",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": "{{Query: {{Random: {{Range: 5, 12}}}}}}",
+            "Y": "{{Query: {{Random: {{Range: 48, 49}}}}}}"
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "CustomCompanions": "Spawn 1 HogwartsET.CC.HouseElf{{Random: {{Range: 1, 5}}|key=3HouseElfKitchen}}"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= PeacefulEnd.CustomCompanions": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Fall Front",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridge_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 96,
+        "Y": 0,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Fall": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Fall Rooftop Middle",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridge_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 352,
+        "Width": 96,
+        "Height": 352
+      },
+      "ToArea": {
+        "X": 96,
+        "Y": 352,
+        "Width": 96,
+        "Height": 352
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Fall": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Walkway",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 176,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 176,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop End",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 96,
+        "Y": 0,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 96,
+        "Y": 704,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop Middle Smooth Moss",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 352,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 528,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop Middle Smooth Clean",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 352,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 96,
+        "Y": 528,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop Middle Ridges Moss",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 96,
+        "Y": 352,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 352,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop Middle Ridges Clean",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 96,
+        "Y": 352,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 96,
+        "Y": 352,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop Front Moss",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop Front Clean",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridgeWinter_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 96,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 96,
+        "Y": 0,
+        "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
       "LogName": "Hogwarts South Wing Door Furniture",
       "Action": "EditData",
       "Target": "Data/Furniture",
@@ -536,7 +826,10 @@
             "DMT/changeMultipleIndex_On": "Buildings1 13 36=z_SouthWing_HitMe_Hogwarts/844|Buildings1 14 36=z_SouthWing_HitMe_Hogwarts/845|Buildings1 15 36=z_SouthWing_HitMe_Hogwarts/846|Buildings1 14 37=z_SouthWing_HitMe_Hogwarts/879"
           }
         }
-      ]
+      ],
+      "When": {
+        "HasFlag |contains= {{ModId}}_Hufflepuff": true
+      }
     },
     {
       "LogName": "Hogwarts South Wing Boat Animation",
