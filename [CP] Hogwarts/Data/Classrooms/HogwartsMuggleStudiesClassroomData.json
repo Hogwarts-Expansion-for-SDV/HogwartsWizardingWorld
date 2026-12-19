@@ -26,6 +26,69 @@
           }
         }
       ]
+    },
+    //DMTE Interactions
+    {
+      "LogName": "Muggle Studies DMTE Animations",
+      "Action": "EditData",
+      "Target": "DMT/Animations",
+      "Entries": {
+        "{{ModId}}.MuggleStudies": [
+          {
+            "Name": "Camera",
+            "Texture": "Maps/z_AstronomyKitchen_SC_Hogwarts",
+            "SourceRect": {
+              "X": 0,
+              "Y": 400,
+              "Width": 16,
+              "Height": 16
+            },
+            "Position": {
+              "X": 896,
+              "Y": 512
+            },
+            "Scale": 4,
+            "Length": 3,
+            "LayerDepth": 5,
+            "Loops": 1,
+            "Flipped": false,
+            "Interval": 1000
+          }
+        ]
+      }
+    },
+    {
+      "LogName": "Muggle Studies Classroom DMTE",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsMuggleStudiesClassroom",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 6,
+            "Y": 4
+          },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "DMT/changeMultipleIndex_Swap_Action": "Buildings2 6 3=z_ArithmancyCharmsDADA_ICEC_Hogwarts/627",
+            "SwapDMT/changeMultipleIndex_Swap_Action": "Buildings2 6 3=z_ArithmancyCharmsDADA_ICEC_Hogwarts/626",
+            "DMT/sound_Action": "breathin"
+          }
+        },
+        {
+          "Position": {
+            "X": 14,
+            "Y": 8
+          },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "DMT/animation_Action": "{{ModId}}.MuggleStudies,Camera",
+            "DMT/sound_Action": "button_press"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true
+      }
     }
   ]
 }
