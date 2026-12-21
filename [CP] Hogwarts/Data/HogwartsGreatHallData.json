@@ -1,6 +1,30 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts Great Hall Window Night",
+      "Action": "EditImage",
+      "Target": "Maps/z_GreatHall_HitMe_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_GreatHall_HitMe_Hogwarts.png",
+      "FromArea": {
+        "X": 128,
+        "Y": 336,
+        "Width": 128,
+        "Height": 304
+      },
+      "ToArea": {
+        "X": 0,
+        "Y": 336,
+        "Width": 128,
+        "Height": 304
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsGreatHall": true,
+        "Time |contains= {{Range: 1830, 2600}}": true
+      },
+      "Update": "OnLocationChange"
+    },
+    {
       "LogName": "Hogwarts Great Hall Warp",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsGreatHall",

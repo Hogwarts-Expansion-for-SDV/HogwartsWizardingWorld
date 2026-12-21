@@ -107,6 +107,29 @@
       }
     },
     {
+      "LogName": "Hogwarts South Wing Seasonal Fall Rooftop Small",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridge_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 0,
+        "Y": 576,
+        "Width": 64,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 64,
+        "Y": 576,
+        "Width": 64,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Fall": true
+      }
+    },
+    {
       "LogName": "Hogwarts South Wing Seasonal Winter Walkway",
       "Action": "EditImage",
       "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
@@ -282,6 +305,29 @@
         "X": 96,
         "Y": 0,
         "Width": 96,
+        "Height": 176
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogwartsSouthWing": true,
+        "Season |contains= Winter": true
+      }
+    },
+    {
+      "LogName": "Hogwarts South Wing Seasonal Winter Rooftop Small",
+      "Action": "EditImage",
+      "Target": "Maps/z_WoodenBridge_allaviyu_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_WoodenBridge_allaviyu_Hogwarts.png",
+      "FromArea": {
+        "X": 128,
+        "Y": 576,
+        "Width": 64,
+        "Height": 176
+      },
+      "ToArea": {
+        "X": 64,
+        "Y": 576,
+        "Width": 64,
         "Height": 176
       },
       "PatchMode": "Replace",
