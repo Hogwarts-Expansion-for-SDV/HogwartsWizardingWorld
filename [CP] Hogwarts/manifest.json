@@ -1,58 +1,69 @@
 {
   "Name": "[CP] Hogwarts",
   "Author": "Hogwarts Expansion Team",
-  "Version": "0.4.0",
+  "Version": "1.0.0",
   "Description": "Adds Hogwarts Expansion to SDV.",
   "UniqueID": "HogwartsET.CP",
   "UpdateKeys": [
     "Nexus:14858"
   ],
   "ContentPackFor": {
-    "UniqueID": "Pathoschild.ContentPatcher"
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.8.1"
   },
   "Dependencies": [
     {
       "UniqueID": "aedenthorn.AreaOfEffect",
-      "IsRequired": false
+      "MinimumVersion": "0.2.0",
+      "IsRequired": true
     },
     {
       "UniqueID": "aedenthorn.CustomMonsters",
+      "MinimumVersion": "0.5.0",
       "IsRequired": true
     },
     {
       "UniqueID": "aedenthorn.CustomMounts",
-      "IsRequired": true
+      "IsRequired": false
     },
     {
       "UniqueID": "aedenthorn.DynamicMapTilesExtended",
+      "MinimumVersion": "1.14.0",
       "IsRequired": true
     },
     {
       "UniqueID": "DecidedlyHuman.MappingExtensionsAndExtraProperties",
+      "MinimumVersion": "2.5.3",
       "IsRequired": true
     },
     {
       "UniqueID": "DLX.Bundles",
+      "MinimumVersion": "4.3.1",
       "IsRequired": true
     },
     {
       "UniqueID": "Esca.EMP",
+      "MinimumVersion": "1.7.2",
       "IsRequired": true
     },
     {
       "UniqueID": "MindMeltMax.GlowBuff",
-      "IsRequired": false
+      "MinimumVersion": "2.1.0",
+      "IsRequired": true
     },
     {
       "UniqueID": "mushymato.MMAP",
+      "MinimumVersion": "1.15.1",
       "IsRequired": true
     },
     {
       "UniqueID": "mushymato.TrinketTinker",
+      "MinimumVersion": "1.9.4",
       "IsRequired": true
     },
     {
       "UniqueID": "PeacefulEnd.CustomCompanions",
+      "MinimumVersion": "5.1.0",
       "IsRequired": true
     },
     {
@@ -61,18 +72,25 @@
     },
     {
       "UniqueID": "selph.CustomBuilders",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "MinimumVersion": "1.16.0",
       "IsRequired": true
     },
     {
       "UniqueID": "spacechase0.SpaceCore",
+      "MinimumVersion": "1.28.4",
       "IsRequired": true
     },
     {
       "UniqueID": "Spiderbuttons.BETAS",
+      "MinimumVersion": "3.5.2",
       "IsRequired": true
     }
   ],
-  "DH.MEEP": "2.5.0",
+  "DH.MEEP": "2.5.3",
   "DH.MEEP.CloseupInteractions": "",
   "DH.MEEP.FakeNPCs": "",
   "DH.MEEP.VanillaLetters": "",

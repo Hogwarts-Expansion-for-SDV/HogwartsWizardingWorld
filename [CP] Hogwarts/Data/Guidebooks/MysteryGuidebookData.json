@@ -309,8 +309,8 @@
         },
         "{{ModId}}_HogsmeadeStationPotionClueCompleted": {
           "Id": "{{ModId}}_HogsmeadeStationPotionClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeStationPotionClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeStationPotionClueCompleted",
-          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeStationPotionClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeStationPotionClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_HogsmeadeStationPotionClue",
             "AddItem {{ModId}}_HousePoint"
@@ -326,8 +326,8 @@
         },
         "{{ModId}}_WizardHouseProveClueCompleted": {
           "Id": "{{ModId}}_WizardHouseProveClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current WizardHouseProveClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WizardHouseProveClueCompleted",
-          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_MAIL Current WizardHouseProveClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WizardHouseProveClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_WizardHouseProveClue",
             "AddItem {{ModId}}_HousePoint"
@@ -343,8 +343,8 @@
         },
         "{{ModId}}_AndrewForbiddenForestClueCompleted": {
           "Id": "{{ModId}}_AndrewForbiddenForestClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current AndrewForbiddenForestCluee Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AndrewForbiddenForestClueCompleted",
-          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_MAIL Current AndrewForbiddenForestCluee Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AndrewForbiddenForestClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_AndrewForbiddenForestClue",
             "AddItem {{ModId}}_HousePoint"
@@ -360,8 +360,8 @@
         },
         "{{ModId}}_HogsmeadeVillageWandClueCompleted": {
           "Id": "{{ModId}}_HogsmeadeVillageWandClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeVillageWandClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeVillageWandClueCompleted",
-          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeVillageWandClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeVillageWandClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_HogsmeadeVillageWandClue",
             "AddItem {{ModId}}_HousePoint"
@@ -370,18 +370,19 @@
         },
         "{{ModId}}_AccusationSubmission": {
           "Id": "{{ModId}}_AccusationSubmission",
-          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageWandClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AccusationSubmissionCompleted",
-          "Trigger": "LocationChanged",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageWandClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AccusationSubmissionCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Action": "AddQuest {{ModId}}_AccusationSubmission",
           "MarkActionApplied": false
         },
         "{{ModId}}_AccusationSubmissionCompleted": {
           "Id": "{{ModId}}_AccusationSubmissionCompleted",
-          "Condition": "!PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AccusationSubmissionCompleted, {{HasFlag |contains= {{ModId}}_WhoAndrew, {{ModId}}_WhoOllivander, {{ModId}}_WhoM.Rasmodius, {{ModId}}_WhoSuryawati}}, {{HasFlag |contains= {{ModId}}_WhereForbiddenForest, {{ModId}}_WhereHogsmeadeStation, {{ModId}}_WhereHogsmeadeVillage, {{ModId}}_WhereHogwartsValley}}, {{HasFlag |contains= {{ModId}}_HowAncientMagicBook, {{ModId}}_HowCreaturePart, {{ModId}}_HowPotion, {{ModId}}_HowWand}}",
-          "Trigger": "LocationChanged",
+          "Condition": "!PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AccusationSubmissionCompleted, {{HasFlag |contains= {{ModId}}_WhoAndrew, {{ModId}}_WhoOllivander, {{ModId}}_WhoM.Rasmodius, {{ModId}}_WhoSuryawati}}, {{HasFlag |contains= {{ModId}}_WhereForbiddenForest, {{ModId}}_WhereHogsmeadeStation, {{ModId}}_WhereHogsmeadeVillage, {{ModId}}_WhereHogwartsValley}}, {{HasFlag |contains= {{ModId}}_HowAncientMagicBook, {{ModId}}_HowCreaturePart, {{ModId}}_HowPotion, {{ModId}}_HowWand}}, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_AccusationSubmission",
-            "AddItem {{ModId}}_HousePoint"
+            "AddItem {{ModId}}_HousePoint",
+            "AddItem {{ModId}}_WandSkillBook"
           ],
           "MarkActionApplied": true
         }

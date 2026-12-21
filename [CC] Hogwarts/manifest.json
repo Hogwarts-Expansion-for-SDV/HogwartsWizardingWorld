@@ -1,19 +1,21 @@
 {
-    "Name": "[CC] Hogwarts",
-    "Author": "Hogwarts Expansion Team",
-    "Version": "0.4.0",
-    "Description": "Adds Hogwarts Custom Companions to SDV.",
-    "UniqueID": "HogwartsET.CC",
-    "UpdateKeys": [
-        "Nexus:14858"
-    ],
-    "ContentPackFor": {
-        "UniqueID": "PeacefulEnd.CustomCompanions"
-    },
-    "Dependencies": [
-        {
-            "UniqueID": "HogwartsET.CP",
-            "IsRequired": true
-        }
-    ]
+  "Name": "[CC] Hogwarts",
+  "Author": "Hogwarts Expansion Team",
+  "Version": "1.0.0",
+  "Description": "Adds Hogwarts Custom Companions to SDV.",
+  "UniqueID": "HogwartsET.CC",
+  "UpdateKeys": [
+    "Nexus:14858"
+  ],
+  "ContentPackFor": {
+    "UniqueID": "PeacefulEnd.CustomCompanions",
+    "MinimumVersion": "5.1.0"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "HogwartsET.CP",
+      "MinimumVersion": "1.0.0",
+      "IsRequired": true
+    }
+  ]
 }
