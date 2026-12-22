@@ -1,5 +1,22 @@
 {
   "Changes": [
+    {
+      "LogName": "Hogsmeade Seasonal Winter",
+      "Action": "EditImage",
+      "Target": "Maps/z_Hogsmeade_BTP_Hogwarts",
+      "FromFile": "assets/Tilesheets/z_Hogsmeade_Winter_BTP_Hogwarts.png",
+      "ToArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 592,
+        "Height": 416
+      },
+      "PatchMode": "Replace",
+      "When": {
+        "LocationName |contains= {{ModId}}_HogsmeadeVillage": true,
+        "Season |contains= Winter": true
+      }
+    },
     /*Brood and Peck*/
     {
       "LogName": "Brood and Peck Entrance",
