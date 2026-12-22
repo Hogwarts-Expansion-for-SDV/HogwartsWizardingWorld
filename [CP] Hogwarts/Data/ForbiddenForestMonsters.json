@@ -51,7 +51,7 @@
         "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_ForbiddenForestMonsterSpawn": false
       }
-    },/*
+    }, /*
     {
       "LogName": "Hogwarts Forbidden Forest Monster Spawn DMTE",
       "Action": "EditMap",
@@ -114,12 +114,6 @@
           "Experience": 20,
           "Resilience": 2,
           "MissChance": 0,
-          "Drops": [
-            {
-              "ItemId": "(O){{ModId}}_AcromantulaVenom",
-              "Chance": 75
-            }
-          ]
         },
         "{{ModId}}_AshwinderDarkGray": {
           "Type": "Mummy",
@@ -131,14 +125,6 @@
           "Experience": 18,
           "Resilience": 0,
           "MissChance": 7,
-          "Drops": [
-            {
-              "ItemId": "(O){{ModId}}_AshwinderEgg",
-              "MinQuantity": 1,
-              "MaxQuantity": 2,
-              "Chance": 70
-            }
-          ]
         },
         "{{ModId}}_AshwinderDefault": {
           "Type": "Mummy",
@@ -298,7 +284,7 @@
           "Despawn": "Day",
           "Scale": 1.5,
           "Damage": 90,
-          "Health": 100,
+          "Health": 200,
           "Experience": 10,
           "Resilience": 2,
           "Drops": [
@@ -317,22 +303,11 @@
           "Sprite": "{{ModId}}/Dugbog Default",
           "Parameters": "position,name",
           "Name": "Shadow Sniper",
-          "Despawn": "Day",
           "Scale": 1.5,
           "Damage": 90,
-          "Health": 100,
+          "Health": 200,
           "Experience": 10,
-          "Resilience": 2,
-          "Drops": [
-            {
-              "ItemId": "(O){{ModId}}_Mandrake",
-              "Chance": 5
-            },
-            {
-              "ItemId": "(O)142",
-              "Chance": 10
-            }
-          ]
+          "Resilience": 2
         },
         "{{ModId}}_DugbogJungle": {
           "Type": "Shooter",
@@ -342,7 +317,7 @@
           "Despawn": "Day",
           "Scale": 1.5,
           "Damage": 120,
-          "Health": 170,
+          "Health": 270,
           "Experience": 17,
           "Resilience": 2,
           "MissChance": 0
@@ -355,7 +330,7 @@
           "Despawn": "Day",
           "Scale": 1.5,
           "Damage": 110,
-          "Health": 160,
+          "Health": 260,
           "Experience": 16,
           "Resilience": 2,
           "MissChance": 0
