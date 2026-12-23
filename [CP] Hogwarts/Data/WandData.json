@@ -1872,6 +1872,40 @@
       },
       "Update": "OnLocationChange, OnTimeChange"
     },
+    {
+      "LogName": "Hogwarts Wand Skill Book Quests",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Entries": {
+        "{{ModId}}_WandSkillBookQuest": "Basic/Wand Skill Books/Reading a wand skill book will enhance your skills with your wand. (The wand must have chosen you.)/{{WandSkillBook}} out of 7 Wand Skill Books have been read.///0//"
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Wand Skill Book Quest Trigger Actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModID}}_WandSkillBookQuest": {
+          "Id": "{{ModID}}_WandSkillBookQuest",
+          "Condition": "PLAYER_HAS_ITEM Current (O){{ModId}}_WandSkillBook, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Action": "AddQuest {{ModId}}_WandSkillBookQuest",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_WandSkillBookQuestComplete": {
+          "Id": "{{ModID}}_WandSkillBookQuestComplete",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_WandSkillBook7 Received, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Actions": [
+            "Spiderbuttons.BETAS_Message \"You have read all seven wand skill books.\"",
+            "AddItem {{ModId}}_HousePoint",
+            "RemoveQuest {{ModId}}_WandSkillBookQuest"
+          ],
+          "MarkActionApplied": true
+        }
+      }
+    },
     {"LogName": "Hogwarts Powers Wand Acacia","Action": "EditData","Target": "Data/Powers","Entries": {"{{ModId}}_AcaciaWand": {"DisplayName": "Acacia Wand","Description": "The Acacia Wand has chosen you.","TexturePath": "{{ModId}}/Wands","TexturePosition": {"X": 0,"Y": 0},"UnlockedCondition": "PLAYER_HAS_MAIL Current {{ModId}}_WandRegistered"}},"When": {"HasFlag |contains= {{ModId}}_AcaciaWand": true}},
 {"LogName": "Hogwarts Powers Wand Alder","Action": "EditData","Target": "Data/Powers","Entries": {"{{ModId}}_AlderWand": {"DisplayName": "Alder Wand","Description": "The Alder Wand has chosen you.","TexturePath": "{{ModId}}/Wands","TexturePosition": {"X": 16,"Y": 0},"UnlockedCondition": "PLAYER_HAS_MAIL Current {{ModId}}_WandRegistered"}},"When": {"HasFlag |contains= {{ModId}}_AlderWand": true}},
 {"LogName": "Hogwarts Powers Wand Apple","Action": "EditData","Target": "Data/Powers","Entries": {"{{ModId}}_AppleWand": {"DisplayName": "Apple Wand","Description": "The Apple Wand has chosen you.","TexturePath": "{{ModId}}/Wands","TexturePosition": {"X": 32,"Y": 0},"UnlockedCondition": "PLAYER_HAS_MAIL Current {{ModId}}_WandRegistered"}},"When": {"HasFlag |contains= {{ModId}}_AppleWand": true}},

@@ -220,7 +220,7 @@
 {"Id": "{{ModId}}_UnicornSunburstTrinket","Condition": "PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_BrushUnicornSunburst","ItemId": "(TR){{ModId}}_UnicornSunburst","TradeItemId": "{{ModId}}_HousePoint"},
           ]
         },
-        /*"{{ModId}}_DervishandBanges": {
+        "{{ModId}}_DervishAndBanges": {
           "Owners": [
             {
               // Add shop hours here
@@ -237,13 +237,19 @@
           ],
           "Items": [
             {
-              "Id": "{{ModId}}_DervishandBangesItems",
+              "Id": "{{ModId}}_DervishAndBangesObjects",
               "ItemId": "ALL_ITEMS (O)",
-              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_DervishandBanges"
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_DervishAndBanges"
+            },
+            {
+              "Id": "{{ModId}}_DervishAndBangesFurniture",
+              "ItemId": "ALL_ITEMS (F)",
+              "TradeItemId": "{{ModId}}_HousePoint",
+              "PerItemCondition": "ITEM_CONTEXT_TAG Target {{ModId}}_DervishAndBanges"
             }
           ]
         },
-        "{{ModId}}_DogweedAndDeathcap": {
+        /*"{{ModId}}_DogweedAndDeathcap": {
           "Owners": [
             {
               // Add shop hours here

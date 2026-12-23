@@ -2314,6 +2314,87 @@ Data/Shops/TomesAndScrollsData.json"
         "Season |contains= Winter": true
       }
     },
+    // Wand Skill Book
+    {
+      "Name": "WandSkillBook",
+      "Value": "0",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook1, {{ModId}}_WandSkillBook2, {{ModId}}_WandSkillBook3, {{ModId}}_WandSkillBook4, {{ModId}}_WandSkillBook5, {{ModId}}_WandSkillBook6": false
+      }
+    },
+    {
+      "Name": "WandSkillBook",
+      "Value": "1",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook1": true
+      }
+    },
+    {
+      "Name": "WandSkillBook",
+      "Value": "2",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook2": true
+      }
+    },
+    {
+      "Name": "WandSkillBook",
+      "Value": "3",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook3": true
+      }
+    },
+    {
+      "Name": "WandSkillBook",
+      "Value": "4",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook4": true
+      }
+    },
+    {
+      "Name": "WandSkillBook",
+      "Value": "5",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook5": true
+      }
+    },
+    {
+      "Name": "WandSkillBook",
+      "Value": "6",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook6": true
+      }
+    },
+    {
+      "Name": "WandSkillBook",
+      "Value": "7",
+      "When": {
+        "HasFlag |contains= {{ModId}}_WandSkillBook7": true
+      }
+    },
+    // Creature Den Creatures - Abraxan, Bicorn, Bowtruckle, Crup, DragonToadOrange, FireCrabAmethyst, FireCrabAquamarine, FireCrabDiamond, FireCrabEmerald, FireCrabRuby, FireCrabTopaz, FwooperBlue, FwooperGreen, FwooperPink, FwooperYellow, Granian, GriffinBrown, HippogriffBrown, KneazleBrown, Mooncalf, OccamyBlue, Thestral, UnicornCommon
+    {"Name": "CreatureDenAbraxan","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_Abraxan1": true}},{"Name": "CreatureDenAbraxan","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_Abraxan1": false}},
+{"Name": "CreatureDenBicorn","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_Bicorn1": true}},{"Name": "CreatureDenBicorn","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_Bicorn1": false}},
+{"Name": "CreatureDenBowtruckle","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_Bowtruckle1": true}},{"Name": "CreatureDenBowtruckle","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_Bowtruckle1": false}},
+{"Name": "CreatureDenCrup","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_Crup1": true}},{"Name": "CreatureDenCrup","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_Crup1": false}},
+{"Name": "CreatureDenDragonToadOrange","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_DragonToadOrange1": true}},{"Name": "CreatureDenDragonToadOrange","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_DragonToadOrange1": false}},
+{"Name": "CreatureDenFireCrabAmethyst","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FireCrabAmethyst1": true}},{"Name": "CreatureDenFireCrabAmethyst","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FireCrabAmethyst1": false}},
+{"Name": "CreatureDenFireCrabAquamarine","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FireCrabAquamarine1": true}},{"Name": "CreatureDenFireCrabAquamarine","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FireCrabAquamarine1": false}},
+{"Name": "CreatureDenFireCrabDiamond","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FireCrabDiamond1": true}},{"Name": "CreatureDenFireCrabDiamond","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FireCrabDiamond1": false}},
+{"Name": "CreatureDenFireCrabEmerald","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FireCrabEmerald1": true}},{"Name": "CreatureDenFireCrabEmerald","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FireCrabEmerald1": false}},
+{"Name": "CreatureDenFireCrabRuby","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FireCrabRuby1": true}},{"Name": "CreatureDenFireCrabRuby","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FireCrabRuby1": false}},
+{"Name": "CreatureDenFireCrabTopaz","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FireCrabTopaz1": true}},{"Name": "CreatureDenFireCrabTopaz","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FireCrabTopaz1": false}},
+{"Name": "CreatureDenFwooperBlue","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FwooperBlue1": true}},{"Name": "CreatureDenFwooperBlue","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FwooperBlue1": false}},
+{"Name": "CreatureDenFwooperGreen","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FwooperGreen1": true}},{"Name": "CreatureDenFwooperGreen","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FwooperGreen1": false}},
+{"Name": "CreatureDenFwooperPink","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FwooperPink1": true}},{"Name": "CreatureDenFwooperPink","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FwooperPink1": false}},
+{"Name": "CreatureDenFwooperYellow","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_FwooperYellow1": true}},{"Name": "CreatureDenFwooperYellow","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_FwooperYellow1": false}},
+{"Name": "CreatureDenGranian","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_Granian1": true}},{"Name": "CreatureDenGranian","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_Granian1": false}},
+{"Name": "CreatureDenGriffinBrown","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_GriffinBrown1": true}},{"Name": "CreatureDenGriffinBrown","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_GriffinBrown1": false}},
+{"Name": "CreatureDenHippogriffBrown","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_HippogriffBrown1": true}},{"Name": "CreatureDenHippogriffBrown","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_HippogriffBrown1": false}},
+{"Name": "CreatureDenKneazleBrown","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_KneazleBrown1": true}},{"Name": "CreatureDenKneazleBrown","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_KneazleBrown1": false}},
+{"Name": "CreatureDenMooncalf","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_Mooncalf1": true}},{"Name": "CreatureDenMooncalf","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_Mooncalf1": false}},
+{"Name": "CreatureDenOccamyBlue","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_OccamyBlue1": true}},{"Name": "CreatureDenOccamyBlue","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_OccamyBlue1": false}},
+{"Name": "CreatureDenThestral","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_Thestral1": true}},{"Name": "CreatureDenThestral","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_Thestral1": false}},
+{"Name": "CreatureDenUnicornCommon","Value": "[x]","When": {"HasFlag |contains= {{ModId}}_UnicornCommon1": true}},{"Name": "CreatureDenUnicornCommon","Value": "[ ]","When": {"HasFlag |contains= {{ModId}}_UnicornCommon1": false}},
     // Room of Requirement
     {
       "Name": "HogwartsFurniture",

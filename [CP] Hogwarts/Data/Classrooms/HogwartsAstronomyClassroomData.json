@@ -237,9 +237,9 @@
           },
           "Layer": "Buildings",
           "SetProperties": {
-            "DMT/changeProperties_Item((O){{ModId}}_HogwartsStellascope)": "Action=MEEP_CloseupInteraction_Image {{ModId}}/TransparentStellascopeAfterNext 0 0 128 128",
+            "DMT/changeProperties_Item((O){{ModId}}_PortableStellascope)": "Action=MEEP_CloseupInteraction_Image {{ModId}}/TransparentStellascopeAfterNext 0 0 128 128",
             "DMT/addTilesheet_Load": "{{ModId}}_Stellascope,Maps/z_HogsmeadeInterior_Hxoni_Hogwarts",
-            "DMT/changeMultipleIndex_Item((O){{ModId}}_HogwartsStellascope)": "Front1 59 24={{ModId}}_Stellascope/834"
+            "DMT/changeMultipleIndex_Item((O){{ModId}}_PortableStellascope)": "Front1 59 24={{ModId}}_Stellascope/834"
           }
         },
         {
@@ -265,8 +265,8 @@
       "Action": "EditData",
       "Target": "Data/Furniture",
       "Entries": {
-        "{{ModId}}_Stellascope": "Stellascope/other/1 2/1 1/1/500/1/Stellascope/834/Maps\\z_HogsmeadeInterior_Hxoni_Hogwarts/true/collection_Hogwarts",
-        "{{ModId}}_Lunascope": "Lunascope/other/1 2/1 1/1/500/1/Lunascope/834/Maps\\z_HogsmeadeInterior_Hxoni_Hogwarts/true/collection_Hogwarts"
+        "{{ModId}}_Stellascope": "Stellascope/other/1 2/1 1/1/500/1/Stellascope/834/Maps\\z_HogsmeadeInterior_Hxoni_Hogwarts/true/collection_Hogwarts {{ModId}}_DervishAndBanges",
+        "{{ModId}}_Lunascope": "Lunascope/other/1 2/1 1/1/500/1/Lunascope/834/Maps\\z_HogsmeadeInterior_Hxoni_Hogwarts/true/collection_Hogwarts {{ModId}}_DervishAndBanges"
       }
     },
     {
@@ -316,28 +316,30 @@
       "Action": "EditData",
       "Target": "Data/Objects",
       "Entries": {
-        "{{ModId}}_HogwartsStellascope": {
+        "{{ModId}}_PortableStellascope": {
           "Name": "Portable Stellascope",
-          "DisplayName": "Stellascope",
+          "DisplayName": "Portable Stellascope",
           "Description": "A magical instrument designed to be placed on a holder to look at past, present, or future stellar events.",
           "Texture": "{{ModId}}/telescopes",
           "SpriteIndex": 0,
-          "CanBeTrashed": false,
+          "CanBeTrashed": true,
           "ContextTags": [
-            "{{ModId}}_Hogwarts"
+            "{{ModId}}_Hogwarts",
+            "{{ModId}}_DervishAndBanges"
           ],
           "ExcludeFromShippingCollection": true,
           "ExcludeFromRandomSale": true
         },
-        "{{ModId}}_HogwartsLunascope": {
+        "{{ModId}}_PortableLunascope": {
           "Name": "Portable Lunascope",
-          "DisplayName": "Lunascope",
+          "DisplayName": "Portable Lunascope",
           "Description": "A magical instrument designed to be placed on a holder to look at past, present, or future lunar events.",
           "Texture": "{{ModId}}/telescopes",
           "SpriteIndex": 0,
-          "CanBeTrashed": false,
+          "CanBeTrashed": true,
           "ContextTags": [
-            "{{ModId}}_Hogwarts"
+            "{{ModId}}_Hogwarts",
+            "{{ModId}}_DervishAndBanges"
           ],
           "ExcludeFromShippingCollection": true,
           "ExcludeFromRandomSale": true

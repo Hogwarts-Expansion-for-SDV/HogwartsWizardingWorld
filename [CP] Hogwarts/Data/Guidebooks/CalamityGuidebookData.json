@@ -333,8 +333,8 @@ Signed and sealed on this day by the delegates of the International Confederatio
         },
         "{{ModID}}_FlyingBookQuest": {
           "Id": "{{ModID}}_FlyingBookQuest",
-          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Wizard Received",
-          "Trigger": "DayStarted",
+          "Condition": "PLAYER_HAS_ITEM Current (O){{ModId}}_CalamityGuidebook, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Action": "AddQuest {{ModId}}_FlyingBook",
           "MarkActionApplied": true
         },
@@ -413,7 +413,7 @@ Signed and sealed on this day by the delegates of the International Confederatio
             "Spiderbuttons.BETAS_Message \"You captured a flying book!#Information in your Calamity book has been updated.\"",
             "AddItem {{ModId}}_HousePoint",
             "AddItem {{ModId}}_WandSkillBook",
-            "RemoveQuest Current {{ModId}}_FlyingBook"
+            "RemoveQuest {{ModId}}_FlyingBook"
           ],
           "MarkActionApplied": true
         }

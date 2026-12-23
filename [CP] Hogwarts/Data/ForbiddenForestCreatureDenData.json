@@ -1,5 +1,40 @@
 {
   "Changes": [
+    {//patch reload "HogwartsET.CP" "Data/ForbiddenForestCreatureDenData.json"
+      "LogName": "Hogwarts Creature Den Quests",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Entries": {
+"{{ModId}}_CreatureDenQuest": "Basic/Rescue Magical Creatures/Creatures are being poached at the Forbidden Forest./Abraxan: {{CreatureDenAbraxan}}                                    Bicorn: {{CreatureDenBicorn}}                                    Bowtruckle: {{CreatureDenBowtruckle}}                                    Crup: {{CreatureDenCrup}}                                    Dragon Toad: {{CreatureDenDragonToadOrange}}                                  Fire Crab Amethyst: {{CreatureDenFireCrabAmethyst}}                       Fire Crab Aquamarine: {{CreatureDenFireCrabAquamarine}}                   Fire Crab Diamond: {{CreatureDenFireCrabDiamond}}                        Fire Crab Emerald: {{CreatureDenFireCrabEmerald}}                        Fire Crab Ruby: {{CreatureDenFireCrabRuby}}                           Fire Crab Topaz: {{CreatureDenFireCrabTopaz}}                          Fwooper Blue: {{CreatureDenFwooperBlue}}                              Fwooper Green: {{CreatureDenFwooperGreen}}                            Fwooper Pink: {{CreatureDenFwooperPink}}                              Fwooper Yellow: {{CreatureDenFwooperYellow}}                            Granian: {{CreatureDenGranian}}                                    Griffin: {{CreatureDenGriffinBrown}}                                    Hippogriff: {{CreatureDenHippogriffBrown}}                                    Kneazle: {{CreatureDenKneazleBrown}}                                    Mooncalf: {{CreatureDenMooncalf}}                                    Occamy: {{CreatureDenOccamyBlue}}                                    Thestral: {{CreatureDenThestral}}                                    Unicorn: {{CreatureDenUnicornCommon}}                                   ///0//",
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Creature Den Quest Trigger Actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModID}}_CreatureDenQuest": {
+          "Id": "{{ModID}}_CreatureDenQuest",
+          "Condition": "PLAYER_VISITED_LOCATION Current {{ModId}}_ForbiddenForest, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Action": "AddQuest {{ModId}}_CreatureDenQuest",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_CreatureDenQuestComplete": {
+          "Id": "{{ModID}}_CreatureDenQuestComplete",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_Abraxan1, PLAYER_HAS_MAIL Current {{ModId}}_Bicorn1, PLAYER_HAS_MAIL Current {{ModId}}_Bowtruckle1, PLAYER_HAS_MAIL Current {{ModId}}_Crup1, PLAYER_HAS_MAIL Current {{ModId}}_DragonToadOrange1, PLAYER_HAS_MAIL Current {{ModId}}_FireCrabAmethyst1, PLAYER_HAS_MAIL Current {{ModId}}_FireCrabAquamarine1, PLAYER_HAS_MAIL Current {{ModId}}_FireCrabDiamond1, PLAYER_HAS_MAIL Current {{ModId}}_FireCrabEmerald1, PLAYER_HAS_MAIL Current {{ModId}}_FireCrabRuby1, PLAYER_HAS_MAIL Current {{ModId}}_FireCrabTopaz1, PLAYER_HAS_MAIL Current {{ModId}}_FwooperBlue1, PLAYER_HAS_MAIL Current {{ModId}}_FwooperGreen1, PLAYER_HAS_MAIL Current {{ModId}}_FwooperPink1, PLAYER_HAS_MAIL Current {{ModId}}_FwooperYellow1, PLAYER_HAS_MAIL Current {{ModId}}_Granian1, PLAYER_HAS_MAIL Current {{ModId}}_GriffinBrown1, PLAYER_HAS_MAIL Current {{ModId}}_HippogriffBrown1, PLAYER_HAS_MAIL Current {{ModId}}_KneazleBrown1, PLAYER_HAS_MAIL Current {{ModId}}_Mooncalf1, PLAYER_HAS_MAIL Current {{ModId}}_OccamyBlue1, PLAYER_HAS_MAIL Current {{ModId}}_Thestral1, PLAYER_HAS_MAIL Current {{ModId}}_UnicornCommon1, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Actions": [
+            "Spiderbuttons.BETAS_Message \"You have rescued the necessary creatures.\"",
+            "AddItem {{ModId}}_HousePoint",
+            "AddItem {{ModId}}_WandSkillBook",
+            "RemoveQuest {{ModId}}_CreatureDenQuest"
+          ],
+          "MarkActionApplied": true
+        }
+      }
+    },
     {
       "LogName": "Hogwarts Forbidden Forest Creature Den 1 Creature Saved DMTE",
       "Action": "EditData",
