@@ -1,5 +1,26 @@
 {
   "Changes": [
+    /*{//patch summary "HogwartsET.CP" asset "Maps/HogwartsET.CP_HogsmeadeVillage"
+      "LogName": "Hogsmeade Village DMTE Condition Base Test",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogsmeadeVillage",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 9,
+            "Y": 99
+          },
+          "Layer": "AlwaysFront",
+          "SetTilesheet": "fruitTrees",
+          "SetIndex": 40
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
+        "Query:{{aedenthorn.DynamicMapTilesExtended/LayerTileIndex:HogwartsET.CP_HogsmeadeVillage:Buildings:6:98}} > -1": true
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },*/
     {
       "LogName": "Hogsmeade Village Cherry Tree Seasonal",
       "Action": "EditMap",

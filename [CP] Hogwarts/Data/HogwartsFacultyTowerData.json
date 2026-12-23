@@ -1,50 +1,6 @@
 {
   "Changes": [
     {
-      "LogName": "Hogwarts Pomfrey CC Spawn Bedroom",
-      "Action": "EditMap",
-      "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
-      "MapTiles": [
-        {
-          "Position": {
-            "X": 59,
-            "Y": 69
-          },
-          "Layer": "Back",
-          "SetProperties": {
-            "CustomCompanions": "Spawn 1 HogwartsET.CC.PoppyPomfrey"
-          }
-        }
-      ],
-      "When": {
-        "HasMod |contains= PeacefulEnd.CustomCompanions": true,
-        "Time |contains= {{Range: 600, 620}}, {{Range: 1820, 2600}}": true
-      },
-      "Update": "OnLocationChange"
-    },
-    {
-      "LogName": "Hogwarts Pomfrey CC Spawn Hospital Wing",
-      "Action": "EditMap",
-      "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
-      "MapTiles": [
-        {
-          "Position": {
-            "X": 87,
-            "Y": 36
-          },
-          "Layer": "Back",
-          "SetProperties": {
-            "CustomCompanions": "Spawn 1 HogwartsET.CC.PoppyPomfrey"
-          }
-        }
-      ],
-      "When": {
-        "HasMod |contains= PeacefulEnd.CustomCompanions": true,
-        "Time |contains= {{Range: 630, 1810}}": true
-      },
-      "Update": "OnLocationChange"
-    },
-    {
       "LogName": "Hogwarts Faculty Tower Prefects' Bathroom Pool Entrance MMAP",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
