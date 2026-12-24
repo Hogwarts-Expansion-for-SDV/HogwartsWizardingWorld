@@ -56,25 +56,63 @@
               "AvailableStock": 1
             },
             {
-              "Id": "RandomForage",
+              "Id": "RandomVegetable",
               "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
-              "PerItemCondition": "ITEM_CATEGORY Target -81",
-              "AvailableStock": 3,
+              "PerItemCondition": "ITEM_CATEGORY Target -75",
+              "AvailableStock": 1,
               "MaxItems": 1
             },
             {
-              "Id": "RandomIngredient",
+              "Id": "RandomFruit",
               "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
-              "PerItemCondition": "ITEM_CATEGORY Target 0",
-              "AvailableStock": 3,
+              "PerItemCondition": "ITEM_CATEGORY Target -79",
+              "AvailableStock": 1,
+              "MaxItems": 1
+            },
+            {
+              "Id": "RandomForage",
+              "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
+              "PerItemCondition": "ITEM_CATEGORY Target -81",
+              "AvailableStock": 1,
               "MaxItems": 1
             },
             {
               "Id": "RandomAnimalProduct",
               "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
               "PerItemCondition": "ITEM_CATEGORY Target -5 -6",
-              "AvailableStock": 3,
+              "AvailableStock": 1,
               "MaxItems": 1
+            },
+            {
+              "Id": "RandomFish",
+              "ItemId": "RANDOM_ITEMS (O) @isRandomSale",
+              "PerItemCondition": "ITEM_CATEGORY Target -4",
+              "AvailableStock": 1,
+              "MaxItems": 1
+            },
+            {
+              "Id": "RandomIngredient1",
+              "AvailableStock": 1,
+              "AvoidRepeat": true,
+              "RandomItemId": [
+                "(O)245",
+                "(O)246",
+                "(O)247",
+                "(O)419",
+                "(O)423"
+              ]
+            },
+            {
+              "Id": "RandomIngredient2",
+              "AvailableStock": 1,
+              "AvoidRepeat": true,
+              "RandomItemId": [
+                "(O)245",
+                "(O)246",
+                "(O)247",
+                "(O)419",
+                "(O)423"
+              ]
             },
             /*{
               "TradeItemAmount": 1,
