@@ -93,6 +93,7 @@
       "Target": "Maps/{{ModId}}_HogsmeadeVillage",
       "MapProperties": {
         "Light": "24 114 4 28 121 4 32 111 4 32 125 4 37 79 4 38 51 4 41 111 4 41 125 4 44 121 4 46 79 4 47 51 4 62 62 4 62 87 4 62 95 4 65 47 4 66 62 4 69 87 4 69 95 4 69 105 4 72 41 4 75 104 4 78 31 4 79 77 4 82 40 4 83 31 4 83 105 4 88 58 4 90 67 4 93 108 4 93 116 4 94 87 4 100 67 4 101 35 4 101 108 4 101 116 4 103 56 4 103 99 4 109 103 4 111 86 4 118 55 4 121 89 4 128 81 4 130 76 4 157 31 4",
+        "LocationContext": "{{ModId}}_HospitalWingRespawn",
         "NightTiles": "AlwaysFront 28 121 908 AlwaysFront 32 111 908 AlwaysFront 32 125 908 AlwaysFront 37 79 908 AlwaysFront 38 51 908 AlwaysFront 41 111 908 AlwaysFront 41 125 908 AlwaysFront 44 121 908 AlwaysFront 46 79 908 AlwaysFront 47 51 908 AlwaysFront 62 62 908 AlwaysFront 62 87 908 AlwaysFront 62 95 908 AlwaysFront 66 62 908 AlwaysFront 69 87 908 AlwaysFront 69 95 908 AlwaysFront 75 104 908 AlwaysFront 78 31 908 AlwaysFront 79 77 908 AlwaysFront 82 40 908 AlwaysFront 83 31 908 AlwaysFront 83 105 908 AlwaysFront 88 58 908 AlwaysFront 90 67 908 AlwaysFront 93 108 908 AlwaysFront1 93 116 908 AlwaysFront 94 87 908 AlwaysFront 100 67 908 AlwaysFront 101 35 908 AlwaysFront 101 108 908 AlwaysFront1 101 116 908 AlwaysFront 103 56 908 AlwaysFront 103 99 908 AlwaysFront 111 86 908 AlwaysFront 118 55 908 AlwaysFront 121 89 908 AlwaysFront 130 76 908 AlwaysFront 157 31 908",
         "NPCWarp": "81 60 {{ModId}}_BroodAndPeck 4 13 124 97 {{ModId}}_CeridwensCauldrons 6 15 87 107 {{ModId}}_DervishAndBanges 2 11 64 20 {{ModId}}_DogweedAndDeathCap 9 11 112 60 {{ModId}}_GladragsWizardwear 5 14 50 75 {{ModId}}_HogsHeadInn 14 23 198 110 {{ModId}}_HogsmeadeStation 1 10 0 121 {{ModId}}_HogwartsBellTowerCourtyard 170 47 99 49 {{ModId}}_Honeydukes 10 20 57 62 {{ModId}}_JPippinsPotions 9 11 85 73 {{ModId}}_MadamPuddifootsTeaShop 7 12 89 49 {{ModId}}_MadamSnellingsTressEmporium 13 10 127 83 {{ModId}}_Ollivanders 8 19 81 83 {{ModId}}_SpintwitchesSportingNeeds 4 14 18 72 {{ModId}}_TheMagicNeep 6 12 53 96 {{ModId}}_ThreeBroomsticksInn 15 29 82 97 {{ModId}}_TomesAndScrolls 12 16",
         "Outdoors": "T",
@@ -313,6 +314,7 @@
       "MapProperties": {
         "DayTiles": "AlwaysFront 89 47 907 AlwaysFront 92 64 907 AlwaysFront 98 64 907 AlwaysFront 143 67 907 AlwaysFront 149 67 907 AlwaysFront 135 53 907 AlwaysFront 157 53 907 AlwaysFront 171 61 907 AlwaysFront 171 42 907 AlwaysFront 171 46 907 AlwaysFront 177 42 907 AlwaysFront 177 46 907 AlwaysFront 135 36 907 AlwaysFront 157 36 907 AlwaysFront 144 18 907 AlwaysFront 148 18 907 AlwaysFront 143 29 907 AlwaysFront 149 29 907",
         "Light": "89 47 4 92 64 4 98 64 4 100 50 2 143 67 4 149 67 4 135 53 4 157 53 4 171 61 4 171 42 4 171 46 4 177 42 4 177 46 4 135 36 4 157 36 4 144 18 4 148 18 4 143 29 4 149 29 4",
+        "LocationContext": "{{ModId}}_HospitalWingRespawn",
         "NightTiles": "AlwaysFront 89 47 908 AlwaysFront 92 64 908 AlwaysFront 98 64 908 AlwaysFront 143 67 908 AlwaysFront 149 67 908 AlwaysFront 135 53 908 AlwaysFront 157 53 908 AlwaysFront 171 61 908 AlwaysFront 171 42 908 AlwaysFront 171 46 908 AlwaysFront 177 42 908 AlwaysFront 177 46 908 AlwaysFront 135 36 908 AlwaysFront 157 36 908 AlwaysFront 144 18 908 AlwaysFront 148 18 908 AlwaysFront 143 29 908 AlwaysFront 149 29 908",
         "NPCWarp": "171 47 {{ModId}}_HogsmeadeVillage 1 121 146 21 {{ModId}}_HogwartsQuidditchStadium 12 25 146 78 {{ModId}}_HogwartsTransfigurationWing 34 31 95 50 {{ModID}}_HogwartsVivarium 61 52",
         "Outdoors": "T"
@@ -393,9 +395,10 @@
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
       "MapProperties": {
+        "AllowWakeUpWithoutBed": "T",
         "AmbientLight": "255 255 255",
         "AmbientNightLight": "150 150 30",
-        "Doors": "7 58 1 120 76 20 1 120 76 65 1 838 77 58 1 120 68 21 1 120 59 21 1 120 50 21 1 120 34 21 1 120 25 21 1 120 16 21 1 120 13 48 1 120 16 58 1 120 22 48 1 120 25 58 1 120 31 48 1 120 34 58 1 120 50 58 1 120 53 48 1 120 59 58 1 120 62 48 1 120 68 58 1 120 71 48 1 120 77 58 1 120 76 65 1 838",
+        "Doors": "7 58 1 120 76 21 1 120 76 65 1 838 77 58 1 120 68 21 1 120 59 21 1 120 50 21 1 120 34 21 1 120 25 21 1 120 16 21 1 120 13 48 1 120 16 58 1 120 22 48 1 120 25 58 1 120 31 48 1 120 34 58 1 120 50 58 1 120 53 48 1 120 59 58 1 120 62 48 1 120 68 58 1 120 71 48 1 120 77 58 1 120 76 65 1 838",
         "NPCWarp": "42 23 {{ModId}}_HogwartsSouthWing 28 61"
       }
     },
@@ -609,6 +612,7 @@
         "AmbientLight": "215 210 200",
         "AmbientNightLight": "245 240 220",
         "forceLoadPathLayerLights": "T",
+        "LocationContext": "{{ModId}}_HospitalWingRespawn",
         "Outdoors": "T",
         "ScreenshotRegion": "{{Query: {{Random: {{Range: 8, 175}}|key=ForbiddenForestScreenshotX}}}} {{Query: {{Random: {{Range: 8, 130}}|key=ForbiddenForestScreenshotY}}}} {{Query: {{Random: {{Range: 8, 175}}|key=ForbiddenForestScreenshotX}} + 40}} {{Query: {{Random: {{Range: 8, 130}}|key=ForbiddenForestScreenshotY}} + 40}}"
       }

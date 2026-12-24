@@ -1,6 +1,25 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts Faculty Tower - Hospital Wing Respawn Map",
+      "Action": "EditData",
+      "Target": "Data/LocationContexts",
+      "Entries": {
+        "{{ModId}}_HospitalWingRespawn": {
+          "ReviveLocations": [
+            {
+              "Id": "HospitalWingRespawn",
+              "Location": "{{ModId}}_HogwartsFacultyTower",
+              "Position": {
+                "X": 91,
+                "Y": 31
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
       "LogName": "Hogwarts Faculty Tower Prefects' Bathroom Pool Entrance MMAP",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
@@ -498,83 +517,6 @@
       "Update": "OnLocationChange",
       "Priority": "Late"
     },
-    {
-      "LogName": "Faculty Tower Horklump Animation",
-      "Action": "EditData",
-      "Target": "DMT/Animations",
-      "Entries": {
-        "{{ModId}}.FacultyTower": [
-          {
-            "Name": "Horklump",
-            "Texture": "Maps/z_FacultyTower_Hxoni_Hogwarts",
-            "SourceRect": {
-              "X": 0,
-              "Y": 336,
-              "Width": 16,
-              "Height": 16
-            },
-            "Position": {
-              "X": 768,
-              "Y": 2304
-            },
-            "Scale": 4,
-            "Length": 8,
-            "LayerDepth": 5,
-            "Loops": 10000,
-            "Flipped": false,
-            "Interval": 100,
-            "Motion": {
-              "X": 0,
-              "Y": 0
-            }
-          }
-        ]
-      },
-      "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true
-      }
-    }, /*
-    {
-      "LogName": "Faculty Tower Horklump DMTE",
-      "Action": "EditMap",
-      "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
-      "MapTiles": [
-        {
-          "Position": {
-            "X": 12,
-            "Y": 39
-          },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/animation_On": "{{ModId}}.FacultyTower,Horklump",
-            "DMT/changeMultipleIndex_On": "Buildings 12 36="
-          }
-        }
-      ],
-      "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true
-      }
-    },
-    {
-      "LogName": "Faculty Tower Horklump CC",
-      "Action": "EditMap",
-      "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
-      "MapTiles": [
-        {
-          "Position": {
-            "X": 12,
-            "Y": 39
-          },
-          "Layer": "Back",
-          "SetProperties": {
-            "CustomCompanions": "Spawn 1 HogwartsET.CC.HorklumpPotted"
-          }
-        }
-      ],
-      "When": {
-        "HasMod |contains= PeacefulEnd.CustomCompanions": true
-      }
-    },*/
     {
       "LogName": "Hogwarts Faculty Tower Warps",
       "Action": "EditMap",
