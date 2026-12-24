@@ -521,7 +521,7 @@
         },
         "{{ModID}}_OllivandersLocketQuest": {
           "Id": "{{ModID}}_OllivandersLocketQuest",
-          "Condition": "!PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_OllivandersLocketQuest, {{HasMod|contains=Esca.EMP}}",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander65, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_OllivandersLocketQuest, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Action": "AddQuest {{ModId}}_OllivandersLocket",
           "MarkActionApplied": true
