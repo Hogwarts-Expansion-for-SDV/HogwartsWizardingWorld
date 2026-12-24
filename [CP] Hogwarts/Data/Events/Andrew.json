@@ -93,7 +93,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogwartsSoARClassroom",
         "Entries": {
-          "{{ModId}}_Andrew45/e {{ModId}}_ChapterTwo.1/e {{ModId}}_Andrew35/f HogwartsAndrew 1250/t 900 1500": "movieTheaterAfter/15 16/farmer 22 10 2 HogwartsAndrew 8 11 1 HogwartsNkiruka 7 10 2 HogwartsG3F1 23 14 3 HogwartsS4F1 6 14 1 HogwartsH1M1 11 15 0 HogwartsH4F1 18 15 0 HogwartsR5F1 18 13 2 HogwartsR4M1 9 14 3 HogwartsG4M1 22 17 1 HogwartsR6M1 7 17 3 HogwartsDromgoole 15 9 2/skippable/
+          "{{ModId}}_Andrew45/e {{ModId}}_ChapterOne.4/e {{ModId}}_Andrew35/f HogwartsAndrew 1250/t 900 1500": "movieTheaterAfter/15 16/farmer 22 10 2 HogwartsAndrew 8 11 1 HogwartsNkiruka 7 10 2 HogwartsG3F1 23 14 3 HogwartsS4F1 6 14 1 HogwartsH1M1 11 15 0 HogwartsH4F1 18 15 0 HogwartsR5F1 18 13 2 HogwartsR4M1 9 14 3 HogwartsG4M1 22 17 1 HogwartsR6M1 7 17 3 HogwartsDromgoole 15 9 2/skippable/
           viewport move 0 -2 2500/pause 1500/speak HogwartsDromgoole \"Now, Class. #$b# Can anyone tell me what curse-breakers are?\"/pause 500/jump HogwartsAndrew/faceDirection HogwartsDromgoole 3/speak HogwartsAndrew \"Professor, sacred or treasured tombs are often guarded by curses. Curse-breakers are those who work to counter those curses.\"/pause 500/emote HogwartsDromgoole 32 true/pause 800/faceDirection HogwartsDromgoole 2/
           speak HogwartsDromgoole \"Very good, Andrew. Then, guess what we are doing today. #$b# Your task is to decipher these inscriptions so that you can break this form of curse.\"/temporarySprite 15 8 10 10 200 false 3/beginSimultaneousCommand/addObject 7 10 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 7 10 10 10 200 false 3/addObject 12 13 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 12 13 10 10 200 false 3/
           addObject 8 13 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 8 13 10 10 200 false 3/addObject 17 13 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 17 13 10 10 200 false 3/addObject 21 13 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 21 13 10 10 200 false 3/addObject 22 10 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 22 10 10 10 200 false 3/addObject 6 16 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 6 16 10 10 200 false 3/addObject 23 16 (F)AstronomyKitchen_SC_Hogwarts_523 1/temporarySprite 23 16 10 10 200 false 3/endSimultaneousCommand/pause 1000/speak HogwartsDromgoole \"Isn't that exciting?\"/
@@ -167,13 +167,13 @@
         globalFade/viewport -1000 -1000/pause 1000/end"
       }
     },
-    // Transfiguration Classroom 
+    // Transfiguration Classroom //
     {
       "LogName": "Hogwarts Transfiguration Classroom Events",
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogwartsTransfigurationClassroom",
       "Entries": {
-        "{{ModId}}_Andrew15/e {{ModId}}_ChapterOne.1/f HogwartsAndrew 10/t 800 1300": "kindadumbautumn/8 8/farmer 11 13 0 HogwartsAndrew 7 10 0 HogwartsNkiruka 11 10 0 HogwartsHermione 7 7 2 HogwartsDanny 20 17 0 HogwartsMcGonagall 5 6 2 HogwartsG4M1 5 10 0 HogwartsS4M1 13 10 0 HogwartsH4F1 4 13 0 HogwartsR4M1 7 19 0 HogwartsH4M1 7 13 0 HogwartsS4F1 12 16 0/skippable/
+        "{{ModId}}_Andrew15/e {{ModId}}_ChapterOne.1/e {{ModId}}_Ollivander05/f HogwartsAndrew 10/t 800 1300": "kindadumbautumn/8 8/farmer 11 13 0 HogwartsAndrew 7 10 0 HogwartsNkiruka 11 10 0 HogwartsHermione 7 7 2 HogwartsDanny 20 17 0 HogwartsMcGonagall 5 6 2 HogwartsG4M1 5 10 0 HogwartsS4M1 13 10 0 HogwartsH4F1 4 13 0 HogwartsR4M1 7 19 0 HogwartsH4M1 7 13 0 HogwartsS4F1 12 16 0/skippable/
         addObject 7 8 {{ModId}}_Mouse 1/addObject 11 8 {{ModId}}_Mouse 1/addObject 13 8 {{ModId}}_Mouse 2/addObject 5 11 {{ModId}}_Mouse 2/addObject 7 11 {{ModId}}_Mouse 2/addObject 6 17 {{ModId}}_Mouse 2/addObject 12 14 {{ModId}}_Mouse 2/addObject 12 11 {{ModId}}_Mouse 2/animate HogwartsMcGonagall false true 150 16 17 18 17 16 16 16 16 16 16 16 16 16 16 16 16/animate HogwartsDanny false true 500 17 18/pause 1000/viewport move 0 2 2000/
         speak HogwartsMcGonagall \"Welcome class. #$b# Due to current events, Investigator Granger will be your transfiguration professor until she's summoned back to the Ministry.\"/pause 1000/
         faceDirection HogwartsHermione 1/pause 200/faceDirection HogwartsHermione 2/pause 200/faceDirection HogwartsHermione 3/pause 200/faceDirection HogwartsHermione 2/pause 1000/emote HogwartsHermione 56/pause 1000/
@@ -221,7 +221,7 @@
       "Action": "EditData",
       "Target": "Data/Events/{{ModId}}_HogwartsSouthWing",
       "Entries": {
-        "{{ModId}}_Andrew75/e {{ModId}}_Andrew55/f HogwartsAndrew 2000/t 1300 1800": "spaceMusic/49 23/farmer 56 21 3 HogwartsAndrew 48 21 0 HogwartsDanny 48 33 0/
+        "{{ModId}}_Andrew75": "spaceMusic/49 23/farmer 56 21 3 HogwartsAndrew 48 21 0 HogwartsDanny 48 33 0/
         skippable/pause 2000/
         move farmer -6 0 3/pause 500/emote farmer 8/pause 500/faceDirection HogwartsAndrew 1/pause 1000/speak HogwartsAndrew \"Oh, hi @.\"/pause 800/question null \"#What are you doing? #Lost in thoughts?\"/pause 1000/
         speak HogwartsAndrew \"Just... Imagining how it would be.\"/faceDirection HogwartsAndrew 0/pause 500/speak HogwartsAndrew \"Graduating, I mean.$1\"/pause 200/emote HogwartsAndrew 40/pause 500/speak HogwartsAndrew \"Sometimes when there's a lot on my mind I imagine myself in few years.$1 #$b# On my graduation day. It's... Reassuring.$2\"/
