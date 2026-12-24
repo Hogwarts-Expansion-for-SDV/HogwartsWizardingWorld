@@ -20,6 +20,23 @@
         "HasMod |contains= PeacefulEnd.CustomCompanions": true
       },
       "Update": "OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Peeves Portrait CC",
+      "Action": "EditData",
+      "Target": "{{PeacefulEnd.CustomCompanions/Companions:HogwartsET.CC.Peeves}}",
+      "Entries": {
+        "Companion": {
+          "Portrait": {
+            "FrameIndex": "{{Query:{{Random:{{Range:0,7}}|key={{Time}}{{LocationName}}PeevesPortraitCC}}}}"
+          }
+        }
+      },
+      "When": {
+        "HasMod|contains=PeacefulEnd.CustomCompanions": true,
+        "HasMod|contains=HogwartsET.CC": true
+      },
+      "Update": "OnTimeChange, OnLocationChange"
     }
   ]
 }

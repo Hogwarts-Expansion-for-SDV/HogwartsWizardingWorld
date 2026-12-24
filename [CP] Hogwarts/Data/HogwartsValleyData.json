@@ -1,6 +1,26 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts Valley Bowtruckle CC Spawn 1",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsValley",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": "{{Query: {{Random: {{Range: 58, 62}}}}}}",
+            "Y": "{{Query: {{Random: {{Range: 145, 146}}}}}}"
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "CustomCompanions": "Spawn 1 HogwartsET.CC.Bowtruckle{{Random: , Blue, Brown, BrownLeaf, Green|key=1BowtruckleIslandHogwartsValley}}"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= PeacefulEnd.CustomCompanions": true
+      }
+    },
+    {
       "LogName": "Hogwarts Valley Magical Well Seasonal Summer",
       "Action": "EditImage",
       "Target": "Maps/z_MagicalWell_CT_Hogwarts",

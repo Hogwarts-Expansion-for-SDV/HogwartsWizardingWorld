@@ -299,7 +299,7 @@
         {
           "Position": {
             "X": 9,
-            "Y": 95
+            "Y": 96
           },
           "Layer": "Back",
           "SetProperties": {
@@ -309,11 +309,11 @@
         {
           "Position": {
             "X": 10,
-            "Y": 95
+            "Y": 96
           },
           "Layer": "Back",
           "SetProperties": {
-            "TouchAction": "Warp {{ModId}}_HogwartsGreatHall 6 14"
+            "TouchAction": "Warp {{ModId}}_HogwartsGreatHall 7 14"
           }
         },
         //Headmistress Office
@@ -543,6 +543,53 @@
           }
         }
       ]
+    },
+    //Door Texture replacement
+    {
+      "LogName": "CharmsClassroomDoor - Animation1",
+      "Action": "EditImage",
+      "Target": "LooseSprites/Cursors",
+      "FromFile": "assets/Tilesheets/z_vanillaEdits_Hogwarts.png",
+      "PatchMode": "Replace",
+      "FromArea": {
+        "X": 128,
+        "Y": 48,
+        "Width": 64,
+        "Height": 48
+      },
+      "ToArea": {
+        "X": 512,
+        "Y": 144,
+        "Width": 64,
+        "Height": 48
+      },
+      "When": {
+        "LocationName": "{{ModId}}_HogwartsGrandStaircase"
+      },
+      "Update": "OnLocationChange"
+    },
+    {
+      "LogName": "CharmsClassroomDoor - TileReplace1",
+      "Action": "EditImage",
+      "Target": "Maps/townInterior",
+      "FromFile": "assets/Tilesheets/z_vanillaEdits_Hogwarts.png",
+      "PatchMode": "Replace",
+      "FromArea": {
+        "X": 128,
+        "Y": 48,
+        "Width": 16,
+        "Height": 48
+      },
+      "ToArea": {
+        "X": 384,
+        "Y": 16,
+        "Width": 16,
+        "Height": 48
+      },
+      "When": {
+        "LocationName": "{{ModId}}_HogwartsGrandStaircase"
+      },
+      "Update": "OnLocationChange"
     }
   ]
 }

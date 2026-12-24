@@ -1,6 +1,23 @@
 {
   "Changes": [
     {
+      "LogName": "Dervish and Banges Action OpenShop",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_DervishAndBanges",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 6,
+            "Y": 7
+          },
+          "Layer": "Buildings",
+          "SetProperties": {
+            "Action": "OpenShop {{ModId}}_DervishAndBanges"
+          }
+        }
+      ]
+    },
+    {
       "LogName": "Dervish and Banges Hogsmeade Village Warp",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_DervishAndBanges",

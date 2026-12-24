@@ -270,7 +270,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Faculty Tower Third Floor Corridor Open DMTE",
+      "LogName": "Hogwarts Faculty Tower Third Floor Corridor Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
       "MapTiles": [
@@ -279,14 +279,13 @@
             "X": 7,
             "Y": 58
           },
-          "Layer": "Back",
+          "Layer": "Buildings",
           "SetProperties": {
-            "DMT/changeMultipleProperties_Load": "Buildings,7,58,Action=Door"
+            "Action": "Door"
           }
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsFacultyTowerThirdFloorCorridorOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -333,7 +332,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Faculty Tower Hospital Tower Corridor Open DMTE",
+      "LogName": "Hogwarts Faculty Tower Hospital Tower Corridor Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsFacultyTower",
       "MapTiles": [
@@ -342,14 +341,13 @@
             "X": 76,
             "Y": 20
           },
-          "Layer": "Back",
+          "Layer": "Buildings",
           "SetProperties": {
-            "DMT/changeMultipleProperties_Load": "Buildings,76,20,Action=Door"
+            "Action": "Door"
           }
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsFacultyTowerHospitalTowerCorridorOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -396,7 +394,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Grand Staircase Trophy Room Open DMTE",
+      "LogName": "Hogwarts Grand Staircase Trophy Room Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsGrandStaircase",
       "MapTiles": [
@@ -405,14 +403,13 @@
             "X": 6,
             "Y": 99
           },
-          "Layer": "Back",
+          "Layer": "Buildings",
           "SetProperties": {
-            "DMT/changeMultipleProperties_Load": "Buildings,6,99,Action=Door"
+            "Action": "Door"
           }
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsGrandStaircaseTrophyRoomOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -459,7 +456,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts South Wing To Faculty Tower Open DMTE",
+      "LogName": "Hogwarts South Wing To Faculty Tower Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsSouthWing",
       "MapTiles": [
@@ -548,23 +545,20 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogsmeade Village Scenic Viewpoint South Open DMTE",
+      "LogName": "Hogsmeade Village Scenic Viewpoint South Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogsmeadeVillage",
       "MapTiles": [
         {
           "Position": {
-            "X": 0,
-            "Y": 99
+            "X": 106,
+            "Y": 17
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings 106 17="
-          }
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogsmeadeVillageScenicViewpointSouthOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -616,7 +610,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogsmeade Village Forbidden Forest Entrance Open DMTE",
+      "LogName": "Hogsmeade Village Forbidden Forest Entrance Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogsmeadeVillage",
       "MapTiles": [
@@ -625,14 +619,43 @@
             "X": 0,
             "Y": 99
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings 0 99=|Buildings 0 100=|Buildings 0 101=|Buildings 0 102=|Buildings 0 103="
-          }
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 100
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 101
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 102
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 0,
+            "Y": 103
+          },
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogsmeadeVillageForbiddenForestEntranceOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -684,7 +707,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Valley Aranshire To Brocburrow Path Open DMTE",
+      "LogName": "Hogwarts Valley Aranshire To Brocburrow Path Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsValley",
       "MapTiles": [
@@ -693,14 +716,35 @@
             "X": 35,
             "Y": 84
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Front 35 84=|Front 36 84=|Buildings 35 85=|Buildings 36 85="
-          }
+          "Layer": "Front",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 36,
+            "Y": 84
+          },
+          "Layer": "Front",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 35,
+            "Y": 85
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 36,
+            "Y": 85
+          },
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsValleyAranshireBrocburrowPathOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -752,7 +796,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Valley LowerHogsfield To Farm Path Open DMTE",
+      "LogName": "Hogwarts Valley LowerHogsfield To Farm Path Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsValley",
       "MapTiles": [
@@ -761,14 +805,35 @@
             "X": 117,
             "Y": 93
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Front 117 93=|Front 118 93=|Buildings 117 94=|Buildings 118 94="
-          }
+          "Layer": "Front",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 118,
+            "Y": 93
+          },
+          "Layer": "Front",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 117,
+            "Y": 94
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 118,
+            "Y": 94
+          },
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsValleyLowerHogsfieldFarmPathOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -820,7 +885,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Valley LowerHogsfield To Quarry Path Open DMTE",
+      "LogName": "Hogwarts Valley LowerHogsfield To Quarry Path Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsValley",
       "MapTiles": [
@@ -829,14 +894,35 @@
             "X": 154,
             "Y": 106
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Front 154 106=|Front 155 106=|Buildings 154 107=|Buildings 155 107="
-          }
+          "Layer": "Front",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 155,
+            "Y": 106
+          },
+          "Layer": "Front",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 154,
+            "Y": 107
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 155,
+            "Y": 107
+          },
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsValleyLowerHogsfieldQuarryPathOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -888,7 +974,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Valley Brocburrow Astronomy Table Open DMTE",
+      "LogName": "Hogwarts Valley Brocburrow Astronomy Table Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsValley",
       "MapTiles": [
@@ -897,14 +983,11 @@
             "X": 43,
             "Y": 60
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings 43 60="
-          }
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsValleyBrocburrowAstronomyTableOpen": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -956,7 +1039,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Bell Tower Courtyard Quidditch Pitch Open DMTE",
+      "LogName": "Hogwarts Bell Tower Courtyard Quidditch Pitch Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsBellTowerCourtyard",
       "MapTiles": [
@@ -965,14 +1048,67 @@
             "X": 93,
             "Y": 0
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings 93 0=|Buildings 94 0=|Buildings 95 0=|Buildings 95 1=|Buildings 96 0=|Buildings 96 1=|Buildings 97 0=|Buildings 98 0="
-          }
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 94,
+            "Y": 0
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 95,
+            "Y": 0
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 95,
+            "Y": 1
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 96,
+            "Y": 0
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 96,
+            "Y": 1
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 97,
+            "Y": 0
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 98,
+            "Y": 0
+          },
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsBellTowerCourtyardQuidditchPitchRectangle": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -1019,7 +1155,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogsmeade Station Stone Fence Open DMTE",
+      "LogName": "Hogsmeade Station Stone Fence Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogsmeadeStation",
       "MapTiles": [
@@ -1028,14 +1164,11 @@
             "X": 59,
             "Y": 10
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings 59 10="
-          }
+          "Layer": "Buildings",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogsmeadeStationStoneFenceRectangle": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -1082,7 +1215,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Valley Aranshire Bridge Open DMTE",
+      "LogName": "Hogwarts Valley Aranshire Bridge Open",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsValley",
       "MapTiles": [
@@ -1091,14 +1224,21 @@
             "X": 62,
             "Y": 90
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings 62 90=spring_beach/301|Buildings 63 90=spring_beach/301"
-          }
+          "Layer": "Buildings",
+          "SetTilesheet": "spring_beach",
+          "SetIndex": 301
+        },
+        {
+          "Position": {
+            "X": 63,
+            "Y": 90
+          },
+          "Layer": "Buildings",
+          "SetTilesheet": "spring_beach",
+          "SetIndex": 301
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsValleyAranshireBridgeRectangle": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -1145,7 +1285,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogsmeade Village Center Floo Flame DMTE",
+      "LogName": "Hogsmeade Village Center Floo Flame",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogsmeadeVillage",
       "MapTiles": [
@@ -1154,14 +1294,35 @@
             "X": 72,
             "Y": 40
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings1 72 40=|Buildings1 73 40=|Buildings1 72 41=|Buildings1 73 41="
-          }
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 73,
+            "Y": 40
+          },
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 72,
+            "Y": 41
+          },
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 73,
+            "Y": 41
+          },
+          "Layer": "Buildings1",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogsmeadeVillageCenterFlooFlame": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -1208,7 +1369,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogsmeade Village Crossroads Floo Flame DMTE",
+      "LogName": "Hogsmeade Village Crossroads Floo Flame",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogsmeadeVillage",
       "MapTiles": [
@@ -1217,14 +1378,35 @@
             "X": 24,
             "Y": 113
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings1 24 113=|Buildings1 25 113=|Buildings1 24 114=|Buildings1 25 114="
-          }
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 25,
+            "Y": 113
+          },
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 24,
+            "Y": 114
+          },
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 25,
+            "Y": 114
+          },
+          "Layer": "Buildings1",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogsmeadeVillageCrossroadFlooFlame": true
       },
       "Update": "OnTimeChange, OnLocationChange"
@@ -1271,7 +1453,7 @@
       "Update": "OnTimeChange, OnLocationChange"
     },
     {
-      "LogName": "Hogwarts Valley Floo Flame DMTE",
+      "LogName": "Hogwarts Valley Floo Flame",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsValley",
       "MapTiles": [
@@ -1280,14 +1462,35 @@
             "X": 79,
             "Y": 114
           },
-          "Layer": "Back",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings1 79 114=|Buildings1 80 114=|Buildings1 79 115=|Buildings1 80 115="
-          }
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 80,
+            "Y": 114
+          },
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 79,
+            "Y": 115
+          },
+          "Layer": "Buildings1",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 80,
+            "Y": 115
+          },
+          "Layer": "Buildings1",
+          "Remove": true
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "HasFlag |contains= {{ModId}}_HogwartsValleyFlooFlame": true
       },
       "Update": "OnTimeChange, OnLocationChange"

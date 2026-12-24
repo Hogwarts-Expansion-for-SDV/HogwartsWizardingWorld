@@ -284,7 +284,7 @@
       }
     },
     {
-      "LogName": "Hogwarts Room of Requirement DMTE Door",
+      "LogName": "Hogwarts Room of Requirement Door",
       "Action": "EditMap",
       "Target": "Maps/{{ModId}}_HogwartsTransfigurationWing",
       "MapTiles": [
@@ -294,14 +294,177 @@
             "Y": 23
           },
           "Layer": "Buildings",
-          "SetProperties": {
-            "DMT/changeMultipleIndex_Load": "Buildings 50 23=|Buildings 51 23=|Buildings 52 23=|Buildings1 50 20=z_Library_HitMe_Hogwarts/242|Buildings2 50 21=z_Library_HitMe_Hogwarts/263|Buildings1 50 22=z_Library_HitMe_Hogwarts/284|Back1 50 23=z_Library_HitMe_Hogwarts/305|Buildings1 51 20=z_Library_HitMe_Hogwarts/243|Buildings2 51 21=z_Library_HitMe_Hogwarts/264|Buildings1 51 22=z_Library_HitMe_Hogwarts/285|Back1 51 23=z_Library_HitMe_Hogwarts/306|Buildings1 52 20=z_Library_HitMe_Hogwarts/244|Buildings2 52 21=z_Library_HitMe_Hogwarts/265|Buildings1 52 22=z_Library_HitMe_Hogwarts/286|Back1 52 23=z_Library_HitMe_Hogwarts/307"
-          }
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 51,
+            "Y": 23
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 52,
+            "Y": 23
+          },
+          "Layer": "Buildings",
+          "Remove": true
+        },
+        {
+          "Position": {
+            "X": 50,
+            "Y": 20
+          },
+          "Layer": "Buildings1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 242
+        },
+        {
+          "Position": {
+            "X": 50,
+            "Y": 21
+          },
+          "Layer": "Buildings2",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 263
+        },
+        {
+          "Position": {
+            "X": 50,
+            "Y": 22
+          },
+          "Layer": "Buildings1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 284
+        },
+        {
+          "Position": {
+            "X": 50,
+            "Y": 23
+          },
+          "Layer": "Back1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 305
+        },
+        {
+          "Position": {
+            "X": 51,
+            "Y": 20
+          },
+          "Layer": "Buildings1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 243
+        },
+        {
+          "Position": {
+            "X": 51,
+            "Y": 21
+          },
+          "Layer": "Buildings2",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 264
+        },
+        {
+          "Position": {
+            "X": 51,
+            "Y": 22
+          },
+          "Layer": "Buildings1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 285
+        },
+        {
+          "Position": {
+            "X": 51,
+            "Y": 23
+          },
+          "Layer": "Back1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 306
+        },
+        {
+          "Position": {
+            "X": 52,
+            "Y": 20
+          },
+          "Layer": "Buildings1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 244
+        },
+        {
+          "Position": {
+            "X": 52,
+            "Y": 21
+          },
+          "Layer": "Buildings1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 265
+        },
+        {
+          "Position": {
+            "X": 51,
+            "Y": 22
+          },
+          "Layer": "Buildings2",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 285
+        },
+        {
+          "Position": {
+            "X": 52,
+            "Y": 22
+          },
+          "Layer": "Buildings1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 286
+        },
+        {
+          "Position": {
+            "X": 52,
+            "Y": 23
+          },
+          "Layer": "Back1",
+          "SetTilesheet": "z_Library_HitMe_Hogwarts",
+          "SetIndex": 307
         }
       ],
       "When": {
-        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
         "Query: '{{Hogwarts}}' = 'RoomOfRequirement'": true
+      }
+    },
+    {
+      "LogName": "Hogwarts Room of Requirement Quests",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Entries": {
+        "{{ModId}}_RoomOfRequirementQuest": "Basic/Room of Requirement/The Room of Requirement has been spotted./Find the Room of Requirement at Hogwarts.///0//"
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Room of Requirement Quest Trigger Actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModID}}_RoomOfRequirementQuest": {
+          "Id": "{{ModID}}_RoomOfRequirementQuest",
+          "Condition": "{{Query: '{{Hogwarts}}' = 'RoomOfRequirement'}}, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Action": "AddQuest {{ModId}}_RoomOfRequirementQuest",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_RoomOfRequirementQuestComplete": {
+          "Id": "{{ModID}}_RoomOfRequirementQuestComplete",
+          "Condition": "PLAYER_VISITED_LOCATION Current {{ModId}}_HogwartsRoomOfRequirement, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Actions": [
+            "Spiderbuttons.BETAS_Message \"You have found the Room of Requirement.\"",
+            "RemoveQuest {{ModId}}_RoomOfRequirementQuest"
+          ],
+          "MarkActionApplied": true
+        }
       }
     },
     {
