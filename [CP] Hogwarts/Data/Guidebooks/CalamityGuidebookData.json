@@ -3,7 +3,7 @@
     {
       "LogName": "Hogwarts Emergent Calamity Guidebook Load",
       "Action": "Load",
-      "Target": "{{ModId}}/CalamityGuidebookTabs",
+      "Target": "{{ModId}}/GuidebookTabs",
       "FromFile": "assets/Guidebook/{{TargetWithoutPath}}.png"
     },
     {
@@ -55,7 +55,7 @@
           "Chapters": {
             "Title": {
               "Name": "The Calamity",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -65,14 +65,22 @@
               "Condition": "TRUE",
               "Pages": [
                 {
-                  "Contents": "[center][nextposition=16,64][font=default]A worldwide event, known as the Calamity, has [nextposition=16,96]caused Foundables to be displaced throughout [nextposition=16,128]the muggle world causing secrecy breaches.[nextposition=16,160]If Foundables were not calamitous enough, the [nextposition=16,192]Calamity has caused several muggles to acquire [nextposition=16,224]magical abilties, also known as Emergent Wizards.
-                  [nextposition=16,288]Although not much information is known about [nextposition=16,320]the Calamity, governments of the Wizarding World [nextposition=16,352]has stated that the Calamity was produced as a byproduct of a spell.[/font]"
+                  "Contents": "[center][nextposition=0,64][font=default]A worldwide event, known as the Calamity, has 
+                  [nextposition=0,96]caused Foundables to be displaced throughout 
+                  [nextposition=0,128]the muggle world causing secrecy breaches.
+                  [nextposition=0,160]If Foundables were not calamitous enough, the 
+                  [nextposition=0,192]Calamity has caused several muggles to acquire 
+                  [nextposition=0,224]magical abilties, also known as Emergent Wizards.
+                  [nextposition=0,288]Although not much information is known about 
+                  [nextposition=0,320]the Calamity, governments of the Wizarding World 
+                  [nextposition=0,352]has stated that the Calamity was produced as a 
+                  [nextposition=0,384]byproduct of a spell.[/font]"
                 }
               ]
             },
             "Foundables": {
               "Name": "Foundables",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,
@@ -83,15 +91,23 @@
               "Pages": [
                 {
                   "Id": "Foundables",
-                  "Contents": "[font=default][nextposition=0,64]According to the British Ministry of Magic, a Foundable is a magical anomaly produced by the Calamity. Foundables can include anything magical such as wizards, creatures, objects, and even memories. Foundables cut through dimensions of reality and become stuck at that specific spacetime through a type of chaotic magic known Confoundables. Little information is known about Confoundables.[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]According to the British Ministry of Magic, a
+                  [nextposition=0,96]Foundable is a magical anomaly produced by
+                  [nextposition=0,128]the Calamity. Foundables can include anything
+                  [nextposition=0,160]magical such as wizards, creatures, objects, and 
+                  [nextposition=0,192]even memories. Foundables cut through  
+                  [nextposition=0,224]dimensions of reality and become stuck at that  
+                  [nextposition=0,256]specific spacetime through a type of chaotic 
+                  [nextposition=0,288]magic known Confoundables. Little information
+                  [nextposition=0,320]is known about Confoundables.[/font]"
                 }
               ]
             },
             "EmergentWizards": {
               "Name": "Emergent Wizard",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
-                "X": 0,
+                "X": 16,
                 "Y": 16,
                 "Width": 16,
                 "Height": 16
@@ -100,16 +116,30 @@
               "Pages": [
                 {
                   "Id": "EmergentWizard",
-                  "Contents": "[font=default][nextposition=0,64]The Calamity has caused a number of muggles to acquire magical abilities. Previously, long believed that magic is passed genetically. However, that notion has now been disproven by the effects of the Calamity. With the lack of education on wizarding statutes and control of their magical abilities, Emergent Wizards have been granted permission to attend wizarding schools. Along with their education, a plenipotentiary from their region will act as their mentor. Nevertheless, not every wizard is welcoming to muggles acquiring magic. Pure-blooded wizarding groups have expressed unfavorable views towards those with a connection to muggles.[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]The Calamity has caused a number of muggles
+                  [nextposition=0,96]to acquire magical abilities. Previously, long
+                  [nextposition=0,128]believed that magic is passed genetically. However,
+                  [nextposition=0,160]that notion has now been disproven by the
+                  [nextposition=0,192]effects of the Calamity. With the lack of
+                  [nextposition=0,224]education on wizarding statutes and control of
+                  [nextposition=0,256]their magical abilities, Emergent Wizards have
+                  [nextposition=0,288]been granted permission to attend wizarding
+                  [nextposition=0,320]schools. Along with their education, a 
+                  [nextposition=0,352]plenipotentiary from their region will act as their
+                  [nextposition=0,384]mentor. Nevertheless, not every wizard
+                  [nextposition=0,416]is welcoming to muggles acquiring magic.
+                  [nextposition=0,448]Pure-blooded wizarding groups have expressed
+                  [nextposition=0,480]unfavorable views towards those with a
+                  [nextposition=0,512]connection to muggles.[/font]"
                 }
               ]
             },
             "StationedWizards": {
               "Name": "Stationed Wizards",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
-                "X": 0,
-                "Y": 16,
+                "X": 16,
+                "Y": 0,
                 "Width": 16,
                 "Height": 16
               },
@@ -117,16 +147,39 @@
               "Pages": [
                 {
                   "Id": "StationedWizards",
-                  "Contents": "[font=default][nextposition=0,64]Due to the vast magical events occuring throughout the world, wizards station themselves at a region that is in need of one. Moreover, each region often contains magic unique to that region; therefore, these witches and wizards fulfill significant contributory roles for the wizarding world including but not excluding to: monitoring the area of magical and non-magical occurrences, maintaining magical secrecy, applying memory charms to muggles who witnessed magic, protecting the region from magical threats, concocting potions and applying charms to help those recover from a magical ailments or afflictions, studying endemic or exotic magical creatures or materials, studying magically relevant languages in the region, and arbitrating magical or interspecies disputes in the area. Now, with the Calamity, the responsbilities of Stationed Wizards have been compounded; they must work to resolve Foundables appearing in their region, and they have been assigned as mentors to Emergent Wizards who originate from that region.[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]Due to the vast magical events occuring 
+                  [nextposition=0,96]throughout the world, wizards station themselves
+                  [nextposition=0,128]at a region that is in need of one. Moreover, each
+                  [nextposition=0,160]region often contains magic unique to that region;
+                  [nextposition=0,192]therefore, these witches and wizards fulfill
+                  [nextposition=0,224]significant contributory roles for the wizarding
+                  [nextposition=0,256]world including but not excluding to: monitoring
+                  [nextposition=0,288]the area of magical and non-magical occurrences,
+                  [nextposition=0,320]maintaining magical secrecy, applying memory
+                  [nextposition=0,352]charms to muggles who witnessed magic,
+                  [nextposition=0,384]protecting the region from magical threats,
+                  [nextposition=0,416]concocting potions and applying charms to
+                  [nextposition=0,448]help those recover from a magical ailments
+                  [nextposition=0,480]or afflictions, studying endemic or exotic
+                  [nextposition=0,512]magical creatures or materials, studying
+                  [nextposition=0,544]magically relevant languages in the region,
+                  [nextposition=0,576]and arbitrating magical or interspecies
+                  [nextposition=0,608]disputes in the area. Now, with the Calamity,
+                  [nextposition=0,640]the responsbilities of Stationed Wizards
+                  [nextposition=0,672]have been compounded; they must work to
+                  [nextposition=0,704]resolve Foundables appearing in their
+                  [nextposition=0,736]region, and they have been assigned
+                  [nextposition=0,768]as mentors to Emergent Wizards who
+                  [nextposition=0,800]originate from that region.[/font]"
                 }
               ]
             },
             "SecrecyBreach": {
               "Name": "Secrecy Breach",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
-                "Y": 16,
+                "Y": 48,
                 "Width": 16,
                 "Height": 16
               },
@@ -134,13 +187,21 @@
               "Pages": [
                 {
                   "Id": "SecrecyBreach",
-                  "Contents": "[font=default][nextposition=0,64]Since most of the world consists of muggles, muggles encountering a Foundable is a near-certainty. More disasterously, there is a chance Foundables will appear in populated public areas in the muggle world. Magic displayed within the presence of a muggle risks exposure of magic and the Wizarding World to the muggle world. Thereby, Foundables naturally violate the International Statute of Wizarding Secrecy.[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]Since most of the world consists of muggles,
+                  [nextposition=0,96]muggles encountering a Foundable is a
+                  [nextposition=0,128]near-certainty. More disasterously, there is a
+                  [nextposition=0,160]chance Foundables will appear in populated public
+                  [nextposition=0,192]areas in the muggle world. Magic displayed within
+                  [nextposition=0,224]the presence of a muggle risks exposure of magic
+                  [nextposition=0,256]and the Wizarding World to the muggle world.
+                  [nextposition=0,288]Thereby, Foundablesnaturally violate the
+                  [nextposition=0,320]International Statute of Wizarding Secrecy.[/font]"
                 }
               ]
             },
             "StatuteOfSecrecyTaskForce": {
               "Name": "Statute Of Secrecy Task Force",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,
@@ -151,16 +212,23 @@
               "Pages": [
                 {
                   "Id": "StatuteOfSecrecyTaskForce",
-                  "Contents": "[font=default][nextposition=0,64]In response to the Calamity problem, a task force was created to uphold the International Statute of Wizarding Secrecy. Members of this task force were called Calamity Investigators, and they were sent on missions to resolve Foundable or Confoundable problems when they were detected and obliviated muggles who witnessed them.[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]In response to the Calamity problem, a task
+                  [nextposition=0,96]force was created to uphold the International
+                  [nextposition=0,128]Statute of Wizarding Secrecy. Members of this
+                  [nextposition=0,160]task force were called Calamity Investigators,
+                  [nextposition=0,192]and they were sent on missions to resolve
+                  [nextposition=0,224]Foundable or Confoundable problems when
+                  [nextposition=0,256]they were detected and obliviated muggles
+                  [nextposition=0,288]who witnessed them.[/font]"
                 }
               ]
             },
             "CalamityInvestigators": {
               "Name": "Calamity Investigators",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
-                "Y": 16,
+                "Y": 32,
                 "Width": 16,
                 "Height": 16
               },
@@ -168,16 +236,28 @@
               "Pages": [
                 {
                   "Id": "CalamityInvestigators",
-                  "Contents": "[font=default][nextposition=0, 64]When a Foundable has been detected, Calamity Investigators are dispatched to resolve the breach and obliviate muggle witnesses. Since Foundables can consist of any type of magic including dangerous creatures, Calamity Investigators must be exceptionally qualified and the amount of investigators dispatched can vary based on the circumstance. With numerous Calamity investigators being dispatched throughout the world, resources are stretched thin. Therefore, the Wizarding World must resolve the Calamity problem as expeditiously as possible.[/font]"
+                  "Contents": "[center][font=default][nextposition=0, 64]When a Foundable has been detected,
+                  [nextposition=0,96]Calamity Investigators are dispatched to resolve
+                  [nextposition=0,128]the breach and obliviate muggle witnesses. Since
+                  [nextposition=0,160]Foundables can consist of any type of magic
+                  [nextposition=0,192]including dangerous creatures, Calamity
+                  [nextposition=0,224]Investigators must be exceptionally qualified and
+                  [nextposition=0,256]the amount of investigators dispatched can vary
+                  [nextposition=0,288]based on the circumstance. With numerous
+                  [nextposition=0,320]Calamity investigators being dispatched
+                  [nextposition=0,352]throughout the world, resources are stretched
+                  [nextposition=0,384]thin. Therefore, the Wizarding World must
+                  [nextposition=0,416]resolve the Calamity problem as
+                  [nextposition=0,448]expeditiously as possible.[/font]"
                 }
               ]
             },
             "InternationalStatuteOfWizardingSecrecy": {
               "Name": "International Statute of Wizarding Secrecy",
-              "TabIconTexture": "{{ModId}}/CalamityGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
-                "Y": 16,
+                "Y": 64,
                 "Width": 16,
                 "Height": 16
               },
@@ -185,57 +265,109 @@
               "Pages": [
                 {
                   "Id": "InternationalStatuteOfWizardingSecrecy",
-                  "Contents": "
-                  [font=default][nextposition=0,64]Enacted by the International Confederation of Wizards, 1689
-Ratified and Enforced Globally, 1692 
-Signed and sealed on this day by the delegates of the International Confederation of Wizards. 
-[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]Enacted by the
+                  [nextposition=0,96]International Confederation of Wizards, 1689
+                  [nextposition=0,128]Ratified and Enforced Globally, 1692
+                  [nextposition=0,160]Signed and sealed on this day by the delegates of 
+                  [nextposition=0,192]the International Confederation of Wizards.[/font]"
                 },
                 {
                   "Id": "MandateOfConcealment",
-                  "Contents": "
-                  [font=default][nextposition=0,64]SECTION I: THE MANDATE OF CONCEALMENT 
-1. Every magical government, Ministry, Council, or regional authority across the globe shall assume full and absolute responsibility for hiding the existence of magic, witches, wizards, and magical institutions within their respective borders. 
-2. No witch or wizard shall perform magic, display magical artifacts, or manifest magical phenomena in the presence of, or within sight of, any Muggle, except under the strict exemptions outlined in Section V. 
-3. Magical citizens traveling through or residing within Muggle territories must adopt the customary dress, manners, and behaviors of the local Muggle population to ensure complete assimilation and prevent suspicion. 
-[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]SECTION I: THE MANDATE OF CONCEALMENT
+                  [nextposition=0,128]1.     Every magical government, Ministry,
+                  [nextposition=0,160]Council, or regional authority across the globe
+                  [nextposition=0,192]shall assume full and absolute responsibility for
+                  [nextposition=0,224]hiding the existence of magic, witches, wizards,
+                  [nextposition=0,256]and magical institutions within their
+                  [nextposition=0,288]respective borders. 
+                  [nextposition=19,352]2.     No witch or wizard shall perform magic,
+                  [nextposition=0,384]display magical artifacts, or manifest magical
+                  [nextposition=0,416]phenomena in the presence of, or within sight of,
+                  [nextposition=0,448]any Muggle, except under the strict exemptions
+                  [nextposition=0,480]outlined in Section V. 
+                  [nextposition=0,544]3.     Magical citizens traveling through or
+                  [nextposition=0,576]residing within Muggle territories must adopt
+                  [nextposition=0,608]the customary dress, manners, and behaviors of 
+                  [nextposition=0,640]the local Muggle population to ensure complete
+                  [nextposition=0,672]assimilation and prevent suspicion.[/font]"
                 },
                 {
                   "Id": "MagicalArchitectureAndInfrastructure",
-                  "Contents": "
-                  [font=default][nextposition=0,64]SECTION II: MAGICAL ARCHITECTURE AND INFRASTRUCTURE 
-1. All permanent magical dwellings, marketplaces, schools, and government seats must be rendered structurally unplottable or heavily enchanted with Muggle-Repelling Charms, Disillusionment Charms, and non-magical redirection wards. 
-2. High-density magical enclaves (e.g., Diagon Alley, Hogsmeade Village) must maintain secure, concealed entry points strictly inaccessible to uninitiated Muggles. 
-
-[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]SECTION II: MAGICAL ARCHITECTURE AND INFRASTRUCTURE 
+                  [nextposition=-26,128]1.     All permanent magical dwellings,
+                  [nextposition=0,160]marketplaces, schools, and government seats 
+                  [nextposition=0,192]must be rendered structurally unplottable or 
+                  [nextposition=0,224]heavily enchanted with Muggle-Repelling Charms, 
+                  [nextposition=0,256]Disillusionment Charms, and non-magical
+                  [nextposition=0,288]redirection wards. 
+                  [nextposition=-43,352]2.     High-density magical enclaves
+                  [nextposition=0,384](e.g., Diagon Alley, Hogsmeade Village)
+                  [nextposition=0,416]must maintain secure, concealed entry points
+                  [nextposition=0,448]strictly inaccessible to uninitiated Muggles.[/font]"
                 },
                 {
                   "Id": "ControlOfMagicalCreatures",
-                  "Contents": "
-                  [font=default][nextposition=0,64]SECTION III: CLAUSE 73 – CONTROL OF MAGICAL CREATURES
-(As amended by the International Confederation, 1750) 
-1. Each signatory nation shall be held strictly accountable for the concealment, containment, and management of all magical beasts, beings, and spirits residing within its territorial boundaries. 
-2. Should any magical beast (including but not limited to Dragons, Kelpies, and Hippogriffs) escape containment and become visible to the Muggle public, the governing Ministry of that territory must immediately deploy containment squads and memory-rectification personnel. Failure to do so within a reasonable timeframe shall result in severe international censure. 
-[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]SECTION III: CLAUSE 73 – CONTROL OF MAGICAL CREATURES
+                  [nextposition=0,128](As amended by the
+                  [nextposition=0,160]International Confederation, 1750) 
+                  [nextposition=0,224]1.     Each signatory nation shall be held
+                  [nextposition=0,256]strictly accountable for the concealment, 
+                  [nextposition=0,288]containment, and management of all magical 
+                  [nextposition=0,320]beasts, beings, and spirits residing
+                  [nextposition=0,352]within its territorial boundaries. 
+                  [nextposition=0,416]2.     Should any magical beast (including
+                  [nextposition=0,448]but not limited to Dragons, Kelpies,
+                  [nextposition=0,480]and Hippogriffs) escape containment and
+                  [nextposition=0,512]become visible to the Muggle public,
+                  [nextposition=0,544]the governing Ministry of that territory
+                  [nextposition=0,576]must immediately deploy containment
+                  [nextposition=0,608]squads and memory-rectification personnel.
+                  [nextposition=0,640]Failure to do so within a reasonable timeframe
+                  [nextposition=0,672]shall result in severe international censure.[/font]"
                 },
                 {
                   "Id": "BreachesAndMemoryRectification",
-                  "Contents": "
-                  [font=default][nextposition=0,64]SECTION IV: BREACHES AND MEMORY RECTIFICATION 
-1. In the event of an accidental or intentional breach of secrecy, the local Ministry must immediately dispatch Obliviators or designated Muggle-Worthy Excuse Committees to modify the memories of affected Muggles and fabricate plausible, non-magical explanations. 
-2. Any intentional exposure of the wizarding world to Muggles by a witch or wizard shall be deemed a high treasonous offense against the International Confederation. Penalties shall include immediate wand-snapping, expulsion from the magical community, and permanent imprisonment in a high-security wizarding penitentiary. 
-
-[/font]"
+                  "Contents": "[center][font=default][nextposition=0,64]SECTION IV: BREACHES AND MEMORY
+                  [nextposition=0,92]RECTIFICATION 
+                  [nextposition=0,128]1.     In the event of an accidental or
+                  [nextposition=0,160]intentional breach of secrecy, the local
+                  [nextposition=0,192]Ministry must immediately dispatch Obliviators
+                  [nextposition=0,224]or designated Muggle-Worthy Excuse Committees
+                  [nextposition=0,256]to modify the memories of affected Muggles
+                  [nextposition=0,288]and fabricate plausible, non-magical
+                  [nextposition=0,320]explanations. 
+                  [nextposition=0,384]2.     Any intentional exposure of the
+                  [nextposition=0,416]wizarding world to Muggles by a witch or
+                  [nextposition=0,448]wizard shall be deemed a high treasonous
+                  [nextposition=0,480]offense against the International Confederation.
+                  [nextposition=0,512]Penalties shall include immediate wand-snapping,
+                  [nextposition=0,544]expulsion from the magical community, and
+                  [nextposition=0,576]permanent imprisonment in a high-security
+                  [nextposition=0,608]wizarding penitentiary.[/font]"
                 },
                 {
                   "Id": "Exemptions",
-                  "Contents": "
-                  [font=default][nextposition=0,64]SECTION V: EXEMPTIONS 
-1. The use of magic in the presence of Muggles is strictly permitted only in immediate, life-threatening emergencies where self-defense, or the defense of another witch or wizard, leaves no non-magical alternative. 
-2. Underage witches and wizards who experience involuntary, accidental outbursts of magic prior to receiving formal wand training shall be exempt from punitive criminal prosecution, though their guardians or local ministries remain responsible for subsequent memory modification of witnesses. 
-3. Magical secrecy may be lifted exclusively for the non-magical heads of state (e.g., the Muggle Prime Minister) solely to ensure the safety and coordination of both societies during times of mutual crisis. 
-[/font]"
-                },
+                  "Contents": "[center][font=default][nextposition=0,64]SECTION V: EXEMPTIONS 
+                  [nextposition=0,128]1.     The use of magic in the presence
+                  [nextposition=0,160]of Muggles is strictly permitted only in
+                  [nextposition=0,192]immediate, life-threatening emergencies
+                  [nextposition=0,224]where self-defense, or the defense of
+                  [nextposition=0,256]another witch or wizard, leaves no
+                  [nextposition=0,288]non-magical alternative. 
+                  [nextposition=0,352]2.     Underage witches and wizards who
+                  [nextposition=0,384]experience involuntary, accidental
+                  [nextposition=0,416]outbursts of magic prior to receiving
+                  [nextposition=0,448]formal wand training shall be exempt
+                  [nextposition=0,480]from punitive criminal prosecution,
+                  [nextposition=0,512]though their guardians or local
+                  [nextposition=0,544]ministries remain responsible for
+                  [nextposition=0,576]subsequent memory modification of witnesses. 
+                  [nextposition=0,640]3.     Magical secrecy may be lifted
+                  [nextposition=0,672]exclusively for the non-magical heads
+                  [nextposition=0,704]of state (e.g., the Muggle Prime Minister)
+                  [nextposition=0,736]solely to ensure the safety and coordination
+                  [nextposition=0,768]of both societies during times of mutual crisis.[/font]"
+                }
               ]
             }
           }

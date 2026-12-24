@@ -1,12 +1,6 @@
 {
   "Changes": [
     {
-      "LogName": "Hogwarts Emergent Charms Guidebook Load",
-      "Action": "Load",
-      "Target": "{{ModId}}/CharmsGuidebookTabs",
-      "FromFile": "assets/Guidebook/CharmsGuidebookTabs.png"
-    },
-    {
       "LogName": "Hogwarts Emergent Charms Guidebook Load Stencils",
       "Action": "Load",
       "Target": "{{ModId}}/CharmsAlohomora, {{ModId}}/CharmsIncendio, {{ModId}}/CharmsLumos, {{ModId}}/CharmsNox, {{ModId}}/CharmsReducto, {{ModId}}/CharmsReparo, {{ModId}}/CharmsRevelio",
@@ -61,7 +55,7 @@
           "Chapters": {
             "Title": {
               "Name": "Steps To Perform A Charm",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 0,
@@ -85,17 +79,17 @@
             },
             "Alohomora": {
               "Name": "Alohomora",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
-                "X": 0,
-                "Y": 16,
+                "X": 16,
+                "Y": 0,
                 "Width": 16,
                 "Height": 16
               },
               "Pages": [
                 {
                   "Id": "Alohomora",
-                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Alohomora[/font][/center]
+                  "Contents": "[center][nextposition=-48,32][font=dialogue]I.              Alohomora[/font][/center]
                   [nextposition=64,96][font=default]This charm attempts to unlock doors and locks.[/font]
                   [nextposition=64,128][image={{ModId}}/CharmsAlohomora:0,0,96,96:4]"
                 }
@@ -103,17 +97,17 @@
             },
             "Incendio": {
               "Name": "Incendio",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
-                "X": 0,
-                "Y":32,
+                "X": 16,
+                "Y":16,
                 "Width": 16,
                 "Height": 16
               },
               "Pages": [
                 {
                   "Id": "Incendio",
-                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Incendio[/font][/center]
+                  "Contents": "[center][nextposition=-64,32][font=dialogue]II.               Incendio[/font][/center]
                   [nextposition=64,96][font=default]This charm conjures jets of fire to set things alight.[/font]
                   [nextposition=64,128][image={{ModId}}/CharmsIncendio:0,0,96,96:4]"
                 }
@@ -121,7 +115,7 @@
             },
             "Lumos": {
               "Name": "Lumos",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 16,
@@ -131,7 +125,7 @@
               "Pages": [
                 {
                   "Id": "Lumos",
-                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Lumos[/font][/center]
+                  "Contents": "[center][nextposition=-72,32][font=dialogue]III.                Lumos[/font][/center]
                   [nextposition=64,96][font=default]This charm illuminates the tip of the wand.[/font]
                   [nextposition=64,128][image={{ModId}}/CharmsLumos:0,0,96,96:4]"
                 }
@@ -139,7 +133,7 @@
             },
             "Nox": {
               "Name": "Nox",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
                 "Y": 32,
@@ -149,7 +143,7 @@
               "Pages": [
                 {
                   "Id": "Nox",
-                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Nox[/font][/center]
+                  "Contents": "[center][nextposition=-84,32][font=dialogue]IV.                 Nox[/font][/center]
                   [nextposition=64,96][font=default]This charm extinguishes the light casted by Lumos.[/font]
                   [nextposition=64,128][image={{ModId}}/CharmsNox:0,0,96,96:4]"
                 }
@@ -157,17 +151,17 @@
             },
             "Reducto": {
               "Name": "Reducto",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
-                "Y": 16,
+                "Y": 48,
                 "Width": 16,
                 "Height": 16
               },
               "Pages": [
                 {
                   "Id": "Reducto",
-                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Reducto[/font][/center]
+                  "Contents": "[center][nextposition=-64,32][font=dialogue]V.               Reducto[/font][/center]
                   [nextposition=64,96][font=default]This charm blasts solid objects to pieces.[/font]
                   [nextposition=64,128][image={{ModId}}/CharmsReducto:0,0,96,96:4]"
                 }
@@ -175,17 +169,17 @@
             },
             "Reparo": {
               "Name": "Reparo",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
-                "X": 0,
-                "Y": 32,
+                "X": 16,
+                "Y": 0,
                 "Width": 16,
                 "Height": 16
               },
               "Pages": [
                 {
                   "Id": "Reparo",
-                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Reparo[/font][/center]
+                  "Contents": "[center][nextposition=-72,32][font=dialogue]VI.               Reparo[/font][/center]
                   [nextposition=64,96][font=default]This charm attempts to repair broken objects.[/font]
                   [nextposition=64,128][image={{ModId}}/CharmsReparo:0,0,96,96:4]"
                 }
@@ -193,17 +187,17 @@
             },
             "Revelio": {
               "Name": "Revelio",
-              "TabIconTexture": "{{ModId}}/CharmsGuidebookTabs",
+              "TabIconTexture": "{{ModId}}/GuidebookTabs",
               "TabIconRect": {
                 "X": 0,
-                "Y": 16,
+                "Y": 0,
                 "Width": 16,
                 "Height": 16
               },
               "Pages": [
                 {
                   "Id": "Revelio",
-                  "Contents": "[center=550][nextposition=128,32][font=dialogue]Revelio[/font][/center]
+                  "Contents": "[center][nextposition=-72,32][font=dialogue]VII.               Revelio[/font][/center]
                   [nextposition=64,96][font=default]This charm reveals concealed information.[/font]
                   [nextposition=64,128][image={{ModId}}/CharmsRevelio:0,0,96,96:4]"
                 }
