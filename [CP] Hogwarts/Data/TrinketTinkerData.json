@@ -1,6 +1,38 @@
 {
   "Changes": [
     {
+      "LogName": "Hogwarts Trinket Quests",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Entries": {
+"{{ModId}}_TrinketQuest": "Basic/Hogwarts Trinkets/Since you rescued a creature, a trinket may be sold for that creature, allowing it to follow you when equipped./Purchase a trinket at Brood and Peck shop.///0//"
+      }
+    },
+    {
+      "LogName": "Hogwarts Transfiguration Brush Trigger Actions", //FwooperShiny mail flag is unique. 
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModId}}_TrinketAcquire": {
+          "Id": "{{ModId}}_TrinketAcquire",
+          "Condition": "ANY \"PLAYER_HAS_MAIL Current {{ModId}}_Abraxan1\" \"PLAYER_HAS_MAIL Current {{ModId}}_Bicorn1\" \"PLAYER_HAS_MAIL Current {{ModId}}_Bowtruckle1\" \"PLAYER_HAS_MAIL Current {{ModId}}_Crup1\" \"PLAYER_HAS_MAIL Current {{ModId}}_DragonToadOrange1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FireCrabAmethyst1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FireCrabAquamarine1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FireCrabDiamond1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FireCrabEmerald1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FireCrabRuby1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FireCrabTopaz1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FwooperBlue1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FwooperGreen1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FwooperPink1\" \"PLAYER_HAS_MAIL Current {{ModId}}_FwooperYellow1\" \"PLAYER_HAS_MAIL Current {{ModId}}_Granian1\" \"PLAYER_HAS_MAIL Current {{ModId}}_GriffinBrown1\" \"PLAYER_HAS_MAIL Current {{ModId}}_HippogriffBrown1\" \"PLAYER_HAS_MAIL Current {{ModId}}_KneazleBrown1\" \"PLAYER_HAS_MAIL Current {{ModId}}_Mooncalf1\" \"PLAYER_HAS_MAIL Current {{ModId}}_OccamyBlue1\" \"PLAYER_HAS_MAIL Current {{ModId}}_Thestral1\" \"PLAYER_HAS_MAIL Current {{ModId}}_UnicornCommon1\"",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_TrinketQuest",
+          "MarkActionApplied": true
+        },
+        "{{ModId}}_TrinketAcquireComplete": {
+          "Id": "{{ModId}}_TrinketAcquireComplete",
+          "Condition": "ANY \"PLAYER_HAS_ITEM Current (TR){{ModId}}_Bicorn\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_Bowtruckle\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_BowtruckleBlue\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_BowtruckleBrown\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_BowtruckleBrownLeaf\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_BowtruckleGreen\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_Crup\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_CrupBrown\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_CrupGrey\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_DragonToadOrange\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_DragonToadRed\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_DragonToadYellow\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FireCrabAmethyst\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FireCrabAquamarine\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FireCrabDiamond\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FireCrabEmerald\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FireCrabRuby\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperBabyBlue\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperBabyGreen\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperBabyPink\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperBabyShiny\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperBabyYellow\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperBlue\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperGreen\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperPink\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperShiny\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_FwooperYellow\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_GriffinBabyGold\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_GriffinBabyWhite\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_GriffinBrown\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_GriffinGold\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_GriffinWhite\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_KneazleBlonde\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_KneazleBrown\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_KneazleGrey\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_Mooncalf\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_MooncalfBlue\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_MooncalfOrange\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_MooncalfYellow\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_NifflerBlack\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_NifflerBrown\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_NifflerWhite\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_OccamyBabyBlue\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_OccamyBabyTeal\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_OccamyBlue\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_OccamyTeal\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_Phoenix\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_PygmyPuffPink\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_PygmyPuffPurple\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_ThestralBaby\" \"PLAYER_HAS_ITEM Current (TR){{ModId}}_UnicornSunburst\"",
+          "Trigger": "LocationChanged",
+          "Actions": [
+            "RemoveQuest {{ModId}}_TrinketQuest",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        }
+      }
+    },
+    {
       "LogName": "Trinket Data",
       "Action": "EditData",
       "Target": "Data/Trinkets",
