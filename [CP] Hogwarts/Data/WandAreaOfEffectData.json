@@ -1671,6 +1671,254 @@
         "HasFlag |contains= {{ModId}}_AndrewForbiddenForestClue": false
       },
       "Update": "OnTimeChange, OnLocationChange"
+    },
+    {//patch reload "HogwartsET.CP" "Data/ForbiddenForestCreatureDenData.json"
+      "LogName": "Hogwarts Charms Quests",
+      "Action": "EditData",
+      "Target": "Data/Quests",
+      "Entries": {
+"{{ModId}}_IncendioQuest": "Basic/Incendio Floo Flame/Cast Incendio on Floo Flame structures./Hogsmeade Village: {{IncendioHogsmeadeVillageCenter}}                        Hogsmeade Village Crossroad: {{IncendioHogsmeadeVillageCrossroad}}     Hogwarts Valley: {{IncendioHogwartsValley}}///0//",
+"{{ModId}}_ForbiddenForestUnlockQuest": "Basic/Unlock Forbidden Forest/Remove the debris near Hogsmeade Village./Cast Reducto at an area in Hogsmeade Village.///0//",
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Charms Quest Trigger Actions",
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "{{ModID}}_IncendioQuest": {
+          "Id": "{{ModID}}_IncendioQuest",
+          "Condition": "PLAYER_HAS_ITEM Current (O){{ModId}}_CharmsGuidebook, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Actions": [
+            "AddQuest {{ModId}}_IncendioQuest",
+            "AddQuest {{ModId}}_ForbiddenForestUnlockQuest"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_IncendioQuestComplete": {
+          "Id": "{{ModID}}_IncendioQuestComplete",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageCenterFlooFlame, PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageCrossroadFlooFlame, PLAYER_HAS_MAIL Current {{ModId}}_HogwartsValleyFlooFlame, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Actions": [
+            "Spiderbuttons.BETAS_Message \"You have unlocked all Floo Flame structures.\"",
+            "AddItem {{ModId}}_HousePoint",
+            "AddItem {{ModId}}_WandSkillBook",
+            "RemoveQuest {{ModId}}_IncendioQuest"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_ForbiddenForestUnlockQuestComplete": {
+          "Id": "{{ModID}}_ForbiddenForestUnlockQuestComplete",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageForbiddenForestEntranceOpen, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Actions": [
+            "Spiderbuttons.BETAS_Message \"You have unlocked the entrance to the Forbidden Forest.\"",
+            "AddItem {{ModId}}_HousePoint",
+            "AddItem {{ModId}}_WandSkillBook",
+            "RemoveQuest {{ModId}}_ForbiddenForestUnlockQuest"
+          ],
+          "MarkActionApplied": true
+        }
+      }
+    },
+    {
+      "LogName": "Hogsmeade Village Notification Animation Incendio Crossroad",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogsmeadeVillage",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 24,
+            "Y": 16
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "DMT/animation_Enter": "{{ModId}}.CharmsNotification,NotificationFlooFlameHogsmeadeVillageCrossroad"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
+        "HasActiveQuest |contains= {{ModId}}_IncendioQuest": true,
+        "HasFlag |contains= {{ModId}}_HogsmeadeVillageCrossroadFlooFlame": false
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogsmeade Village Notification Animation Incendio Center",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogsmeadeVillage",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 73,
+            "Y": 42
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "DMT/animation_Enter": "{{ModId}}.CharmsNotification,NotificationFlooFlameHogsmeadeVillageCenter"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
+        "HasActiveQuest |contains= {{ModId}}_IncendioQuest": true,
+        "HasFlag |contains= {{ModId}}_HogsmeadeVillageCenterFlooFlame": false
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts Valley Notification Animation Incendio",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogwartsValley",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 79,
+            "Y": 116
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "DMT/animation_Enter": "{{ModId}}.CharmsNotification,NotificationFlooFlameHogwartsValley"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
+        "HasActiveQuest |contains= {{ModId}}_IncendioQuest": true,
+        "HasFlag |contains= {{ModId}}_HogwartsValleyFlooFlame": false
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogsmeade Village Notification Animation Reducto Forbidden Forest",
+      "Action": "EditMap",
+      "Target": "Maps/{{ModId}}_HogsmeadeVillage",
+      "MapTiles": [
+        {
+          "Position": {
+            "X": 2,
+            "Y": 101
+          },
+          "Layer": "Back",
+          "SetProperties": {
+            "DMT/animation_Enter": "{{ModId}}.CharmsNotification,NotificationFlooFlameHogwartsValley"
+          }
+        }
+      ],
+      "When": {
+        "HasMod |contains= aedenthorn.DynamicMapTilesExtended": true,
+        "HasActiveQuest |contains= {{ModId}}_IncendioQuest": true,
+        "HasFlag |contains= {{ModId}}_NotificationForbiddenForestUnlock": false
+      },
+      "Update": "OnTimeChange, OnLocationChange"
+    },
+    {
+      "LogName": "Hogwarts DMTE Animations Charms",
+      "Action": "EditData",
+      "Target": "DMT/Animations",
+      "Entries": {
+        "{{ModId}}.CharmsNotification": [
+          {
+            "Name": "NotificationFlooFlameHogsmeadeVillageCenter",
+            "Texture": "Maps/z_Notification1_Hogwarts",
+            "SourceRect": {
+              "X": 0,
+              "Y": 0,
+              "Width": 16,
+              "Height": 16
+            },
+            "Position": {
+              "X": 4672,
+              "Y": 2688
+            },
+            "Scale": 4,
+            "Length": 6,
+            "LayerDepth": 2,
+            "Loops": 10000,
+            "Flipped": false,
+            "Interval": 100,
+            "Motion": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Name": "NotificationFlooFlameHogsmeadeVillageCrossroad",
+            "Texture": "Maps/z_Notification1_Hogwarts",
+            "SourceRect": {
+              "X": 0,
+              "Y": 0,
+              "Width": 16,
+              "Height": 16
+            },
+            "Position": {
+              "X": 1536,
+              "Y": 7424
+            },
+            "Scale": 4,
+            "Length": 6,
+            "LayerDepth": 2,
+            "Loops": 10000,
+            "Flipped": false,
+            "Interval": 100,
+            "Motion": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Name": "NotificationFlooFlameHogwartsValley",
+            "Texture": "Maps/z_Notification1_Hogwarts",
+            "SourceRect": {
+              "X": 0,
+              "Y": 0,
+              "Width": 16,
+              "Height": 16
+            },
+            "Position": {
+              "X": 5056,
+              "Y": 7424
+            },
+            "Scale": 4,
+            "Length": 6,
+            "LayerDepth": 2,
+            "Loops": 10000,
+            "Flipped": false,
+            "Interval": 100,
+            "Motion": {
+              "X": 0,
+              "Y": 0
+            }
+          },
+          {
+            "Name": "NotificationForbiddenForestUnlock",
+            "Texture": "Maps/z_Notification1_Hogwarts",
+            "SourceRect": {
+              "X": 0,
+              "Y": 0,
+              "Width": 16,
+              "Height": 16
+            },
+            "Position": {
+              "X": 128,
+              "Y": 6464
+            },
+            "Scale": 4,
+            "Length": 6,
+            "LayerDepth": 2,
+            "Loops": 10000,
+            "Flipped": false,
+            "Interval": 100,
+            "Motion": {
+              "X": 0,
+              "Y": 0
+            }
+          }
+        ]
+      }
     }
   ]
 }
