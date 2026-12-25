@@ -291,7 +291,7 @@
         "{{ModId}}_HogsmeadeStationPotionClue": "Basic/Hogsmeade Station Trace/There is a trace from the time of the attack at Hogsmeade Station. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
         "{{ModId}}_HogsmeadeVillageWandClue": "Basic/Hogsmeade Village Trace/There is a trace from the time of the attack at Hogsmeade Village. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
         "{{ModId}}_WizardHouseProveClue": "Basic/Wizard Tower Trace/There is a trace from the time of the attack at M. Rasmodius's residence. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
-        "{{ModId}}_AndrewForbiddenForestClue": "Basic/Forbidden Forest Trace/There is a trace from the time of the attack at the Forbidden Forest. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
+        "{{ModId}}_AndrewForbiddenForestClue": "Basic/Forbidden Forest Trace/There is a trace from the time of the attack at the Forbidden Forest near the Centaur Camp. Once in position, cast Revelio with your wand. /Perform Revelio at the trace///0//",
         "{{ModId}}_AccusationSubmission": "Basic/Submit Accusation/You have enough information to solve the case. Use your deductive reasoning and accuse the culprit./In the case files, select exactly one option for each category: who, where, and how.///0//"
       }
     },
@@ -302,14 +302,14 @@
       "Entries": {
         "{{ModId}}_HogsmeadeStationPotionClue": {
           "Id": "{{ModId}}_HogsmeadeStationPotionClue",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, !PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeStationPotionClue Received",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_HogsmeadeStationPotionClue",
-          "MarkActionApplied": false
+          "MarkActionApplied": true
         },
         "{{ModId}}_HogsmeadeStationPotionClueCompleted": {
           "Id": "{{ModId}}_HogsmeadeStationPotionClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeStationPotionClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeStationPotionClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeStationPotionClue Received, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_HogsmeadeStationPotionClue",
@@ -319,14 +319,14 @@
         },
         "{{ModId}}_WizardHouseProveClue": {
           "Id": "{{ModId}}_WizardHouseProveClue",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, !PLAYER_HAS_MAIL Current {{ModId}}_WizardHouseProveClue Received",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_WizardHouseProveClue",
-          "MarkActionApplied": false
+          "MarkActionApplied": true
         },
         "{{ModId}}_WizardHouseProveClueCompleted": {
           "Id": "{{ModId}}_WizardHouseProveClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current WizardHouseProveClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_WizardHouseProveClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Condition": "PLAYER_HAS_MAIL Current WizardHouseProveClue Received, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_WizardHouseProveClue",
@@ -336,14 +336,14 @@
         },
         "{{ModId}}_AndrewForbiddenForestClue": {
           "Id": "{{ModId}}_AndrewForbiddenForestClue",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3, !PLAYER_HAS_MAIL Current {{ModId}}_AndrewForbiddenForestClue Received",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_AndrewForbiddenForestClue",
-          "MarkActionApplied": false
+          "MarkActionApplied": true
         },
         "{{ModId}}_AndrewForbiddenForestClueCompleted": {
           "Id": "{{ModId}}_AndrewForbiddenForestClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current AndrewForbiddenForestCluee Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AndrewForbiddenForestClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Condition": "PLAYER_HAS_MAIL Current AndrewForbiddenForestCluee Received, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_AndrewForbiddenForestClue",
@@ -353,14 +353,14 @@
         },
         "{{ModId}}_HogsmeadeVillageWandClue": {
           "Id": "{{ModId}}_HogsmeadeVillageWandClue",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.5, !PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageWandClue Received",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.5",
           "Trigger": "DayStarted",
           "Action": "AddQuest {{ModId}}_HogsmeadeVillageWandClue",
-          "MarkActionApplied": false
+          "MarkActionApplied": true
         },
         "{{ModId}}_HogsmeadeVillageWandClueCompleted": {
           "Id": "{{ModId}}_HogsmeadeVillageWandClueCompleted",
-          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeVillageWandClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_HogsmeadeVillageWandClueCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Condition": "PLAYER_HAS_MAIL Current HogsmeadeVillageWandClue Received, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_HogsmeadeVillageWandClue",
@@ -370,14 +370,14 @@
         },
         "{{ModId}}_AccusationSubmission": {
           "Id": "{{ModId}}_AccusationSubmission",
-          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageWandClue Received, !PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AccusationSubmissionCompleted, {{HasMod|contains=Esca.EMP}}",
+          "Condition": "PLAYER_HAS_MAIL Current {{ModId}}_HogsmeadeVillageWandClue Received, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Action": "AddQuest {{ModId}}_AccusationSubmission",
-          "MarkActionApplied": false
+          "MarkActionApplied": true
         },
         "{{ModId}}_AccusationSubmissionCompleted": {
           "Id": "{{ModId}}_AccusationSubmissionCompleted",
-          "Condition": "!PLAYER_HAS_RUN_TRIGGER_ACTION Current {{ModId}}_AccusationSubmissionCompleted, {{HasFlag |contains= {{ModId}}_WhoAndrew, {{ModId}}_WhoOllivander, {{ModId}}_WhoM.Rasmodius, {{ModId}}_WhoSuryawati}}, {{HasFlag |contains= {{ModId}}_WhereForbiddenForest, {{ModId}}_WhereHogsmeadeStation, {{ModId}}_WhereHogsmeadeVillage, {{ModId}}_WhereHogwartsValley}}, {{HasFlag |contains= {{ModId}}_HowAncientMagicBook, {{ModId}}_HowCreaturePart, {{ModId}}_HowPotion, {{ModId}}_HowWand}}, {{HasMod|contains=Esca.EMP}}",
+          "Condition": "{{HasFlag |contains= {{ModId}}_WhoAndrew, {{ModId}}_WhoOllivander, {{ModId}}_WhoM.Rasmodius, {{ModId}}_WhoSuryawati}}, {{HasFlag |contains= {{ModId}}_WhereForbiddenForest, {{ModId}}_WhereHogsmeadeStation, {{ModId}}_WhereHogsmeadeVillage, {{ModId}}_WhereHogwartsValley}}, {{HasFlag |contains= {{ModId}}_HowAncientMagicBook, {{ModId}}_HowCreaturePart, {{ModId}}_HowPotion, {{ModId}}_HowWand}}, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_AccusationSubmission",

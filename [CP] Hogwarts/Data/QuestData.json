@@ -5,7 +5,7 @@
       "Action": "EditData",
       "Target": "Data/Mail",
       "Entries": {
-        "{{ModId}}_HogwartsLetterAcceptance": "HOGWARTS SCHOOL of WITCHCRAFT and WIZARDRY^         Headmistress: Minerva McGonagall^          (Order of Merlin, First Class)^^Dear ${Mr^Ms}$ @,^    We are pleased to inform you that you have successfully passed your first year at Hogwarts. Enclosed is your report and a list of necessary books and equipment for the upcoming year. Place the emblem attached to the letter at one of the designated spots for an owl to pick up.^^-Guild for brave adventurers^-Shop selling seeds and saplings^-Museum containing books^-Forest that leads to a dark entrance^^We look forward to your owl's reply,^Filius Flitwick^Deputy Headmaster^COURSE BOOKS^All students should have a copy of each of the following:^^Fantastic Beasts and Where to Find Them^by Newt Scamander^^Charms Textbook^by Edwardus Lima^^OTHER EQUIPMENT^1 wand^1 cauldron^1 Stellascope^1 Lunascope^Students may also bring, if they desire, a pet.^^Yours sincerely,^Lucinda Thomsonicle-Pocus^Chief Attendant of Witchcraft Provisions%item id (O){{ModId}}_HogwartsEmblem 1 %%[#]A Letter From Hogwarts",
+        "{{ModId}}_HogwartsLetterAcceptance": "HOGWARTS SCHOOL of WITCHCRAFT and WIZARDRY^         Headmistress: Minerva McGonagall^          (Order of Merlin, First Class)^^Dear ${Mr^Ms}$ @,^    We are pleased to inform you that you have successfully passed your first year at Hogwarts. Enclosed is your report and a list of necessary books and equipment for the upcoming year. Place the emblem attached to the letter at one of the designated spots for an owl to pick up.^^-Guild for brave adventurers^-Shop selling seeds and saplings^-Museum containing books^-Forest that leads to a dark entrance^^We look forward to your owl's reply,^Filius Flitwick^Deputy Headmaster^COURSE BOOKS^All students should have a copy of each of the following:^^Fantastic Beasts and Where to Find Them^by Newt Scamander^^Monster Book of Monsters^by Edwardus Lima^^OTHER EQUIPMENT^1 wand^1 Charms Textbook^1 Stellascope^1 Lunascope^Students may also bring, if they desire, a pet.^^Yours sincerely,^Lucinda Thomsonicle-Pocus^Chief Attendant of Witchcraft Provisions%item id (O){{ModId}}_HogwartsEmblem 1 %%[#]A Letter From Hogwarts",
         "{{ModId}}_Wizard": "HOGWARTS SCHOOL of WITCHCRAFT and WIZARDRY^^Dear ${Mr^Ms}$ @,^    We have received your owl. To reach Hogsmeade Station, please use the Floo Flame at the Wizard's Tower.^^Sincerely,^Filius Flitwick^Deputy Headmaster[#]Locations To Use Floo Flame"
       }
     },
@@ -221,11 +221,11 @@
       "Target": "Data/Quests",
       "Entries": {
 "{{ModId}}_WandAcquire": "Basic/The Wand Chooses The Wizard/Acquire a wand from Ollivanders Wand Shop. /Go to Ollivanders at Hogsmeade Village.///0//",
-"{{ModId}}_ChapterOne.2Quest": "Basic/See Hogwarts Headmistress/Headmistress McGonagall wants to see you./Go to her office at the top of the Grand Staircase.///0//",
+"{{ModId}}_ChapterOne.2Quest": "Basic/See Hogwarts Headmistress/Headmistress McGonagall wants to see you./Go to her office at the top of the Grand Staircase between 1 PM and 6 PM.///0//",
 "{{ModId}}_McGonagallExpectations": "Basic/Make Solid Friendships/Headmistress McGonagall expects me to work hard, find what sparks my interests, and make solid friendships./Befriend Andrew, Suryawati, and Mr. Ollivander.///0//",
-"{{ModId}}_MRasmodiusMentorship": "Basic/M. Rasmodius/Learn from M. Rasmodius./Befriend M. Rasmodius.///0//",
+"{{ModId}}_MRasmodiusMentorship": "Basic/Wizard Training/As your mentor, M. Rasmodius has magic lessons to teach you. He will teach more the more you are on good terms with him./Befriend M. Rasmodius.///0//",
 "{{ModId}}_Andrew0HeartEvent": "Basic/Transfiguration Class/Attend Transfiguration Class at the Transfiguration Wing./Transfiguration Class is from 8 AM to 1 PM.///0//",
-"{{ModId}}_MRasmodius1HeartEvent": "Basic/Emergent Wizard Mentor/As an Emergent Wizard, the Ministry of Magic has assigned you a mentor. /Go to the Wizard Tower at the Cindersap Forest.///0//",
+"{{ModId}}_MRasmodius0HeartEvent": "Basic/Emergent Wizard Mentor/As an Emergent Wizard, the Ministry of Magic has assigned you a mentor. /Go to the Wizard Tower at the Cindersap Forest.///0//",
 "{{ModId}}_Ollivander1HeartEvent": "Basic/Support Group Meeting/Mr. Ollivander will be at the support group meeting and Professor Granger would like your presence there./Go to the Great Hall at the Grand Staircase.///0//",
 "{{ModId}}_Suryawati0HeartEvent": "Basic/Grand Staircase/This part of Hogwarts contains staircases that accesses numerous floors./Go to the Grand Staircase between 12 PM and 5 PM.///0//",
 "{{ModId}}_ChapterOne.3Quest": "Basic/See Professor of Transfiguration/You have been summoned to speak to Professor Granger./Have 1 free inventory slot and go to Transfiguration Class between 6 AM and 6 PM.///0//",
@@ -337,7 +337,7 @@
           "Id": "{{ModID}}_MRasmodius0HeartEventQuest",
           "Condition": "PLAYER_FRIENDSHIP_POINTS Current Wizard 10, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.2",
           "Trigger": "DayStarted",
-          "Action": "AddQuest {{ModId}}_MRasmodius1HeartEvent",
+          "Action": "AddQuest {{ModId}}_MRasmodius0HeartEvent",
           "MarkActionApplied": true
         },
         "{{ModID}}_MRasmodius0HeartEventQuestComplete": {
@@ -346,23 +346,6 @@
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
             "RemoveQuest {{ModId}}_MRasmodius0HeartEvent",
-            "AddItem {{ModId}}_HousePoint"
-          ],
-          "MarkActionApplied": true
-        },
-        "{{ModID}}_Ollivander1HeartEventQuest": {
-          "Id": "{{ModID}}_Ollivander1HeartEventQuest",
-          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 250, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.2",
-          "Trigger": "DayStarted",
-          "Action": "AddQuest {{ModId}}_Ollivander1HeartEvent",
-          "MarkActionApplied": true
-        },
-        "{{ModID}}_Ollivander1HeartEventQuestComplete": {
-          "Id": "{{ModID}}_Ollivander1HeartEventQuestComplete",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander15, {{HasMod|contains=Esca.EMP}}",
-          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
-          "Actions": [
-            "RemoveQuest {{ModId}}_Ollivander1HeartEvent",
             "AddItem {{ModId}}_HousePoint"
           ],
           "MarkActionApplied": true
@@ -435,19 +418,19 @@
           ],
           "MarkActionApplied": true
         },
-        "{{ModID}}_Ollivander3HeartEventQuest": {
-          "Id": "{{ModID}}_Ollivander3HeartEventQuest",
-          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 750, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3",
+        "{{ModID}}_Ollivander1HeartEventQuest": {
+          "Id": "{{ModID}}_Ollivander1HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 250, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.3",
           "Trigger": "DayStarted",
-          "Action": "AddQuest {{ModId}}_Ollivander3HeartEvent",
+          "Action": "AddQuest {{ModId}}_Ollivander1HeartEvent",
           "MarkActionApplied": true
         },
-        "{{ModID}}_Ollivander3HeartEventQuestComplete": {
-          "Id": "{{ModID}}_Ollivander3HeartEventQuestComplete",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander35, {{HasMod|contains=Esca.EMP}}",
+        "{{ModID}}_Ollivander1HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Ollivander1HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander15, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
-            "RemoveQuest {{ModId}}_Ollivander3HeartEvent",
+            "RemoveQuest {{ModId}}_Ollivander1HeartEvent",
             "AddItem {{ModId}}_HousePoint"
           ],
           "MarkActionApplied": true
@@ -520,28 +503,21 @@
           ],
           "MarkActionApplied": true
         },
-        "{{ModID}}_Ollivander5HeartEventQuest": {
-          "Id": "{{ModID}}_Ollivander5HeartEventQuest",
-          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 1250, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.4",
+        "{{ModID}}_Ollivander3HeartEventQuest": {
+          "Id": "{{ModID}}_Ollivander3HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 750, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_ChapterOne.4",
           "Trigger": "DayStarted",
-          "Action": "AddQuest {{ModId}}_Ollivander5HeartEvent",
+          "Action": "AddQuest {{ModId}}_Ollivander3HeartEvent",
           "MarkActionApplied": true
         },
-        "{{ModID}}_Ollivander5HeartEventQuestComplete": {
-          "Id": "{{ModID}}_Ollivander5HeartEventQuestComplete",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander55, {{HasMod|contains=Esca.EMP}}",
+        "{{ModID}}_Ollivander3HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Ollivander3HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander35, {{HasMod|contains=Esca.EMP}}",
           "Trigger": "Esca.EMP_OneSecondUpdateTicked",
           "Actions": [
-            "RemoveQuest {{ModId}}_Ollivander5HeartEvent",
+            "RemoveQuest {{ModId}}_Ollivander3HeartEvent",
             "AddItem {{ModId}}_HousePoint"
           ],
-          "MarkActionApplied": true
-        },
-        "{{ModID}}_OllivandersLocketQuest": {
-          "Id": "{{ModID}}_OllivandersLocketQuest",
-          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander65, {{HasMod|contains=Esca.EMP}}",
-          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
-          "Action": "AddQuest {{ModId}}_OllivandersLocket",
           "MarkActionApplied": true
         },
         "{{ModID}}_Andrew5HeartEventQuest": {
@@ -576,6 +552,30 @@
             "RemoveQuest {{ModId}}_Andrew7HeartEvent",
             "AddItem {{ModId}}_HousePoint"
           ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander5HeartEventQuest": {
+          "Id": "{{ModID}}_Ollivander5HeartEventQuest",
+          "Condition": "PLAYER_FRIENDSHIP_POINTS Current HogwartsOllivander 1250, PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander35",
+          "Trigger": "DayStarted",
+          "Action": "AddQuest {{ModId}}_Ollivander5HeartEvent",
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_Ollivander5HeartEventQuestComplete": {
+          "Id": "{{ModID}}_Ollivander5HeartEventQuestComplete",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander55, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Actions": [
+            "RemoveQuest {{ModId}}_Ollivander5HeartEvent",
+            "AddItem {{ModId}}_HousePoint"
+          ],
+          "MarkActionApplied": true
+        },
+        "{{ModID}}_OllivandersLocketQuest": {
+          "Id": "{{ModID}}_OllivandersLocketQuest",
+          "Condition": "PLAYER_HAS_SEEN_EVENT Current {{ModId}}_Ollivander55, {{HasMod|contains=Esca.EMP}}",
+          "Trigger": "Esca.EMP_OneSecondUpdateTicked",
+          "Action": "AddQuest {{ModId}}_OllivandersLocket",
           "MarkActionApplied": true
         },
         "{{ModID}}_Ollivander7HeartEventQuest": {
